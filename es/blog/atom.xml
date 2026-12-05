@@ -2,11 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog</id>
     <title>MHM Currency Switcher Release Notes</title>
-    <updated>2026-11-28T12:00:00.000Z</updated>
+    <updated>2026-12-05T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog"/>
     <subtitle>MHM Currency Switcher release notes</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.0: una API de conversión para otros plugins]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.0-release"/>
+        <updated>2026-12-05T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[La versión 2.4.0 permite que otros plugins conviertan importes con los tipos de cambio de tu propia tienda y que excluyan un producto de su precio fijo. Al pagar un pedido existente, ahora se mantiene la moneda en la que se realizó el pedido. No hay nada que configurar.]]></summary>
+        <content type="html"><![CDATA[<p>La versión 2.4.0 permite que otros plugins conviertan importes con los tipos de cambio de tu propia tienda y que excluyan un producto de su precio fijo. Al pagar un pedido existente, ahora se mantiene la moneda en la que se realizó el pedido. No hay nada que configurar.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="una-api-de-conversión-para-otros-plugins">Una API de conversión para otros plugins<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.0-release#una-api-de-conversi%C3%B3n-para-otros-plugins" class="hash-link" aria-label="Enlace directo al Una API de conversión para otros plugins" title="Enlace directo al Una API de conversión para otros plugins" translate="no">​</a></h2>
+<p>Un plugin que muestra o cobra sus propios importes, como un plugin de reservas o de alquiler, ahora puede convertirlos con cuatro funciones: <code>mhmcs_convert()</code>, <code>mhmcs_can_convert()</code>, <code>mhmcs_get_rate()</code> y <code>mhmcs_get_decimals()</code>. <code>mhmcs_convert()</code> usa el mismo tipo de cambio, recargo y regla de redondeo que tu tienda aplica a una línea del carrito, de modo que el importe que muestra otro plugin coincide con lo que cobra el carrito. Una moneda en la que no se puede vender se rechaza indicando un motivo, en lugar de devolver una cifra incorrecta. Tienes los detalles en la nueva página <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/docs/developers">Para desarrolladores</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="otro-plugin-puede-excluir-un-producto-de-su-precio-fijo">Otro plugin puede excluir un producto de su precio fijo<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.0-release#otro-plugin-puede-excluir-un-producto-de-su-precio-fijo" class="hash-link" aria-label="Enlace directo al Otro plugin puede excluir un producto de su precio fijo" title="Enlace directo al Otro plugin puede excluir un producto de su precio fijo" translate="no">​</a></h2>
+<p>Un <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/docs/fixed-prices">precio fijo por producto</a> sustituye al precio convertido. Eso es lo correcto para un producto normal, pero no para un producto cuyo importe establece otro plugin en cada línea del carrito, como una reserva cuyo precio varía en cada reserva. El nuevo filtro <code>mhmcs_use_fixed_price</code> permite a ese plugin indicar «convierte el precio de este producto con el tipo de cambio». No cambia nada a menos que un plugin use el filtro.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="al-pagar-un-pedido-existente-se-mantiene-su-moneda">Al pagar un pedido existente se mantiene su moneda<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.0-release#al-pagar-un-pedido-existente-se-mantiene-su-moneda" class="hash-link" aria-label="Enlace directo al Al pagar un pedido existente se mantiene su moneda" title="Enlace directo al Al pagar un pedido existente se mantiene su moneda" translate="no">​</a></h2>
+<p>Cuando un pedido que ya existe se paga a través de la finalización de compra por bloques, por ejemplo desde un enlace de pago abierto en otro dispositivo o un pedido que otro plugin ha creado en una moneda concreta, el plugin registraba en él la moneda del visitante que pagaba. La moneda y el tipo de cambio registrados en el pedido podían entonces no coincidir con sus totales. Ahora el pedido mantiene la moneda en la que se realizó. La finalización de compra normal no cambia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="también-en-esta-versión">También en esta versión<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.0-release#tambi%C3%A9n-en-esta-versi%C3%B3n" class="hash-link" aria-label="Enlace directo al También en esta versión" title="Enlace directo al También en esta versión" translate="no">​</a></h2>
+<p>La pestaña Acerca de ahora indica los cuatro idiomas en los que está escrita esta documentación: inglés, turco, alemán y español.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.0" target="_blank" rel="noopener noreferrer" class="">2.4.0 en GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Versión" term="Versión"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Currency Switcher 2.3.2: encabezados de columna más limpios, probado con WooCommerce 11.3]]></title>
         <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.3.2-release</id>
