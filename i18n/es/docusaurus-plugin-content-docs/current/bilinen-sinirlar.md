@@ -53,3 +53,15 @@ Un pedido se guarda en la moneda en la que pagó el cliente, y WooCommerce Analy
 ### Los visitantes conectados se convierten en el servidor
 
 Los visitantes conectados siguen la ruta del servidor, lo cual es correcto siempre que tu caché haga lo que hacen casi todas: no servir nunca páginas en caché a usuarios conectados. Una caché perimetral o una CDN configurada para almacenar en caché sin mirar las cookies es la excepción, y en ese caso la página convertida de un visitante conectado puede almacenarse y servirse a otros. Si usas caché perimetral, confirma que varía según la cookie de inicio de sesión.
+
+## Cambiar la moneda base de la tienda
+
+Desde la 2.4.1, una moneda cuyo tipo de cambio pertenece a la moneda base anterior se oculta hasta que se actualice ese tipo; consulta [Cuando cambia la moneda base de tu tienda](/docs/managing-currencies#base-currency-change). Hay dos casos que escapan a esa comprobación. Si te encuentras en alguno de ellos, revisa tú mismo los tipos de cambio.
+
+### Un cambio hecho cuando el plugin no podía detectarlo
+
+El plugin se entera de un cambio porque vigila el ajuste de WooCommerce y compara cada tipo con la moneda base respecto a la que se introdujo o sincronizó. Si la moneda base se cambió con el plugin inactivo, o mediante una importación de la base de datos, y el plugin nunca había guardado una lista de monedas, no hay nada que comparar y los tipos se consideran actuales.
+
+### Tipos manuales introducidos antes de la 2.4.1 {/* #manual-rates-before-241 */}
+
+Un tipo manual no guarda su moneda base si el plugin no vio el cambio. Si cambiaste la moneda base mientras usabas la 2.4.0 y desde entonces se ha ejecutado una sincronización, tus tipos manuales parecen actuales aunque se introdujeron respecto a la anterior. Abre **Gestionar monedas** y compruébalos.

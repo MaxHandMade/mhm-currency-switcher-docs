@@ -53,3 +53,15 @@ Bir sipariş, müşterinin ödediği para biriminde saklanır ve WooCommerce Ana
 ### Oturum açmış ziyaretçiler sunucuda çevrilir
 
 Oturum açmış ziyaretçiler sunucu tarafı yolu izler; bu, önbelleğiniz neredeyse hepsinin yaptığı gibi davranıp oturum açmış kullanıcılara asla önbelleğe alınmış sayfa sunmadığı sürece doğrudur. Çerezlere bakmadan önbelleğe alan bir kenar (edge) önbelleği veya CDN bir istisnadır ve orada oturum açmış bir ziyaretçinin çevrilmiş sayfası saklanıp başkalarına sunulabilir. Kenarda önbelleğe alıyorsanız, oturum çerezine göre farklılaştığını (vary) doğrulayın.
+
+## Mağazanın ana para birimini değiştirmek
+
+2.4.1 sürümünden beri, kuru önceki ana para birimine ait olan bir para birimi, kuru güncellenene kadar gizlenir; bkz. [Mağazanızın ana para birimi değiştiğinde](/docs/managing-currencies#base-currency-change). İki durum bu denetimden kaçar. Bunlardan birinin ardından kurlarınızı kendiniz kontrol edin.
+
+### Eklentinin fark edemediği sırada yapılan değişiklik
+
+Eklenti değişikliği iki yolla öğrenir: WooCommerce ayarını izleyerek ve her kuru, girildiği ya da senkronize edildiği ana para birimiyle karşılaştırarak. Ana para birimi eklenti devre dışıyken ya da bir veritabanı içe aktarımıyla değiştirildiyse ve eklenti daha önce hiç para birimi listesi kaydetmediyse karşılaştıracak bir şey yoktur; kurlar güncel sayılır.
+
+### 2.4.1'den önce girilmiş manuel kurlar {/* #manual-rates-before-241 */}
+
+Eklenti değişikliği görmediyse manuel bir kurda hangi ana para birimine göre girildiğinin kaydı yoktur. Ana para birimini 2.4.0 kullanırken değiştirdiyseniz ve o zamandan beri bir senkronizasyon çalıştıysa manuel kurlarınız, eski ana para birimine göre girilmiş olsalar da güncel görünür. **Para Birimlerini Yönet** sekmesini açıp kontrol edin.

@@ -53,3 +53,15 @@ An order is stored in the currency the customer paid in, and WooCommerce Analyti
 ### Logged-in visitors are converted on the server
 
 Logged-in visitors take the server-side path, which is correct as long as your cache does what nearly all of them do and never serves cached pages to logged-in users. An edge cache or CDN configured to cache without looking at cookies is the exception, and there a logged-in visitor's converted page can be stored and served on. If you cache at the edge, confirm it varies on the login cookie.
+
+## Changing the store's base currency
+
+Since 2.4.1 a currency whose rate belongs to the previous base is hidden until its rate is updated; see [When your store's base currency changes](/docs/managing-currencies#base-currency-change). Two cases slip past that check. Look at your rates yourself after either of them.
+
+### A change made while the plugin could not notice it
+
+The plugin learns of a change by watching the WooCommerce setting and by comparing each rate with the base it was entered or synced against. If the base was changed while the plugin was inactive, or by a database import, and the plugin had never saved a currency list before, there is nothing to compare and the rates are treated as current.
+
+### Manual rates entered before 2.4.1 {/* #manual-rates-before-241 */}
+
+A manual rate carries no record of its base unless the plugin saw the change. If you changed the base currency while running 2.4.0 and a sync has run since, your manual rates look up to date although they were entered against the old base. Open **Manage Currencies** and check them.

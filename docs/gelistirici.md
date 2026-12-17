@@ -36,6 +36,7 @@ Currency codes are trimmed and upper-cased. A code that is not three letters is 
 | `disabled` | The currency is configured but not enabled. |
 | `no_usable_rate` | The rate is zero or below, or the fee brings the effective rate there. |
 | `not_finite` | The converted amount is infinite or not a number. |
+| `stale_base` | *Since 2.4.1.* The rate was entered, or last synced, against an earlier base currency. It is not used until it is synced again or confirmed, because it would give a wrong amount. |
 
 The set of reasons is open. A later version may add reasons, so treat a reason you do not know as a plain "cannot convert". The message is English, meant for developers, and contains only a normalised three-letter code, never arbitrary caller input.
 
@@ -78,7 +79,7 @@ They answer different questions. `mhmcs_can_convert( 'EUR' )` asks "can this sho
 ## Limits
 
 - Multisite: calling the API after `switch_to_blog()` is not supported. The plugin loads the currency list once per request, so it keeps describing the site the request started on.
-- If the shop's base currency is changed in WooCommerce, the API follows the storefront's current rule for the new base. It adds no protection of its own.
+- If the shop's base currency is changed in WooCommerce, the API follows the storefront's current rule for the new base. Since 2.4.1 a currency whose rate is still based on the earlier base is unavailable (`stale_base`) until its rate is synced or confirmed against the new one; see [When your store's base currency changes](/docs/managing-currencies#base-currency-change).
 - The base is the `woocommerce_currency` option read with `get_option()`, so an `option_woocommerce_currency` filter applies. `get_woocommerce_currency()` is the currency being displayed, which on a cacheable page is the base even when the visitor chose another currency.
 
 ## The `mhmcs_use_fixed_price` filter

@@ -36,6 +36,7 @@ Para birimi kodlarındaki boşluklar kırpılır ve kodlar büyük harfe çevril
 | `disabled` | Para birimi yapılandırılmış ancak etkin değil. |
 | `no_usable_rate` | Kur sıfır ya da daha düşük veya komisyon etkin kuru bu düzeye indiriyor. |
 | `not_finite` | Dönüştürülen tutar sonsuz ya da bir sayı değil. |
+| `stale_base` | *2.4.1 sürümünden beri.* Kur, önceki bir ana para birimine göre girilmiş ya da en son ona göre senkronize edilmiş. Yanlış tutar vereceği için yeniden senkronize edilene veya onaylanana kadar kullanılmaz. |
 
 Nedenler kümesi kapalı değildir. Sonraki bir sürüm yeni nedenler ekleyebilir; bu yüzden bilinmeyen bir neden düz bir "dönüştürülemiyor" olarak ele alınmalıdır. İleti İngilizcedir, geliştiricilere yöneliktir ve hiçbir zaman çağıranın rastgele girdisini değil, yalnızca normalleştirilmiş üç harfli bir kodu içerir.
 
@@ -78,7 +79,7 @@ Bunlar farklı sorulara yanıt verir. `mhmcs_can_convert( 'EUR' )`, "bu mağaza 
 ## Sınırlamalar
 
 - Çoklu site: API'nin `switch_to_blog()` sonrasında çağrılması desteklenmez. Eklenti para birimi listesini istek başına bir kez yükler; bu nedenle isteğin başladığı siteyi tanımlamaya devam eder.
-- Mağazanın ana para birimi WooCommerce'te değiştirilirse API, yeni ana para birimi için mağaza vitrininin geçerli kuralını izler. Kendine ait ek bir koruma eklemez.
+- Mağazanın ana para birimi WooCommerce'te değiştirilirse API, yeni ana para birimi için mağaza vitrininin geçerli kuralını izler. 2.4.1 sürümünden beri, kuru hâlâ önceki ana para birimine dayanan bir para birimi, kuru yenisine göre senkronize edilene ya da onaylanana kadar kullanılamaz (`stale_base`); bkz. [Mağazanızın ana para birimi değiştiğinde](/docs/managing-currencies#base-currency-change).
 - Ana para birimi, `get_option()` ile okunan `woocommerce_currency` seçeneğidir; bu nedenle bir `option_woocommerce_currency` filtresi uygulanır. `get_woocommerce_currency()` görüntülenen para birimidir; önbelleğe alınabilir bir sayfada, ziyaretçi başka bir para birimi seçmiş olsa bile bu ana para birimidir.
 
 ## `mhmcs_use_fixed_price` filtresi

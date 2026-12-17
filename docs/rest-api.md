@@ -41,6 +41,7 @@ It's unauthenticated by design — the pages it serves are read by logged-out vi
 | POST | `/settings` | Save plugin settings |
 | GET | `/currencies` | Fetch the base currency and configured currencies |
 | POST | `/currencies` | Save currencies |
+| POST | `/currencies/confirm-rate` | Mark one saved manual rate as correct for the current base currency *(2.4.1)* |
 | POST | `/rates/sync` | Fetch and update rates from source |
 | GET | `/rates/preview` | Raw and effective rate per currency |
 | POST | `/rates/preview` | Same, for a submitted (unsaved) configuration — saves nothing |

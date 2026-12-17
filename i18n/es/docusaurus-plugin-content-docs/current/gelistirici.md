@@ -36,6 +36,7 @@ A los códigos de moneda se les quitan los espacios y se pasan a mayúsculas. Un
 | `disabled` | La moneda está configurada pero no activada. |
 | `no_usable_rate` | El tipo de cambio es cero o inferior, o el recargo lleva el tipo de cambio efectivo a ese valor. |
 | `not_finite` | El importe convertido es infinito o no es un número. |
+| `stale_base` | *Desde la 2.4.1.* El tipo de cambio se introdujo, o se sincronizó por última vez, respecto a una moneda base anterior. No se usa hasta que se sincronice de nuevo o se confirme, porque daría un importe incorrecto. |
 
 El conjunto de motivos es abierto. Una versión posterior puede añadir motivos, así que trata un motivo que no conozcas como un simple «no se puede convertir». El mensaje está en inglés, está pensado para desarrolladores y solo contiene un código normalizado de tres letras, nunca datos arbitrarios del llamante.
 
@@ -78,7 +79,7 @@ Responden a preguntas distintas. `mhmcs_can_convert( 'EUR' )` pregunta «¿puede
 ## Límites
 
 - Multisitio: no se admite llamar a la API después de `switch_to_blog()`. El plugin carga la lista de monedas una vez por petición, así que sigue describiendo el sitio en el que empezó la petición.
-- Si se cambia la moneda base de la tienda en WooCommerce, la API sigue la regla actual de la tienda para la nueva moneda base. No añade ninguna protección propia.
+- Si se cambia la moneda base de la tienda en WooCommerce, la API sigue la regla actual de la tienda para la nueva moneda base. Desde la 2.4.1, una moneda cuyo tipo de cambio sigue basado en la moneda base anterior no está disponible (`stale_base`) hasta que ese tipo se sincronice o se confirme respecto a la nueva; consulta [Cuando cambia la moneda base de tu tienda](/docs/managing-currencies#base-currency-change).
 - La moneda base es la opción `woocommerce_currency` leída con `get_option()`, así que se aplica un filtro `option_woocommerce_currency`. `get_woocommerce_currency()` es la moneda que se está mostrando, que en una página almacenable en caché es la moneda base aunque el visitante haya elegido otra moneda.
 
 ## El filtro `mhmcs_use_fixed_price`
