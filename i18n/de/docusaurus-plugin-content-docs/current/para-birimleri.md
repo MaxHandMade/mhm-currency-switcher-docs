@@ -71,6 +71,19 @@ Jede Zeile hat eine Statuszeile, und der Tab-Kopf zeigt ein Zusammenfassungs-Bad
 „Noch keine Synchronisierung erfasst“ bedeutet genau das – es gibt keinen Eintrag. Es wird nicht behauptet, dass nie eine Synchronisierung lief.
 Das ist die ehrliche Lesart bei einem Shop, der von einer Version aktualisiert wurde, die keinen Zeitstempel gespeichert hat.
 
+## Wenn sich die Basiswährung deines Shops ändert {/* #base-currency-change */}
+
+*Seit 2.4.1.*
+
+Jeder Kurs gehört zu der Basiswährung, gegenüber der er eingegeben oder synchronisiert wurde. Änderst du die Basiswährung unter **WooCommerce > Einstellungen > Allgemein**, würden deine vorhandenen Kurse falsche Preise ergeben. Das Plugin blendet deshalb jede Währung aus, deren Kurs noch auf der alten Basis beruht: Der Währungsumschalter listet sie nicht auf, und Besucher sehen die Preise in der neuen Basiswährung. Bereits vorhandene Bestellungen sind nicht betroffen.
+
+Solange noch etwas aussteht, erscheint ein Hinweis auf den Admin-Seiten, und **Währungen verwalten** nennt die ausgeblendeten Währungen. So holst du sie zurück:
+
+- **Automatische** Kurse: Kurz nach der Änderung läuft von selbst eine Synchronisierung. Wenn du nicht warten möchtest, klicke auf **Kurse jetzt synchronisieren**. Liefert die Quelle für eine Währung keinen Kurs, bietet ihre Zeile **Erneut versuchen** an; alternativ kannst du den Typ auf **Manuell** setzen und den Kurs selbst eingeben.
+- **Manuelle** Kurse: Eine Synchronisierung lässt sie unverändert. Gib den neuen Kurs ein und speichere, oder klicke in der Zeile auf **Dieser Kurs ist für … korrekt**, wenn die Zahl für die neue Basis bereits stimmt.
+
+Der Hinweis lässt sich nicht ausblenden. Er verschwindet, sobald keine aktivierte Währung mehr wartet.
+
 ## Eine Währung hinzufügen
 
 1. Klicke auf **+ Neue Währung**.
@@ -86,7 +99,7 @@ Eine neu hinzugefügte Währung startet mit: aktiviert, Kurstyp **Automatisch**,
 - **Automatisch** – das Kursfeld ist schreibgeschützt; sein Wert stammt aus einer Synchronisierung.
 - **Manuell** – du gibst den Kurs selbst ein, mit bis zu 6 Nachkommastellen.
 
-Eine Synchronisierung aktualisiert den Kurs jeder Währung unabhängig von ihrem Typ. Ein manuell eingegebener Kurs kann also bei der nächsten Synchronisierung überschrieben werden – prüfe ihn danach, wenn das für dich wichtig ist.
+Eine Synchronisierung aktualisiert nur **automatische** Kurse. Ein **manueller** Kurs behält den eingegebenen Wert, bis du ihn selbst änderst.
 
 ## Aufschläge
 

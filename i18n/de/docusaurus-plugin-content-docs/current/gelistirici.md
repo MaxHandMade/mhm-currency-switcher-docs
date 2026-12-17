@@ -36,6 +36,7 @@ Währungscodes werden von Leerzeichen bereinigt und in Großbuchstaben umgewande
 | `disabled` | Die Währung ist konfiguriert, aber nicht aktiviert. |
 | `no_usable_rate` | Der Kurs ist null oder kleiner, oder der Aufschlag bringt den effektiven Kurs dorthin. |
 | `not_finite` | Der umgerechnete Betrag ist unendlich oder keine Zahl. |
+| `stale_base` | *Seit 2.4.1.* Der Kurs wurde gegenüber einer früheren Basiswährung eingegeben oder zuletzt synchronisiert. Er wird erst wieder verwendet, wenn er neu synchronisiert oder bestätigt wurde, weil er sonst einen falschen Betrag ergäbe. |
 
 Die Menge der Gründe ist offen. Eine spätere Version kann weitere Gründe hinzufügen, behandle einen Grund, den du nicht kennst, daher einfach als „kann nicht umrechnen“. Die Meldung ist auf Englisch, richtet sich an Entwickler und enthält nur einen normalisierten dreibuchstabigen Code, niemals beliebige Eingaben des Aufrufers.
 
@@ -78,7 +79,7 @@ Sie beantworten unterschiedliche Fragen. `mhmcs_can_convert( 'EUR' )` fragt „K
 ## Einschränkungen
 
 - Multisite: Ein Aufruf der API nach `switch_to_blog()` wird nicht unterstützt. Das Plugin lädt die Währungsliste einmal pro Anfrage und beschreibt daher weiterhin die Website, auf der die Anfrage begonnen hat.
-- Wenn die Basiswährung des Shops in WooCommerce geändert wird, folgt die API der aktuellen Regel der Storefront für die neue Basis. Sie fügt keinen eigenen Schutz hinzu.
+- Wenn die Basiswährung des Shops in WooCommerce geändert wird, folgt die API der aktuellen Regel der Storefront für die neue Basis. Seit 2.4.1 ist eine Währung, deren Kurs noch auf der früheren Basis beruht, nicht verfügbar (`stale_base`), bis ihr Kurs gegenüber der neuen Basis synchronisiert oder bestätigt wurde; siehe [Wenn sich die Basiswährung deines Shops ändert](/docs/managing-currencies#base-currency-change).
 - Die Basis ist die Option `woocommerce_currency`, gelesen mit `get_option()`, sodass ein `option_woocommerce_currency`-Filter greift. `get_woocommerce_currency()` ist die gerade angezeigte Währung, die auf einer cachebaren Seite die Basis ist, selbst wenn der Besucher eine andere Währung gewählt hat.
 
 ## Der `mhmcs_use_fixed_price`-Filter

@@ -85,6 +85,7 @@ Mağazanız bir ters proxy veya CDN arkasındaysa ve her ziyaretçi aynı adrest
 | POST | `/settings` | Eklenti ayarlarını kaydeder |
 | GET | `/currencies` | Ana para birimini ve yapılandırılmış para birimlerini getirir |
 | POST | `/currencies` | Para birimlerini kaydeder |
+| POST | `/currencies/confirm-rate` | Kaydedilmiş tek bir manuel kuru, geçerli ana para birimi için doğru olarak işaretler *(2.4.1)* |
 | POST | `/rates/sync` | Kurları kaynaktan çekip günceller |
 | GET | `/rates/preview` | Her para birimi için ham ve efektif kuru döndürür |
 | POST | `/rates/preview` | Aynısını, henüz kaydedilmemiş gönderilen bir yapılandırma için döndürür — hiçbir şey kaydetmez |

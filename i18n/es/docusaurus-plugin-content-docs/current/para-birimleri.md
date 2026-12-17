@@ -71,6 +71,19 @@ Cada fila lleva una línea de estado y la cabecera de la pestaña muestra una et
 «Aún no se ha registrado ninguna sincronización» significa exactamente eso: que no hay registro. No afirma que nunca se haya ejecutado una sincronización,
 que es la interpretación honesta en una tienda que se actualiza desde una versión que no guardaba marcas de tiempo.
 
+## Cuando cambia la moneda base de tu tienda {/* #base-currency-change */}
+
+*Desde la 2.4.1.*
+
+Cada tipo de cambio pertenece a la moneda base respecto a la que se introdujo o sincronizó. Si cambias la moneda base en **WooCommerce > Ajustes > General**, los tipos que ya tienes darían precios incorrectos. Por eso el plugin oculta todas las monedas cuyo tipo de cambio sigue basado en la anterior: el selector no las muestra y los visitantes ven los precios en la nueva moneda base. Los pedidos que ya tienes no se ven afectados.
+
+Mientras quede algo pendiente, aparece un aviso en las pantallas de administración y **Gestionar monedas** indica qué monedas están ocultas. Para recuperarlas:
+
+- Tipos **automáticos**: poco después del cambio se ejecuta una sincronización por sí sola. Si no quieres esperar, haz clic en **Sincronizar tipos de cambio ahora**. Si la fuente no devuelve el tipo de una moneda, su fila ofrece **Inténtalo de nuevo**; también puedes cambiar el tipo a **Manual** e introducirlo tú mismo.
+- Tipos **manuales**: la sincronización no los modifica. Introduce el nuevo tipo y guarda o, si el número ya es correcto para la nueva moneda base, haz clic en **Este tipo de cambio es correcto para …** en esa fila.
+
+El aviso no se puede descartar. Desaparece cuando ya no queda ninguna moneda activada pendiente.
+
 ## Añadir una moneda
 
 1. Haz clic en **+ Nueva moneda**.
@@ -86,7 +99,7 @@ Una moneda recién añadida empieza así: activada, tipo de tasa **Automático**
 - **Automático**: el campo del tipo de cambio es de solo lectura; su valor procede de una sincronización.
 - **Manual**: escribes tú mismo el tipo de cambio, con hasta 6 decimales.
 
-La sincronización actualiza el tipo de cambio de todas las monedas, sea cual sea su tipo, así que un tipo de cambio introducido manualmente puede sobrescribirse en la siguiente sincronización; compruébalo después si es importante para ti.
+La sincronización solo actualiza los tipos **automáticos**. Un tipo **manual** conserva el valor que escribiste hasta que lo cambies tú.
 
 ## Recargos
 

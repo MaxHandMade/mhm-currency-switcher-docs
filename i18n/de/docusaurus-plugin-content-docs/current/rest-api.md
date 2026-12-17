@@ -41,6 +41,7 @@ Der Endpunkt ist bewusst nicht authentifiziert – die Seiten, die er bedient, w
 | POST | `/settings` | Plugin-Einstellungen speichern |
 | GET | `/currencies` | Basiswährung und konfigurierte Währungen abrufen |
 | POST | `/currencies` | Währungen speichern |
+| POST | `/currencies/confirm-rate` | Einen gespeicherten manuellen Kurs als korrekt für die aktuelle Basiswährung markieren *(2.4.1)* |
 | POST | `/rates/sync` | Kurse von der Quelle abrufen und aktualisieren |
 | GET | `/rates/preview` | Roher und effektiver Kurs pro Währung |
 | POST | `/rates/preview` | Dasselbe für eine übermittelte (nicht gespeicherte) Konfiguration – speichert nichts |

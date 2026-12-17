@@ -72,6 +72,19 @@ Her satırda bir durum satırı, sekme başlığında ise bir özet rozeti bulun
 "Henüz senkron kaydı yok" tam olarak bunu söyler: **kayıt yok**. Bir senkronun hiç koşmadığını
 iddia etmez — zaman damgası tutmayan bir sürümden yükselen mağazada doğru olan da budur.
 
+## Mağazanızın Ana Para Birimi Değiştiğinde {/* #base-currency-change */}
+
+*2.4.1 ile geldi.*
+
+Her kur, girildiği ya da senkronize edildiği sıradaki ana para birimine aittir. Ana para birimini **WooCommerce > Ayarlar > Genel** altından değiştirirseniz elinizdeki kurlar yanlış fiyat üretir. Bu yüzden eklenti, kuru hâlâ eski ana para birimine dayanan her para birimini gizler: para birimi değiştirici onu listelemez, ziyaretçiler fiyatları yeni ana para biriminde görür. Mevcut siparişleriniz etkilenmez.
+
+Bekleyen bir para birimi olduğu sürece yönetim ekranlarında bir bildirim görünür ve **Para Birimlerini Yönet** hangi para birimlerinin gizlendiğini gösterir. Geri getirmek için:
+
+- **Otomatik** kurlar: değişiklikten kısa süre sonra kendiliğinden bir senkronizasyon çalışır. Beklemek istemezseniz **Kurları şimdi eşitle** düğmesine tıklayın. Kaynak bir para birimi için kur döndürmezse o satırda **Yeniden dene** çıkar; isterseniz türü **Manuel** yapıp kuru kendiniz girebilirsiniz.
+- **Manuel** kurlar: senkronizasyon bunlara dokunmaz. Yeni kuru girip kaydedin ya da yazılı değer yeni ana para birimi için zaten doğruysa o satırdaki **Bu kur doğru (… baz alınarak)** düğmesine tıklayın.
+
+Bildirim elle kapatılamaz; etkin para birimlerinin hiçbiri beklemediğinde kendiliğinden kaybolur.
+
 ## Yeni Para Birimi Ekleme
 
 1. **+ Yeni Para Birimi** düğmesine tıklayın
@@ -87,7 +100,7 @@ Yeni eklenen para birimi şu değerlerle gelir: etkin, kur türü **Otomatik**, 
 - **Otomatik:** Kur alanı düzenlenemez; değer kur senkronizasyonundan gelir.
 - **Manuel:** Kuru kendiniz yazarsınız. Alan 6 ondalık basamağa kadar değer kabul eder.
 
-> **Dikkat:** Kur senkronizasyonu, kur türü ayrımı yapmadan API'den dönen tüm para birimlerinin kurunu günceller. Elle girdiğiniz bir kurun korunmasını istiyorsanız senkronizasyondan sonra değeri kontrol edin.
+Senkronizasyon yalnızca **Otomatik** kurları günceller. **Manuel** bir kur, siz değiştirene kadar yazdığınız değerde kalır.
 
 ## Komisyon Türleri
 

@@ -71,6 +71,19 @@ Each row carries a status line, and the tab header carries a summary pill:
 "No sync recorded yet" means exactly that — no record. It does not claim a sync never ran,
 which is the honest reading on a shop upgrading from a version that kept no timestamp.
 
+## When your store's base currency changes {/* #base-currency-change */}
+
+*Since 2.4.1.*
+
+Every rate belongs to the base currency it was entered or synced against. If you change the base currency under **WooCommerce > Settings > General**, the rates you already have would produce wrong prices. The plugin therefore hides every currency whose rate is still based on the old base: the switcher does not list it and visitors see prices in the new base currency. Orders you already have are not affected.
+
+While anything is waiting, a notice appears on the admin screens and **Manage Currencies** names the currencies that are hidden. To bring them back:
+
+- **Auto** rates: one sync runs on its own shortly after the change. To avoid waiting, click **Sync rates now**. If the source does not return a rate for a currency, its row offers **Try again**, or you can set it to **Manual** and enter the rate yourself.
+- **Manual** rates: a sync does not touch them. Enter the new rate and save, or, if the number is already right for the new base, click **This rate is correct for …** on that row.
+
+The notice cannot be dismissed. It disappears once no enabled currency is waiting.
+
 ## Add a currency
 
 1. Click **+ New Currency**.
@@ -86,7 +99,7 @@ A newly added currency starts with: enabled, rate type **Auto**, fee **None**, r
 - **Auto** — the rate field is read-only; its value comes from a sync.
 - **Manual** — you type the rate yourself, up to 6 decimal places.
 
-Syncing updates every currency's rate regardless of its type, so a manually entered rate can be overwritten by the next sync — check it afterwards if that matters to you.
+Syncing updates **Auto** rates only. A **Manual** rate keeps the value you typed until you change it yourself.
 
 ## Fees
 

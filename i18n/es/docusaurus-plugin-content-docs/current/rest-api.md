@@ -41,6 +41,7 @@ No requiere autenticación por diseño (las páginas que sirve las leen visitant
 | POST | `/settings` | Guarda los ajustes del plugin |
 | GET | `/currencies` | Obtiene la moneda base y las monedas configuradas |
 | POST | `/currencies` | Guarda las monedas |
+| POST | `/currencies/confirm-rate` | Marca un tipo de cambio manual guardado como correcto para la moneda base actual *(2.4.1)* |
 | POST | `/rates/sync` | Obtiene y actualiza los tipos de cambio desde la fuente |
 | GET | `/rates/preview` | Tipo de cambio bruto y efectivo por moneda |
 | POST | `/rates/preview` | Lo mismo, para una configuración enviada (sin guardar); no guarda nada |

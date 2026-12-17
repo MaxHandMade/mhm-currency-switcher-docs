@@ -53,3 +53,15 @@ Eine Bestellung wird in der Währung gespeichert, in der der Kunde bezahlt hat, 
 ### Angemeldete Besucher werden auf dem Server umgerechnet
 
 Angemeldete Besucher durchlaufen den serverseitigen Weg. Das ist korrekt, solange dein Cache das tut, was nahezu alle Caches tun, und angemeldeten Benutzern nie gecachte Seiten ausliefert. Ein Edge-Cache oder CDN, das so konfiguriert ist, dass es ohne Berücksichtigung von Cookies cacht, ist die Ausnahme; dort kann die umgerechnete Seite eines angemeldeten Besuchers gespeichert und weiter ausgeliefert werden. Wenn du am Edge cachst, stelle sicher, dass der Cache nach dem Anmelde-Cookie unterscheidet.
+
+## Die Basiswährung des Shops ändern
+
+Seit 2.4.1 wird eine Währung, deren Kurs zur vorherigen Basis gehört, ausgeblendet, bis ihr Kurs aktualisiert ist; siehe [Wenn sich die Basiswährung deines Shops ändert](/docs/managing-currencies#base-currency-change). Zwei Fälle entgehen dieser Prüfung. Sieh dir deine Kurse in beiden Fällen selbst an.
+
+### Eine Änderung, die das Plugin nicht bemerken konnte
+
+Das Plugin erfährt von einer Änderung, indem es die WooCommerce-Einstellung beobachtet und jeden Kurs mit der Basis vergleicht, gegenüber der er eingegeben oder synchronisiert wurde. Wurde die Basis geändert, während das Plugin inaktiv war, oder durch einen Datenbankimport, und hatte das Plugin zuvor noch nie eine Währungsliste gespeichert, gibt es nichts zu vergleichen, und die Kurse gelten als aktuell.
+
+### Manuelle Kurse aus der Zeit vor 2.4.1 {/* #manual-rates-before-241 */}
+
+Ein manueller Kurs enthält keine Angabe zu seiner Basis, wenn das Plugin die Änderung nicht gesehen hat. Hast du die Basiswährung unter 2.4.0 geändert und ist seitdem eine Synchronisierung gelaufen, wirken deine manuellen Kurse aktuell, obwohl sie gegenüber der alten Basis eingegeben wurden. Öffne **Währungen verwalten** und prüfe sie.
