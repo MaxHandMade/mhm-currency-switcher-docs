@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog</id>
     <title>MHM Currency Switcher Release Notes</title>
-    <updated>2026-12-05T12:00:00.000Z</updated>
+    <updated>2026-12-17T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog"/>
     <subtitle>MHM Currency Switcher release notes</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.1 – keine falschen Preise nach einem Wechsel der Basiswährung]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.4.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.4.1-release"/>
+        <updated>2026-12-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.4.1 schützt deine Preise, wenn sich die Basiswährung des Shops ändert: Eine Währung, deren Kurs noch zur alten Basis gehört, wird ausgeblendet, bis dieser Kurs aktualisiert ist. Das Plugin ist außerdem mit WordPress 7.2 getestet.]]></summary>
+        <content type="html"><![CDATA[<p>2.4.1 schützt deine Preise, wenn sich die Basiswährung des Shops ändert: Eine Währung, deren Kurs noch zur alten Basis gehört, wird ausgeblendet, bis dieser Kurs aktualisiert ist. Das Plugin ist außerdem mit WordPress 7.2 getestet.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="eine-währung-mit-veraltetem-kurs-wird-ausgeblendet-statt-mit-falschem-preis-angezeigt">Eine Währung mit veraltetem Kurs wird ausgeblendet statt mit falschem Preis angezeigt<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.4.1-release#eine-w%C3%A4hrung-mit-veraltetem-kurs-wird-ausgeblendet-statt-mit-falschem-preis-angezeigt" class="hash-link" aria-label="Direkter Link zur Eine Währung mit veraltetem Kurs wird ausgeblendet statt mit falschem Preis angezeigt" title="Direkter Link zur Eine Währung mit veraltetem Kurs wird ausgeblendet statt mit falschem Preis angezeigt" translate="no">​</a></h2>
+<p>Jeder Wechselkurs beruht auf der Basiswährung deines Shops. Hast du die Basiswährung in WooCommerce geändert, blieben die alten Kurse bisher in Gebrauch, bis sie aktualisiert wurden, und die umgerechneten Preise waren so lange falsch. Jetzt merkt sich jeder Kurs seine Basis. Ändert sich die Basis, blendet das Plugin jede Währung aus, deren Kurs zur alten gehört, und Besucher sehen die Preise in der neuen Basiswährung. Vorhandene Bestellungen sind nicht betroffen.</p>
+<p>Automatische Kurse kommen durch eine Synchronisierung zurück, die kurz nach der Änderung von selbst läuft, oder sofort, wenn du auf <strong>Kurse jetzt synchronisieren</strong> klickst. Manuelle Kurse kommen zurück, sobald du den neuen Kurs eingibst oder mit einem Klick bestätigst, dass die Zahl bereits stimmt. Ein Hinweis im Adminbereich und der Tab <strong>Währungen verwalten</strong> zeigen, was noch aussteht. Die Schritte findest du unter <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/docs/managing-currencies#base-currency-change">Wenn sich die Basiswährung deines Shops ändert</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vor-dem-update">Vor dem Update<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.4.1-release#vor-dem-update" class="hash-link" aria-label="Direkter Link zur Vor dem Update" title="Direkter Link zur Vor dem Update" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Wenn du die Basiswährung früher geändert hast und seitdem keine Synchronisierung gelaufen ist,</strong> werden deine Währungen mit automatischem Kurs direkt nach dem Update ausgeblendet. Ihre Preise waren bereits falsch. Klicke auf <strong>Kurse jetzt synchronisieren</strong>, um sie zurückzuholen.</li>
+<li class=""><strong>Wenn du sie unter 2.4.0 geändert hast und seitdem eine Synchronisierung gelaufen ist,</strong> prüfe deine manuellen Kurse selbst. Das Plugin kann nicht erkennen, dass sie gegenüber der alten Basis eingegeben wurden. Siehe <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/docs/known-limits#manual-rates-before-241">Bekannte Einschränkungen</a>.</li>
+</ul>
+<p>Wenn du deine Basiswährung nie geändert hast, sieht nichts anders aus.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="für-entwickler">Für Entwickler<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.4.1-release#f%C3%BCr-entwickler" class="hash-link" aria-label="Direkter Link zur Für Entwickler" title="Direkter Link zur Für Entwickler" translate="no">​</a></h2>
+<p>Die <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/docs/developers">Umrechnungs-API</a> meldet eine solche Währung mit dem neuen Grund <code>stale_base</code> als nicht verfügbar. Wenn dein Plugin einen unbekannten Grund bereits als „nicht umrechenbar“ behandelt, musst du nichts ändern.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.1" target="_blank" rel="noopener noreferrer" class="">2.4.1 auf GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Version" term="Version"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Currency Switcher 2.4.0 – eine Umrechnungs-API für andere Plugins]]></title>
         <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.4.0-release</id>

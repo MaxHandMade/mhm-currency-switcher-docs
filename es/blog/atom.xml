@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog</id>
     <title>MHM Currency Switcher Release Notes</title>
-    <updated>2026-12-05T12:00:00.000Z</updated>
+    <updated>2026-12-17T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog"/>
     <subtitle>MHM Currency Switcher release notes</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.1: sin precios incorrectos al cambiar la moneda base]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.1-release"/>
+        <updated>2026-12-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[La versión 2.4.1 protege tus precios cuando cambia la moneda base de la tienda: una moneda cuyo tipo de cambio sigue perteneciendo a la anterior se oculta hasta que se actualice ese tipo. Además, el plugin está probado con WordPress 7.2.]]></summary>
+        <content type="html"><![CDATA[<p>La versión 2.4.1 protege tus precios cuando cambia la moneda base de la tienda: una moneda cuyo tipo de cambio sigue perteneciendo a la anterior se oculta hasta que se actualice ese tipo. Además, el plugin está probado con WordPress 7.2.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="una-moneda-con-un-tipo-de-cambio-desactualizado-se-oculta-en-lugar-de-mostrar-un-precio-incorrecto">Una moneda con un tipo de cambio desactualizado se oculta en lugar de mostrar un precio incorrecto<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.1-release#una-moneda-con-un-tipo-de-cambio-desactualizado-se-oculta-en-lugar-de-mostrar-un-precio-incorrecto" class="hash-link" aria-label="Enlace directo al Una moneda con un tipo de cambio desactualizado se oculta en lugar de mostrar un precio incorrecto" title="Enlace directo al Una moneda con un tipo de cambio desactualizado se oculta en lugar de mostrar un precio incorrecto" translate="no">​</a></h2>
+<p>Cada tipo de cambio se basa en la moneda base de tu tienda. Si cambiabas la moneda base en WooCommerce, los tipos antiguos se seguían usando hasta que se actualizaban y, mientras tanto, los precios convertidos eran incorrectos. Ahora cada tipo recuerda su moneda base. Cuando esta cambia, el plugin oculta todas las monedas cuyo tipo pertenece a la anterior y los visitantes ven los precios en la nueva moneda base. Los pedidos existentes no se ven afectados.</p>
+<p>Los tipos automáticos vuelven con una sincronización que se ejecuta por sí sola poco después del cambio, o al momento si haces clic en <strong>Sincronizar tipos de cambio ahora</strong>. Los manuales vuelven cuando introduces el nuevo tipo o confirmas con un clic que el número ya es correcto. Un aviso en la administración y la pestaña <strong>Gestionar monedas</strong> muestran qué queda pendiente. Los pasos están en <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/docs/managing-currencies#base-currency-change">Cuando cambia la moneda base de tu tienda</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="antes-de-actualizar">Antes de actualizar<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.1-release#antes-de-actualizar" class="hash-link" aria-label="Enlace directo al Antes de actualizar" title="Enlace directo al Antes de actualizar" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Si cambiaste la moneda base hace tiempo y desde entonces no se ha ejecutado ninguna sincronización,</strong> tus monedas con tipo automático se ocultan justo después de actualizar. Sus precios ya eran incorrectos. Haz clic en <strong>Sincronizar tipos de cambio ahora</strong> para recuperarlas.</li>
+<li class=""><strong>Si la cambiaste mientras usabas la 2.4.0 y desde entonces se ha ejecutado una sincronización,</strong> revisa tú mismo los tipos manuales. El plugin no puede saber que se introdujeron respecto a la moneda base anterior. Consulta <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/docs/known-limits#manual-rates-before-241">Límites conocidos</a>.</li>
+</ul>
+<p>Si nunca has cambiado la moneda base, no verás ninguna diferencia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="para-desarrolladores">Para desarrolladores<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.1-release#para-desarrolladores" class="hash-link" aria-label="Enlace directo al Para desarrolladores" title="Enlace directo al Para desarrolladores" translate="no">​</a></h2>
+<p>La <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/es/docs/developers">API de conversión</a> indica que esa moneda no está disponible con el nuevo motivo <code>stale_base</code>. Si tu plugin ya trata un motivo desconocido como «no se puede convertir», no tienes que cambiar nada.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.1" target="_blank" rel="noopener noreferrer" class="">2.4.1 en GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Versión" term="Versión"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Currency Switcher 2.4.0: una API de conversión para otros plugins]]></title>
         <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/es/blog/currency-switcher-v2.4.0-release</id>

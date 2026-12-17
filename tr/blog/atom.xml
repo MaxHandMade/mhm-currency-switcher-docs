@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/tr/blog</id>
     <title>MHM Currency Switcher Sürüm Notları</title>
-    <updated>2026-12-05T12:00:00.000Z</updated>
+    <updated>2026-12-17T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/tr/blog"/>
     <subtitle>MHM Currency Switcher sürüm notları</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/tr/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.1 — ana para birimi değişince yanlış fiyat yok]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.4.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.4.1-release"/>
+        <updated>2026-12-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.4.1, mağazanızın ana para birimi değiştiğinde fiyatlarınızı korur: kuru hâlâ eski ana para birimine ait olan bir para birimi, kuru güncellenene kadar gizlenir. Eklenti WordPress 7.2 ile de test edildi.]]></summary>
+        <content type="html"><![CDATA[<p>2.4.1, mağazanızın ana para birimi değiştiğinde fiyatlarınızı korur: kuru hâlâ eski ana para birimine ait olan bir para birimi, kuru güncellenene kadar gizlenir. Eklenti WordPress 7.2 ile de test edildi.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kuru-eskiyen-para-birimi-yanlış-fiyatla-gösterilmez-gizlenir">Kuru eskiyen para birimi yanlış fiyatla gösterilmez, gizlenir<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.4.1-release#kuru-eskiyen-para-birimi-yanl%C4%B1%C5%9F-fiyatla-g%C3%B6sterilmez-gizlenir" class="hash-link" aria-label="Kuru eskiyen para birimi yanlış fiyatla gösterilmez, gizlenir doğrudan bağlantı" title="Kuru eskiyen para birimi yanlış fiyatla gösterilmez, gizlenir doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her döviz kuru mağazanızın ana para birimine dayanır. Önceki sürümlerde, WooCommerce'te ana para birimini değiştirdiğinizde eski kurlar güncellenene kadar kullanılmaya devam eder, bu sürede dönüştürülen fiyatlar yanlış çıkardı. Artık her kur hangi ana para birimine ait olduğunu hatırlıyor. Ana para birimi değişince eklenti, kuru eskisine ait olan para birimlerini gizler ve ziyaretçiler fiyatları yeni ana para biriminde görür. Mevcut siparişler etkilenmez.</p>
+<p>Otomatik kurlar, değişiklikten kısa süre sonra kendiliğinden çalışan bir senkronizasyonla geri gelir; <strong>Kurları şimdi eşitle</strong> düğmesine tıklarsanız hemen gelir. Manuel kurlar, yeni kuru girdiğinizde ya da yazılı değerin zaten doğru olduğunu tek tıkla onayladığınızda geri gelir. Neyin beklediğini yönetim panelindeki bildirim ve <strong>Para Birimlerini Yönet</strong> sekmesi gösterir. Adımlar: <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/docs/managing-currencies#base-currency-change">Mağazanızın ana para birimi değiştiğinde</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="güncellemeden-önce">Güncellemeden önce<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.4.1-release#g%C3%BCncellemeden-%C3%B6nce" class="hash-link" aria-label="Güncellemeden önce doğrudan bağlantı" title="Güncellemeden önce doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Ana para birimini daha önce değiştirdiyseniz ve o zamandan beri senkronizasyon çalışmadıysa</strong> otomatik kurlu para birimleriniz güncellemenin hemen ardından gizlenir. Fiyatları zaten yanlıştı. Geri getirmek için <strong>Kurları şimdi eşitle</strong> düğmesine tıklayın.</li>
+<li class=""><strong>2.4.0 kullanırken değiştirdiyseniz ve o zamandan beri bir senkronizasyon çalıştıysa</strong> manuel kurlarınızı kendiniz kontrol edin. Eklenti bunların eski ana para birimine göre girildiğini anlayamaz. Bkz. <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/docs/known-limits#manual-rates-before-241">Bilinen sınırlar</a>.</li>
+</ul>
+<p>Ana para biriminizi hiç değiştirmediyseniz hiçbir şey farklı görünmez.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="geliştiriciler-için">Geliştiriciler için<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.4.1-release#geli%C5%9Ftiriciler-i%C3%A7in" class="hash-link" aria-label="Geliştiriciler için doğrudan bağlantı" title="Geliştiriciler için doğrudan bağlantı" translate="no">​</a></h2>
+<p><a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/docs/developers">Dönüştürme API'si</a> böyle bir para birimini yeni <code>stale_base</code> nedeniyle kullanılamaz olarak bildirir. Eklentiniz bilmediği bir nedeni zaten "dönüştürülemiyor" sayıyorsa değiştirmeniz gereken bir şey yok.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.1" target="_blank" rel="noopener noreferrer" class="">GitHub'da 2.4.1</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Sürüm" term="Sürüm"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Currency Switcher 2.4.0 — diğer eklentiler için dönüştürme API'si]]></title>
         <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.4.0-release</id>
@@ -63,7 +90,7 @@
 <p>Eklenti artık İngilizce, Türkçe, Almanca ve İspanyolca geliyor. Almanca ya da İspanyolca bir sitede ayarlar ekranı, menü etiketleri, yönetici bildirimleri ve dönüştürücü o dilde görünüyor. Bkz. <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/docs/installation#diller">Diller</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wordpressorg-çevirileri-ayarlar-ekranına-ulaşıyor">WordPress.org çevirileri ayarlar ekranına ulaşıyor<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.3.1-release#wordpressorg-%C3%A7evirileri-ayarlar-ekran%C4%B1na-ula%C5%9F%C4%B1yor" class="hash-link" aria-label="WordPress.org çevirileri ayarlar ekranına ulaşıyor doğrudan bağlantı" title="WordPress.org çevirileri ayarlar ekranına ulaşıyor doğrudan bağlantı" translate="no">​</a></h2>
 <p><a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a> üzerinde yapılan çeviriler bir dil paketi olarak gelir. Şimdiye kadar ayarlar ekranı, eklentinin kendi taşıdığı dillerde bu paketi yok sayıp hep eklentinin çevirisini gösteriyordu; translate.wordpress.org'da yapılan bir düzeltme oraya hiç ulaşmıyordu. Artık her ekranda öncelik dil paketinde.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="eksik-metin-eklentinin-çevirisine-düşüyor">Eksik metin eklentinin çevirisine düşüyor<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.3.1-release#eksik-metin-eklentinin-%C3%A7evirisine-d%C3%BC%C5%9F%C3%BCyor" class="hash-link" aria-label="Eksik metin eklentinin çevirisine düşüyor doğrudan bağlantı" title="Eksik metin eklentinin çevirisine düşüyor doğrudan bağlantı" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="eksik-metin-eklentinin-çevirisine-düşüyor">Eksik metin eklentinin çevirisine düşüyor<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.3.1-release#eksik-metin-eklentinin-%C3%A7evirisine-d%C3%BC%C5%9F%C3%BCyor" class="hash-link" aria-label="Eksik metin eklentinin çevirisine düşüyor doğrudan bağlantı" title="Eksik metin eklentinin çevirisine düş�üyor doğrudan bağlantı" translate="no">​</a></h2>
 <p>Dil paketi yeni bir sürümün gerisinde kalabilir: sürümde eklenen metin, çevirmenler yetişene kadar İngilizce görünür. Artık bu metin eklentinin kendi çevirisini kullanıyor; dil paketinin taşıdığı her metinde yine paket kazanıyor.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wordpress-66-ve-67">WordPress 6.6 ve 6.7<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/tr/blog/currency-switcher-v2.3.1-release#wordpress-66-ve-67" class="hash-link" aria-label="WordPress 6.6 ve 6.7 doğrudan bağlantı" title="WordPress 6.6 ve 6.7 doğrudan bağlantı" translate="no">​</a></h2>
 <p>WordPress 6.6 ve 6.7'de menü etiketleri, yönetici bildirimleri ve dönüştürücü, eklenti dilinizin çevirisini taşısa bile İngilizce kalıyordu. Artık orada da çevriliyor; eklenti desteklenen her sürümde aynı görünüyor.</p>
