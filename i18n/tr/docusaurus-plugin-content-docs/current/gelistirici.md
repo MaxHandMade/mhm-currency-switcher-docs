@@ -6,7 +6,7 @@ slug: /developers
 
 # Geliştiriciler için
 
-*2.4.0 sürümünden beri.* Eklenti, bir tutarı mağazanın ana para biriminden dönüştürmesi gereken diğer eklentiler için dört genel işlev ve ürün fiyatlarını kendisi belirleyen eklentiler için bir filtre sunar. Bunlar yalnızca WooCommerce etkinken mevcuttur.
+*2.4.0 sürümünden beri.* Eklenti, bir tutarı mağazanın temel para biriminden dönüştürmesi gereken diğer eklentiler için dört genel işlev ve ürün fiyatlarını kendisi belirleyen eklentiler için bir filtre sunar. Bunlar yalnızca WooCommerce etkinken mevcuttur.
 
 Verilen güvence şudur: `mhmcs_convert()`, mağaza vitrininin bir sepet satırı için kullandığı kur, komisyon ve yuvarlama kuralının aynısını kullanır. Bit düzeyinde aynı kayan nokta sonuçları garanti edilmez; miktar, vergi ve WooCommerce'in kendi toplam yuvarlaması sizin formülünüzde kalır. API bir tutarı dönüştürür; bir ürünün [ürüne özel sabit fiyatı](/docs/fixed-prices) hakkında hiçbir şey bilmez.
 
@@ -21,10 +21,10 @@ mhmcs_get_decimals( string $currency ): int
 
 Para birimi kodlarındaki boşluklar kırpılır ve kodlar büyük harfe çevrilir. Üç harf olmayan bir kod, bilinmeyen para birimi olarak değerlendirilir.
 
-- `mhmcs_convert()`, ana para birimindeki bir tutarı etkin kur (komisyon dahil) ve para biriminin yuvarlama kuralıyla hedef para birimine dönüştürür. Ana para birimi için tutar değiştirilmeden döndürülür, sıfır ise `0.0` döndürür. Sonuç, para biriminin ondalık basamaklarına yuvarlanmaz; bunun için `mhmcs_get_decimals()` kullanılmalıdır.
-- `mhmcs_can_convert()`, para birimine dönüştürme yapılıp yapılamayacağını bildirir. Ana para birimi için true döner; diğer durumlarda yalnızca yapılandırılmış, etkin ve kullanılabilir bir kuru olan para birimi için true döner. Hiçbir zaman istisna fırlatmaz.
-- `mhmcs_get_rate()`, eklentinin bir siparişe `_mhmcs_exchange_rate` olarak kaydettiği etkin kuru (komisyon dahil) döndürür. Ana para birimi için bu değer `1.0` olur.
-- `mhmcs_get_decimals()`, para biriminin fiyatlarının kaç ondalık basamakla gösterildiğini döndürür: para biriminin kendi ayarı (0 dahil) ya da para biriminin bir ayarı olmadığında ve ana para biriminde WooCommerce'in `woocommerce_price_num_decimals` seçeneği. Yapılandırılmış ancak devre dışı olan bir para birimi de yanıt verir, çünkü ondalık basamaklar satış izni değil, bir biçimlendirme bilgisidir.
+- `mhmcs_convert()`, temel para birimindeki bir tutarı etkin kur (komisyon dahil) ve para biriminin yuvarlama kuralıyla hedef para birimine dönüştürür. Temel para birimi için tutar değiştirilmeden döndürülür, sıfır ise `0.0` döndürür. Sonuç, para biriminin ondalık basamaklarına yuvarlanmaz; bunun için `mhmcs_get_decimals()` kullanılmalıdır.
+- `mhmcs_can_convert()`, para birimine dönüştürme yapılıp yapılamayacağını bildirir. Temel para birimi için true döner; diğer durumlarda yalnızca yapılandırılmış, etkin ve kullanılabilir bir kuru olan para birimi için true döner. Hiçbir zaman istisna fırlatmaz.
+- `mhmcs_get_rate()`, eklentinin bir siparişe `_mhmcs_exchange_rate` olarak kaydettiği etkin kuru (komisyon dahil) döndürür. Temel para birimi için bu değer `1.0` olur.
+- `mhmcs_get_decimals()`, para biriminin fiyatlarının kaç ondalık basamakla gösterildiğini döndürür: para biriminin kendi ayarı (0 dahil) ya da para biriminin bir ayarı olmadığında ve temel para biriminde WooCommerce'in `woocommerce_price_num_decimals` seçeneği. Yapılandırılmış ancak devre dışı olan bir para birimi de yanıt verir, çünkü ondalık basamaklar satış izni değil, bir biçimlendirme bilgisidir.
 
 ## İstisnalar
 
@@ -36,7 +36,7 @@ Para birimi kodlarındaki boşluklar kırpılır ve kodlar büyük harfe çevril
 | `disabled` | Para birimi yapılandırılmış ancak etkin değil. |
 | `no_usable_rate` | Kur sıfır ya da daha düşük veya komisyon etkin kuru bu düzeye indiriyor. |
 | `not_finite` | Dönüştürülen tutar sonsuz ya da bir sayı değil. |
-| `stale_base` | *2.4.1 sürümünden beri.* Kur, önceki bir ana para birimine göre girilmiş ya da en son ona göre senkronize edilmiş. Yanlış tutar vereceği için yeniden senkronize edilene veya onaylanana kadar kullanılmaz. |
+| `stale_base` | *2.4.1 sürümünden beri.* Kur, önceki bir temel para birimine göre girilmiş ya da en son ona göre senkronize edilmiş. Yanlış tutar vereceği için yeniden senkronize edilene veya onaylanana kadar kullanılmaz. |
 
 Nedenler kümesi kapalı değildir. Sonraki bir sürüm yeni nedenler ekleyebilir; bu yüzden bilinmeyen bir neden düz bir "dönüştürülemiyor" olarak ele alınmalıdır. İleti İngilizcedir, geliştiricilere yöneliktir ve hiçbir zaman çağıranın rastgele girdisini değil, yalnızca normalleştirilmiş üç harfli bir kodu içerir.
 
@@ -79,8 +79,8 @@ Bunlar farklı sorulara yanıt verir. `mhmcs_can_convert( 'EUR' )`, "bu mağaza 
 ## Sınırlamalar
 
 - Çoklu site: API'nin `switch_to_blog()` sonrasında çağrılması desteklenmez. Eklenti para birimi listesini istek başına bir kez yükler; bu nedenle isteğin başladığı siteyi tanımlamaya devam eder.
-- Mağazanın ana para birimi WooCommerce'te değiştirilirse API, yeni ana para birimi için mağaza vitrininin geçerli kuralını izler. 2.4.1 sürümünden beri, kuru hâlâ önceki ana para birimine dayanan bir para birimi, kuru yenisine göre senkronize edilene ya da onaylanana kadar kullanılamaz (`stale_base`); bkz. [Mağazanızın ana para birimi değiştiğinde](/docs/managing-currencies#base-currency-change).
-- Ana para birimi, `get_option()` ile okunan `woocommerce_currency` seçeneğidir; bu nedenle bir `option_woocommerce_currency` filtresi uygulanır. `get_woocommerce_currency()` görüntülenen para birimidir; önbelleğe alınabilir bir sayfada, ziyaretçi başka bir para birimi seçmiş olsa bile bu ana para birimidir.
+- Mağazanın temel para birimi WooCommerce'te değiştirilirse API, yeni temel para birimi için mağaza vitrininin geçerli kuralını izler. 2.4.1 sürümünden beri, kuru hâlâ önceki temel para birimine dayanan bir para birimi, kuru yenisine göre senkronize edilene ya da onaylanana kadar kullanılamaz (`stale_base`); bkz. [Mağazanızın temel para birimi değiştiğinde](/docs/managing-currencies#base-currency-change).
+- Temel para birimi, `get_option()` ile okunan `woocommerce_currency` seçeneğidir; bu nedenle bir `option_woocommerce_currency` filtresi uygulanır. `get_woocommerce_currency()` görüntülenen para birimidir; önbelleğe alınabilir bir sayfada, ziyaretçi başka bir para birimi seçmiş olsa bile bu temel para birimidir.
 
 ## `mhmcs_use_fixed_price` filtresi
 

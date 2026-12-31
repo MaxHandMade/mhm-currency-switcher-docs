@@ -6,7 +6,7 @@ slug: /managing-currencies
 
 # Para Birimlerini Yönet
 
-**WooCommerce > MHM Para Birimi > Para Birimlerini Yönet** sekmesi
+**WooCommerce > MHM Currency > Para Birimlerini Yönet** sekmesi
 
 Mağazanızda kullanılacak para birimlerini burada yapılandırırsınız.
 
@@ -22,7 +22,7 @@ Mağazanızda kullanılacak para birimlerini burada yapılandırırsınız.
 | **Sıra** | Yukarı/aşağı okları ile listedeki sırayı değiştirir |
 | **İşlemler** | Para birimini listeden kaldırır |
 
-Sıralama, dönüştürücü açılır menüsündeki görüntülenme sırasını belirler. Ana para birimi bu
+Sıralama, dönüştürücü açılır menüsündeki görüntülenme sırasını belirler. Temel para birimi bu
 tabloda bir **satır değildir** — tablonun üstünde yazar ve **WooCommerce > Ayarlar > Genel**
 bölümünden gelir. Vitrindeki dönüştürücüde ise her zaman ilk sırada yer alır.
 
@@ -66,32 +66,32 @@ Her satırda bir durum satırı, sekme başlığında ise bir özet rozeti bulun
 |-------|----------|
 | **elle girildi** | Kur **Manuel** bir değerdir; onu bir senkron üretmedi |
 | **Henüz kur yok — bu para birimi mağazada gösterilmiyor** | Kur 0 ya da eksik; vitrin bu para birimini listelemez |
-| **kur kaydedildi, senkron kaydı yok** | Kur var ama bu satır için bir senkron zaman damgası yok |
+| **kur kaydedildi, eşitleme kaydı yok** | Kur var ama bu satır için bir senkron zaman damgası yok |
 | **Kur N önce güncellendi** | Bu değeri bir senkron üretti, N önce |
 
-"Henüz senkron kaydı yok" tam olarak bunu söyler: **kayıt yok**. Bir senkronun hiç koşmadığını
+"Henüz kayıtlı eşitleme yok" tam olarak bunu söyler: **kayıt yok**. Bir senkronun hiç koşmadığını
 iddia etmez — zaman damgası tutmayan bir sürümden yükselen mağazada doğru olan da budur.
 
-## Mağazanızın Ana Para Birimi Değiştiğinde {/* #base-currency-change */}
+## Mağazanızın Temel Para Birimi Değiştiğinde {/* #base-currency-change */}
 
 *2.4.1 ile geldi.*
 
-Her kur, girildiği ya da senkronize edildiği sıradaki ana para birimine aittir. Ana para birimini **WooCommerce > Ayarlar > Genel** altından değiştirirseniz elinizdeki kurlar yanlış fiyat üretir. Bu yüzden eklenti, kuru hâlâ eski ana para birimine dayanan her para birimini gizler: para birimi değiştirici onu listelemez, ziyaretçiler fiyatları yeni ana para biriminde görür. Mevcut siparişleriniz etkilenmez.
+Her kur, girildiği ya da senkronize edildiği sıradaki temel para birimine aittir. Temel para birimini **WooCommerce > Ayarlar > Genel** altından değiştirirseniz elinizdeki kurlar yanlış fiyat üretir. Bu yüzden eklenti, kuru hâlâ eski temel para birimine dayanan her para birimini gizler: para birimi değiştirici onu listelemez, ziyaretçiler fiyatları yeni temel para biriminde görür. Mevcut siparişleriniz etkilenmez.
 
 Bekleyen bir para birimi olduğu sürece yönetim ekranlarında bir bildirim görünür ve **Para Birimlerini Yönet** hangi para birimlerinin gizlendiğini gösterir. Geri getirmek için:
 
-- **Otomatik** kurlar: değişiklikten kısa süre sonra kendiliğinden bir senkronizasyon çalışır. Beklemek istemezseniz **Kurları şimdi eşitle** düğmesine tıklayın. Kaynak bir para birimi için kur döndürmezse o satırda **Yeniden dene** çıkar; isterseniz türü **Manuel** yapıp kuru kendiniz girebilirsiniz.
-- **Manuel** kurlar: senkronizasyon bunlara dokunmaz. Yeni kuru girip kaydedin ya da yazılı değer yeni ana para birimi için zaten doğruysa o satırdaki **Bu kur doğru (… baz alınarak)** düğmesine tıklayın.
+- **Otomatik** kurlar: değişiklikten kısa süre sonra kendiliğinden bir senkronizasyon çalışır. Beklemek istemezseniz **Kurları şimdi eşitle** düğmesine tıklayın. Kaynak bir para birimi için kur döndürmezse o satırda **Yeniden deneyin** çıkar; isterseniz türü **Manuel** yapıp kuru kendiniz girebilirsiniz.
+- **Manuel** kurlar: senkronizasyon bunlara dokunmaz. Yeni kuru girip kaydedin ya da yazılı değer yeni temel para birimi için zaten doğruysa o satırdaki **Bu kur … için doğrudur** düğmesine tıklayın.
 
 Bildirim elle kapatılamaz; etkin para birimlerinin hiçbiri beklemediğinde kendiliğinden kaybolur.
 
 ## Yeni Para Birimi Ekleme
 
-1. **+ Yeni Para Birimi** düğmesine tıklayın
-2. Açılır listeden istediğiniz para birimini seçin (ana para birimi ve zaten ekli olanlar listede çıkmaz)
+1. **+ Yeni para birimi** düğmesine tıklayın
+2. Açılır listeden istediğiniz para birimini seçin (temel para birimi ve zaten ekli olanlar listede çıkmaz)
 3. **Ekle** düğmesine tıklayın
 4. Kur, komisyon ve yuvarlama ayarlarını yapın
-5. **Değişiklikleri Kaydet** düğmesine tıklayın
+5. **Değişiklikleri kaydet** düğmesine tıklayın
 
 Yeni eklenen para birimi şu değerlerle gelir: etkin, kur türü **Otomatik**, komisyon **Yok**, yuvarlama **Yok**.
 
@@ -134,9 +134,9 @@ Yuvarlamayı **Yok** dışında bir değere ayarladığınızda iki alan açıl�
 
 > Adım değeri `0` bırakılırsa yuvarlama uygulanmaz.
 
-## Kurları Senkronize Etme
+## Kurları Eşitleme
 
-**Kurları Senkronize Et** düğmesi güncel kurları anında çeker ve tabloya yazar. Senkronizasyon çevrimdışı çalışmaz — sunucunuzun dışarıya HTTP isteği yapabilmesi gerekir.
+**Kurları eşitle** düğmesi güncel kurları anında çeker ve tabloya yazar. Senkronizasyon çevrimdışı çalışmaz — sunucunuzun dışarıya HTTP isteği yapabilmesi gerekir.
 
 Kurlar sırayla şu kaynaklardan gelir:
 
@@ -146,7 +146,7 @@ Kurlar sırayla şu kaynaklardan gelir:
 İkisi de ücretsizdir ve API anahtarı istemez. Eklenti sırayla dener ve ilk yanıt
 vereni kullanır; ikisi de yanıt vermezse mevcut kurlar yerinde kalır. Çekilen
 kurlar 1 gün önbelleklenir, ama bu önbellek yalnızca alıcıya gösterilen fiyat
-ekranını besler. **Kurları Senkronize Et** — ister düğmeye tıklayın, ister
+ekranını besler. **Kurları eşitle** — ister düğmeye tıklayın, ister
 `wp mhmcs rates-sync` çalıştırın, ister zamanlanmış görev tetiklensin — her
 durumda önbelleği atlar ve doğrudan API'ye gider.
 

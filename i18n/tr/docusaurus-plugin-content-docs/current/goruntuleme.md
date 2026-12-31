@@ -6,7 +6,7 @@ slug: /display-options
 
 # Görüntüleme Seçenekleri
 
-**WooCommerce > MHM Para Birimi > Görüntüleme Seçenekleri** sekmesi
+**WooCommerce > MHM Currency > Görüntüleme Seçenekleri** sekmesi
 
 ## Dönüştürücü Görünümü
 

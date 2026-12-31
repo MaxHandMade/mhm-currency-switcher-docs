@@ -6,7 +6,7 @@ slug: /advanced-settings
 
 # Gelişmiş Ayarlar
 
-**WooCommerce > MHM Para Birimi > Gelişmiş** sekmesi
+**WooCommerce > MHM Currency > Gelişmiş** sekmesi
 
 Bu sekmede dört ayar bulunur.
 
@@ -21,7 +21,7 @@ Bu sekmede dört ayar bulunur.
 1. **CloudFlare (birincil):** Siteniz CloudFlare arkasındaysa ülke kodu `CF-IPCountry` başlığından okunur. Ek yapılandırma gerektirmez ve çok hızlıdır. Bilinmeyen ülke ve Tor çıkış düğümü kodları yok sayılır.
 2. **Yerel MaxMind veritabanı (yedek):** CloudFlare başlığı yoksa WooCommerce'in **sunucunuzda duran** MaxMind GeoIP veritabanı dosyası sorgulanır. Bunun için **WooCommerce > Ayarlar > Entegrasyon > MaxMind Geolocation** bölümünden ücretsiz bir lisans anahtarı girilmiş olmalıdır.
 
-**İkisi de yoksa:** Algılama sonuç bulamaz ve ziyaretçi, kendisi bir seçim yapana kadar ana para birimini görür. Üçüncü bir tarafa sorulmaz. Gelişmiş sekmesi bunu ayarın hemen altında, ayar açık da olsa kapalı da olsa yazar.
+**İkisi de yoksa:** Algılama sonuç bulamaz ve ziyaretçi, kendisi bir seçim yapana kadar temel para birimini görür. Üçüncü bir tarafa sorulmaz. Gelişmiş sekmesi bunu ayarın hemen altında, ayar açık da olsa kapalı da olsa yazar.
 
 > **2.2.0'da değişti.** Önceki sürümler WooCommerce'in `geolocate_ip()` çağrısını varsayılan argümanlarıyla yapıyordu. MaxMind veritabanı olmayan bir mağazada bu, her yeni ziyaretçinin IP adresinin uzak bir konum servisine gönderilmesi demekti. 2.2.0 bu yedeği kapatır. CloudFlare ya da MaxMind veritabanı olmadan konum algılamaya güveniyorsanız artık sonuç bulunmaz — ücretsiz bir MaxMind lisans anahtarı eklemek özelliği geri getirir. WooCommerce veritabanı dosyasını MaxMind'dan indirir ve belirli aralıklarla yeniler; bu istek lisans anahtarınızı taşır, hiçbir ziyaretçi adresini değil, ve sonrasındaki her sorgu kendi sunucunuzda yapılır.
 
@@ -36,7 +36,7 @@ Bu sekmede dört ayar bulunur.
 
 1. Ziyaretçide henüz para birimi çerezi yoksa konum algılama devreye girer
 2. Bulunan ülke koduna karşılık gelen para birimi belirlenir
-3. Bu para birimi mağazanızda **etkin** değilse algılama sonuçsuz sayılır ve ana para birimi kullanılır
+3. Bu para birimi mağazanızda **etkin** değilse algılama sonuçsuz sayılır ve temel para birimi kullanılır
 4. Başarılı algılamada çerez yazılır — böylece sonraki sayfalarda tespit yeniden çalışmaz
 5. Ziyaretçi dönüştürücüden başka bir para birimi seçerse tercihi çereze kaydedilir ve konum algılamanın önüne geçer
 
@@ -63,13 +63,13 @@ Aralığı değiştirdiğinizde mevcut zamanlanmış görev temizlenir ve yeni a
 
 Bir sayfa önbelleği (page cache), sunucunuzun ürettiği HTML'i ilk isteyen ziyaretçi için saklar ve sonraki ziyaretçilere aynı HTML'i sunar. Fiyatlar sunucuda dönüştürülüyorsa bu, ilk ziyaretçinin para biriminin herkese gösterilmesi anlamına gelir.
 
-**Önbellek uyumluluğu modu**, varsayılan olarak **açık** gelir ve bu sorunu şöyle çözer: oturum açmamış ziyaretçiler için sepet, ödeme ve hesap sayfaları dışındaki her ön yüz sayfası — mağaza, kategori ve ürün sayfaları dahil — her zaman **ana para biriminizde** oluşturulur, böylece önbellekteki aynı sayfa herkes için doğrudur. Tarayıcı, sayfa yüklendikten sonra bu eklentiye yaptığı bir REST isteğiyle görünen fiyatları ziyaretçinin seçtiği para birimine dönüştürür. Bir tema ya da eklenti WooCommerce'in sepet sabitini her sayfada tanımlıyorsa bu geçerli olmaz — eklenti bunu yönetim panelinde bildirir; bkz. [SSS](/docs/faq).
+**Önbellek uyumluluğu modu**, varsayılan olarak **açık** gelir ve bu sorunu şöyle çözer: oturum açmamış ziyaretçiler için sepet, ödeme ve hesap sayfaları dışındaki her ön yüz sayfası — mağaza, kategori ve ürün sayfaları dahil — her zaman **temel para biriminizde** oluşturulur, böylece önbellekteki aynı sayfa herkes için doğrudur. Tarayıcı, sayfa yüklendikten sonra bu eklentiye yaptığı bir REST isteğiyle görünen fiyatları ziyaretçinin seçtiği para birimine dönüştürür. Bir tema ya da eklenti WooCommerce'in sepet sabitini her sayfada tanımlıyorsa bu geçerli olmaz — eklenti bunu yönetim panelinde bildirir; bkz. [SSS](/docs/faq).
 
 Ayrım kasıtlıdır: yalnızca **görüntülenen** fiyatlar tarayıcıda dönüştürülür. Sepet, ödeme, sipariş toplamları, sipariş e-postaları ve WooCommerce REST API'si her zaman sunucuda, ziyaretçinin gerçekten seçtiği para biriminde hesaplanır — yani tahsil edilen tutar tarayıcıdan değiştirilemez.
 
 | Ayar | Açıklama |
 |------|----------|
-| **Sayfaları ana para biriminde önbellekle** | Kapatıldığında fiyatlar eskisi gibi (1.1.0 öncesi gibi) sunucuda dönüştürülür; bu, sayfa önbellekleme eklentileriyle iyi çalışmaz. Sepet, ödeme ve sipariş toplamları her iki durumda da her zaman sunucuda dönüştürülür. |
+| **Sayfaları temel para biriminde ön belleğe al** | Kapatıldığında fiyatlar eskisi gibi (1.1.0 öncesi gibi) sunucuda dönüştürülür; bu, sayfa önbellekleme eklentileriyle iyi çalışmaz. Sepet, ödeme ve sipariş toplamları her iki durumda da her zaman sunucuda dönüştürülür. |
 
 Modu kapatmak 1.0.0 davranışını birebir geri getirmez: yönetim ekranları, REST API ve zamanlanmış görevlerle ilgili düzeltmeler her iki modda da etkin kalır.
 

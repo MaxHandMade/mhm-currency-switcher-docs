@@ -20,6 +20,6 @@ Ziyaretçinin ülkesini IP adresinden çıkarmak bir veri işleme olduğu için 
 
 ## ⚠️ Konum algılamayı CloudFlare veya MaxMind olmadan kullanıyorsanız
 
-Algılama artık uzak bir servise sormak yerine sonuç bulamayacak ve ziyaretçiler bir para birimi seçene kadar ana para biriminizi görecek. Özelliği korumak için **WooCommerce > Ayarlar > Entegrasyon > MaxMind Geolocation** altına ücretsiz bir MaxMind GeoLite2 lisans anahtarı ekleyin. WooCommerce veritabanını indirip güncel tutar ve her sorgu kendi sunucunuzda yapılır. Gelişmiş sekmesi artık, ayar açık olsun ya da olmasın, konum algılamanın neye ihtiyaç duyduğunu söylüyor. Ayrıntılar: [Gelişmiş Ayarlar](/docs/advanced-settings) ve [Para Birimi Algılama Mekanizması](/docs/currency-detection).
+Algılama artık uzak bir servise sormak yerine sonuç bulamayacak ve ziyaretçiler bir para birimi seçene kadar temel para biriminizi görecek. Özelliği korumak için **WooCommerce > Ayarlar > Entegrasyon > MaxMind Geolocation** altına ücretsiz bir MaxMind GeoLite2 lisans anahtarı ekleyin. WooCommerce veritabanını indirip güncel tutar ve her sorgu kendi sunucunuzda yapılır. Gelişmiş sekmesi artık, ayar açık olsun ya da olmasın, konum algılamanın neye ihtiyaç duyduğunu söylüyor. Ayrıntılar: [Gelişmiş Ayarlar](/docs/advanced-settings) ve [Para Birimi Algılama Mekanizması](/docs/currency-detection).
 
 [GitHub'da 2.2.0](https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.2.0)

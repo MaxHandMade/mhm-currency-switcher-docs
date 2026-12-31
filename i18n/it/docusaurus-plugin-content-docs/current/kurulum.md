@@ -34,7 +34,7 @@ Per vedere la schermata delle impostazioni ti serve la capacità `manage_woocomm
 
 La valuta di base del tuo negozio proviene sempre dalle impostazioni di WooCommerce (**WooCommerce > Impostazioni > Generale > Opzioni valuta**). Non puoi aggiungere la valuta di base all'elenco delle valute del plugin: è già il punto di partenza della conversione.
 
-## Le quattro schede delle impostazioni
+## Le cinque schede delle impostazioni
 
 | Scheda | Cosa contiene |
 |---|---|
@@ -42,8 +42,9 @@ La valuta di base del tuo negozio proviene sempre dalle impostazioni di WooComme
 | **Opzioni di visualizzazione** | L'aspetto del selettore di valuta e il widget del prezzo del prodotto |
 | **Avanzate** | Geolocalizzazione, la pianificazione dell'aggiornamento automatico dei tassi e la compatibilità con la cache |
 | **Come si usa** | Snippet da copiare per ogni punto del tuo sito in cui puoi inserire il selettore di valuta |
+| **Info** | La versione del plugin, con i link alla documentazione, all'assistenza e al codice sorgente |
 
-Le modifiche non salvate fanno comparire una barra nella parte superiore della schermata. **Salva le modifiche** compare sia in quella barra sia in fondo alla pagina e salva tutte e quattro le schede con un'unica richiesta.
+Le modifiche non salvate fanno comparire una barra nella parte superiore della schermata. **Salva le modifiche** compare sia in quella barra sia in fondo alla pagina e salva tutte le schede con un'unica richiesta.
 
 ## Lingue {/* #languages */}
 

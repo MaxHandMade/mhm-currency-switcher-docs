@@ -12,10 +12,10 @@ Eklenti, ziyaretçinin hangi para birimini göreceğini şu sırayla belirler:
 1. Çerez                 ← En yüksek öncelik
 2. URL parametresi
 3. Konum algılama        ← Yalnızca Gelişmiş sekmesinden açıksa
-4. Ana para birimi       ← Varsayılan
+4. Temel para birimi       ← Varsayılan
 ```
 
-Hangi adımdan gelirse gelsin, bulunan kod **ana para birimi** veya **etkin bir para birimi** değilse yok sayılır ve sıradaki adıma geçilir. Bu sıra ve bu geçerlilik kuralı tek bir yerde uygulanır (`DetectionService::detect_currency()`) ve her fiyat yüzeyi — sayfa render'ı, sepet, dönüştürme uç noktası — aynı sıradan geçer; ikinci bir kopya yoktur.
+Hangi adımdan gelirse gelsin, bulunan kod **temel para birimi** veya **etkin bir para birimi** değilse yok sayılır ve sıradaki adıma geçilir. Bu sıra ve bu geçerlilik kuralı tek bir yerde uygulanır (`DetectionService::detect_currency()`) ve her fiyat yüzeyi — sayfa render'ı, sepet, dönüştürme uç noktası — aynı sıradan geçer; ikinci bir kopya yoktur.
 
 ## 1. Çerez
 
@@ -45,15 +45,15 @@ https://siteadiniz.com/urun-sayfasi/?currency=EUR
 https://siteadiniz.com/magaza/?currency=USD
 ```
 
-Kampanya bağlantıları ve dış yönlendirmeler için kullanışlıdır. Bu parametre yalnızca o sayfa görüntülemesi sırasında geçerlidir — **kasıtlı olarak hiçbir çerez yazmaz**. Ziyaretçide zaten bir çerez varsa çerez öncelikli olduğu için parametre etkisiz kalır; ziyaretçi açtığı bir sonraki sayfada tekrar ana para birimine döner (dönüştürücüyü kullanmadığı sürece). Bu bir eksiklik değil, bilinçli bir tercihtir: bir bağlantının sessizce kalıcı bir çerez bırakması, katalogda bir para birimi gösterilirken çerezi okuyan sepetin başka bir para birimi tahsil etmesine yol açabilirdi.
+Kampanya bağlantıları ve dış yönlendirmeler için kullanışlıdır. Bu parametre yalnızca o sayfa görüntülemesi sırasında geçerlidir — **kasıtlı olarak hiçbir çerez yazmaz**. Ziyaretçide zaten bir çerez varsa çerez öncelikli olduğu için parametre etkisiz kalır; ziyaretçi açtığı bir sonraki sayfada tekrar temel para birimine döner (dönüştürücüyü kullanmadığı sürece). Bu bir eksiklik değil, bilinçli bir tercihtir: bir bağlantının sessizce kalıcı bir çerez bırakması, katalogda bir para birimi gösterilirken çerezi okuyan sepetin başka bir para birimi tahsil etmesine yol açabilirdi.
 
 ## 3. Konum Algılama
 
 **Gelişmiş** sekmesinden açıldıysa devreye girer. Kaynaklar (CloudFlare başlığı / sunucunuzdaki MaxMind veritabanı), sıralama ve ülke çözülemediğinde ne olduğu için [Gelişmiş Ayarlar](/docs/advanced-settings) sayfasına bakın.
 
-## 4. Ana Para Birimi
+## 4. Temel Para Birimi
 
-Yukarıdakilerin hiçbiri sonuç vermezse WooCommerce'te tanımlı ana para birimi kullanılır.
+Yukarıdakilerin hiçbiri sonuç vermezse WooCommerce'te tanımlı temel para birimi kullanılır.
 
 ## Önbellek uyumluluğu modunda bir istisna
 

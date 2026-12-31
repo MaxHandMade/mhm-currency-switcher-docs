@@ -19,7 +19,7 @@ slug: /installation
 1. `mhm-currency-switcher` klasörünü `/wp-content/plugins/` dizinine yükleyin
 2. **Eklentiler** menüsünden eklentiyi etkinleştirin
 3. WooCommerce'in yüklü ve etkin olduğundan emin olun
-4. **WooCommerce > MHM Para Birimi** sayfasına gidin
+4. **WooCommerce > MHM Currency** sayfasına gidin
 
 Yönetim sayfasını görebilmek için `manage_woocommerce` yetkisine sahip olmanız gerekir (mağaza yöneticisi ve site yöneticisi rolleri bu yetkiye sahiptir).
 
@@ -32,11 +32,11 @@ Eklenti ilk etkinleştirildiğinde:
 - Dönüştürücü görünümü şu varsayılanlarla gelir: bayrak **açık**, simge **açık**, kod **açık**, para birimi adı **kapalı**, boyut **Orta**.
 - Önbellek uyumluluğu modu **açık** olarak gelir (bkz. [Gelişmiş Ayarlar](/docs/advanced-settings)).
 
-> **Not:** Ana para biriminiz (base currency) her zaman WooCommerce ayarlarından okunur. Değiştirmek için **WooCommerce > Ayarlar > Genel > Para birimi seçenekleri** bölümüne gidin. Ana para birimini eklentinin para birimi listesine ekleyemezsiniz — o zaten çevirinin çıkış noktasıdır.
+> **Not:** Temel para biriminiz (base currency) her zaman WooCommerce ayarlarından okunur. Değiştirmek için **WooCommerce > Ayarlar > Genel > Para birimi seçenekleri** bölümüne gidin. Temel para birimini eklentinin para birimi listesine ekleyemezsiniz — o zaten çevirinin çıkış noktasıdır.
 
 ## Yönetim Sekmeleri
 
-Eklentinin yönetim ekranı dört sekmeden oluşur:
+Eklentinin yönetim ekranı beş sekmeden oluşur:
 
 | Sekme | İçerik |
 |-------|--------|
@@ -44,8 +44,9 @@ Eklentinin yönetim ekranı dört sekmeden oluşur:
 | **Görüntüleme Seçenekleri** | Dönüştürücünün görünümü ve ürün fiyat bileşeni |
 | **Gelişmiş** | Konum algılama, otomatik kur güncelleme aralığı ve önbellek uyumluluğu |
 | **Nasıl kullanılır** | Dönüştürücünün sitenize nerelerde yerleştirilebileceğini gösteren kopyalanabilir kod örnekleri |
+| **Hakkında** | Eklentinin sürümü ile belge, destek ve kaynak kod bağlantıları |
 
-Değişiklikleriniz kaydedilmemişse sayfanın üstünde bir uyarı çubuğu belirir. **Değişiklikleri Kaydet** düğmesi hem bu çubukta hem de sayfanın altında bulunur ve dört sekmedeki tüm değişiklikleri tek seferde kaydeder.
+Değişiklikleriniz kaydedilmemişse sayfanın üstünde bir uyarı çubuğu belirir. **Değişiklikleri kaydet** düğmesi hem bu çubukta hem de sayfanın altında bulunur ve bütün sekmelerdeki değişiklikleri tek seferde kaydeder.
 
 ## Diller
 
