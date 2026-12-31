@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmhm_currency_switcher_docs=self.webpackChunkmhm_currency_switcher_docs||[]).push([["3220"],{1912(c){c.exports=JSON.parse('{"blogBasePath":"/mhm-currency-switcher-docs/pl/blog","blogTitle":"Informacje o wydaniach","authorsListPath":"/mhm-currency-switcher-docs/pl/blog/authors"}')}}]);

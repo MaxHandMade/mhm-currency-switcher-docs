@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmhm_currency_switcher_docs=self.webpackChunkmhm_currency_switcher_docs||[]).push([["4178"],{2746(e){e.exports=JSON.parse('{"metadata":{"permalink":"/mhm-currency-switcher-docs/pt-BR/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":8,"blogDescription":"Notas de vers\xe3o do MHM Currency Switcher","blogTitle":"Notas de vers\xe3o"}}')}}]);

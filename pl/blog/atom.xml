@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog</id>
+    <title>MHM Currency Switcher Release Notes</title>
+    <updated>2026-12-17T12:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog"/>
+    <subtitle>MHM Currency Switcher release notes</subtitle>
+    <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.1 — koniec z błędnymi cenami po zmianie waluty bazowej]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.1-release"/>
+        <updated>2026-12-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.4.1 chroni twoje ceny, gdy zmienia się waluta bazowa sklepu: waluta, której kurs nadal odnosi się do poprzedniej waluty bazowej, jest ukrywana do czasu aktualizacji tego kursu. Wtyczka została też przetestowana z WordPress 7.2.]]></summary>
+        <content type="html"><![CDATA[<p>2.4.1 chroni twoje ceny, gdy zmienia się waluta bazowa sklepu: waluta, której kurs nadal odnosi się do poprzedniej waluty bazowej, jest ukrywana do czasu aktualizacji tego kursu. Wtyczka została też przetestowana z WordPress 7.2.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="waluta-z-nieaktualnym-kursem-jest-ukrywana-a-nie-wyświetlana-z-błędną-ceną">Waluta z nieaktualnym kursem jest ukrywana, a nie wyświetlana z błędną ceną<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.1-release#waluta-z-nieaktualnym-kursem-jest-ukrywana-a-nie-wy%C5%9Bwietlana-z-b%C5%82%C4%99dn%C4%85-cen%C4%85" class="hash-link" aria-label="Bezpośredni link do Waluta z nieaktualnym kursem jest ukrywana, a nie wyświetlana z błędną ceną" title="Bezpośredni link do Waluta z nieaktualnym kursem jest ukrywana, a nie wyświetlana z błędną ceną" translate="no">​</a></h2>
+<p>Każdy kurs wymiany opiera się na walucie bazowej sklepu. Jeśli zmieniłeś walutę bazową w WooCommerce, stare kursy pozostawały w użyciu do czasu ich aktualizacji, a przeliczone ceny były w tym czasie błędne. Teraz każdy kurs zapamiętuje swoją walutę bazową. Gdy waluta bazowa się zmienia, wtyczka ukrywa każdą walutę, której kurs odnosi się do poprzedniej, a odwiedzający widzą ceny w nowej walucie bazowej. Zmiana nie dotyczy istniejących zamówień.</p>
+<p>Kursy automatyczne wracają po synchronizacji, która uruchamia się samoczynnie wkrótce po zmianie, lub od razu po kliknięciu <strong>Synchronizuj kursy teraz</strong>. Kursy ręczne wracają, gdy wprowadzisz nowy kurs lub jednym kliknięciem potwierdzisz, że wartość jest już prawidłowa. Powiadomienie w panelu administracyjnym oraz karta <strong>Zarządzaj walutami</strong> pokazują, co czeka na działanie. Kroki opisano w sekcji <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/managing-currencies#base-currency-change">Gdy zmienia się waluta bazowa sklepu</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="przed-aktualizacją">Przed aktualizacją<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.1-release#przed-aktualizacj%C4%85" class="hash-link" aria-label="Bezpośredni link do Przed aktualizacją" title="Bezpośredni link do Przed aktualizacją" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Jeśli zmieniłeś walutę bazową wcześniej i od tego czasu nie została uruchomiona żadna synchronizacja,</strong> twoje waluty z kursem automatycznym zostaną ukryte zaraz po aktualizacji. Ich ceny już wcześniej były błędne. Kliknij <strong>Synchronizuj kursy teraz</strong>, aby je przywrócić.</li>
+<li class=""><strong>Jeśli zmieniłeś ją, korzystając z wersji 2.4.0, i od tego czasu została uruchomiona synchronizacja,</strong> sprawdź samodzielnie swoje kursy ręczne. Wtyczka nie jest w stanie rozpoznać, że zostały wprowadzone względem poprzedniej waluty bazowej. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/known-limits#manual-rates-before-241">Znane ograniczenia</a>.</li>
+</ul>
+<p>Jeśli nigdy nie zmieniałeś waluty bazowej, nic nie wygląda inaczej.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="dla-programistów">Dla programistów<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.1-release#dla-programist%C3%B3w" class="hash-link" aria-label="Bezpośredni link do Dla programistów" title="Bezpośredni link do Dla programistów" translate="no">​</a></h2>
+<p><a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/developers">API przeliczania</a> zgłasza taką walutę jako niedostępną z nowym powodem <code>stale_base</code>. Jeśli twoja wtyczka już traktuje nieznany powód jako „nie można przeliczyć”, nie musisz niczego zmieniać.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.1" target="_blank" rel="noopener noreferrer" class="">2.4.1 w serwisie GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.0 — API konwersji dla innych wtyczek]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.0-release"/>
+        <updated>2026-12-05T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Wersja 2.4.0 pozwala innym wtyczkom przeliczać kwoty według kursów twojego sklepu oraz wyłączać dla produktu jego stałą cenę. Opłacenie istniejącego zamówienia zachowuje teraz walutę, w której zamówienie zostało złożone. Nie musisz niczego konfigurować.]]></summary>
+        <content type="html"><![CDATA[<p>Wersja 2.4.0 pozwala innym wtyczkom przeliczać kwoty według kursów twojego sklepu oraz wyłączać dla produktu jego stałą cenę. Opłacenie istniejącego zamówienia zachowuje teraz walutę, w której zamówienie zostało złożone. Nie musisz niczego konfigurować.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="api-konwersji-dla-innych-wtyczek">API konwersji dla innych wtyczek<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.0-release#api-konwersji-dla-innych-wtyczek" class="hash-link" aria-label="Bezpośredni link do API konwersji dla innych wtyczek" title="Bezpośredni link do API konwersji dla innych wtyczek" translate="no">​</a></h2>
+<p>Wtyczka, która wyświetla lub pobiera własne kwoty, na przykład wtyczka do rezerwacji lub wypożyczeń, może teraz przeliczać je za pomocą czterech funkcji: <code>mhmcs_convert()</code>, <code>mhmcs_can_convert()</code>, <code>mhmcs_get_rate()</code> i <code>mhmcs_get_decimals()</code>. <code>mhmcs_convert()</code> stosuje ten sam kurs, narzut i regułę zaokrąglania, które twój sklep stosuje do pozycji w koszyku, dzięki czemu kwota wyświetlana przez inną wtyczkę zgadza się z kwotą naliczaną w koszyku. Waluta, w której nie można prowadzić sprzedaży, zostaje odrzucona wraz z podaniem przyczyny zamiast zwrócenia błędnej liczby. Szczegóły znajdziesz na nowej stronie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/developers">Dla programistów</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="inna-wtyczka-może-wyłączyć-stałą-cenę-produktu">Inna wtyczka może wyłączyć stałą cenę produktu<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.0-release#inna-wtyczka-mo%C5%BCe-wy%C5%82%C4%85czy%C4%87-sta%C5%82%C4%85-cen%C4%99-produktu" class="hash-link" aria-label="Bezpośredni link do Inna wtyczka może wyłączyć stałą cenę produktu" title="Bezpośredni link do Inna wtyczka może wyłączyć stałą cenę produktu" translate="no">​</a></h2>
+<p><a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/fixed-prices">Stała cena produktu</a> zastępuje przeliczoną cenę. To właściwe rozwiązanie dla zwykłego produktu, ale nie dla produktu, którego kwotę inna wtyczka ustala dla każdej pozycji w koszyku, na przykład rezerwacji, której cena różni się w zależności od rezerwacji. Nowy filtr <code>mhmcs_use_fixed_price</code> pozwala takiej wtyczce przekazać informację „zamiast tego przelicz cenę tego produktu według kursu wymiany”. Nic się nie zmienia, dopóki żadna wtyczka nie użyje tego filtra.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="opłacenie-istniejącego-zamówienia-zachowuje-jego-walutę">Opłacenie istniejącego zamówienia zachowuje jego walutę<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.0-release#op%C5%82acenie-istniej%C4%85cego-zam%C3%B3wienia-zachowuje-jego-walut%C4%99" class="hash-link" aria-label="Bezpośredni link do Opłacenie istniejącego zamówienia zachowuje jego walutę" title="Bezpośredni link do Opłacenie istniejącego zamówienia zachowuje jego walutę" translate="no">​</a></h2>
+<p>Gdy istniejące już zamówienie jest opłacane przez blokowy proces zamówienia, na przykład z linku do płatności otwartego na innym urządzeniu lub w przypadku zamówienia utworzonego przez inną wtyczkę w określonej walucie, wtyczka zapisywała w nim dotychczas walutę płacącego odwiedzającego. Zapisana waluta i kurs zamówienia mogły wtedy nie zgadzać się z jego sumami. Teraz zamówienie zachowuje walutę, w której zostało złożone. Zwykły proces zamówienia pozostaje bez zmian.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="również-w-tym-wydaniu">Również w tym wydaniu<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.0-release#r%C3%B3wnie%C5%BC-w-tym-wydaniu" class="hash-link" aria-label="Bezpośredni link do Również w tym wydaniu" title="Bezpośredni link do Również w tym wydaniu" translate="no">​</a></h2>
+<p>Karta Informacje zawiera teraz listę wszystkich czterech języków, w których napisana jest ta dokumentacja: angielskiego, tureckiego, niemieckiego i hiszpańskiego.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.0" target="_blank" rel="noopener noreferrer" class="">Wersja 2.4.0 w serwisie GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.3.2 — czytelniejsze nagłówki kolumn, przetestowano z WooCommerce 11.3]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.2-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.2-release"/>
+        <updated>2026-11-28T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.3.2 to małe wydanie konserwacyjne. Długie nagłówki kolumn na karcie Zarządzaj walutami dzielą się teraz między sylabami, a wtyczka została przetestowana z WooCommerce 11.3. Nie musisz niczego konfigurować.]]></summary>
+        <content type="html"><![CDATA[<p>2.3.2 to małe wydanie konserwacyjne. Długie nagłówki kolumn na karcie Zarządzaj walutami dzielą się teraz między sylabami, a wtyczka została przetestowana z WooCommerce 11.3. Nie musisz niczego konfigurować.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nagłówki-kolumn-dzielą-się-między-sylabami">Nagłówki kolumn dzielą się między sylabami<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.2-release#nag%C5%82%C3%B3wki-kolumn-dziel%C4%85-si%C4%99-mi%C4%99dzy-sylabami" class="hash-link" aria-label="Bezpośredni link do Nagłówki kolumn dzielą się między sylabami" title="Bezpośredni link do Nagłówki kolumn dzielą się między sylabami" translate="no">​</a></h2>
+<p>Gdy nagłówek kolumny na karcie <strong>Zarządzaj walutami</strong> jest za długi dla swojej kolumny, zawija się do drugiego wiersza. Do tej pory dzielił się na tej literze, która dotarła do krawędzi, na przykład niemieckie „Reihenfolge” (Kolejność) dzieliło się jako „Reihenf / olge”. Teraz dzieli się między sylabami i dodaje łącznik: „Reihen- / folge”. Nagłówki angielskie i tureckie mieszczą się w jednym wierszu, tak jak wcześniej.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="przetestowano-z-woocommerce-113">Przetestowano z WooCommerce 11.3<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.2-release#przetestowano-z-woocommerce-113" class="hash-link" aria-label="Bezpośredni link do Przetestowano z WooCommerce 11.3" title="Bezpośredni link do Przetestowano z WooCommerce 11.3" translate="no">​</a></h2>
+<p>Testy automatyczne zostały uruchomione z WooCommerce 11.3.1 na WordPress 7.1.5, z HPOS i bez niego, i zakończyły się powodzeniem. Nagłówek „WC tested up to” wtyczki wskazuje teraz 11.3.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.3.2" target="_blank" rel="noopener noreferrer" class="">2.3.2 w serwisie GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.3.1 — niemiecki i hiszpański oraz tłumaczenia docierające do każdego ekranu]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.1-release"/>
+        <updated>2026-11-21T09:40:00.000Z</updated>
+        <summary type="html"><![CDATA[Wersja 2.3.1 dodaje tłumaczenia niemieckie i hiszpańskie oraz zmienia to, którego tłumaczenia wtyczka używa, gdy dostępne jest więcej niż jedno. Nic więcej się nie zmienia i nie ma niczego do skonfigurowania.]]></summary>
+        <content type="html"><![CDATA[<p>Wersja 2.3.1 dodaje tłumaczenia niemieckie i hiszpańskie oraz zmienia to, którego tłumaczenia wtyczka używa, gdy dostępne jest więcej niż jedno. Nic więcej się nie zmienia i nie ma niczego do skonfigurowania.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="niemiecki-i-hiszpański">Niemiecki i hiszpański<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.1-release#niemiecki-i-hiszpa%C5%84ski" class="hash-link" aria-label="Bezpośredni link do Niemiecki i hiszpański" title="Bezpośredni link do Niemiecki i hiszpański" translate="no">​</a></h2>
+<p>Wtyczka jest teraz dostępna po angielsku, turecku, niemiecku i hiszpańsku. Na witrynie niemieckojęzycznej lub hiszpańskojęzycznej ekran ustawień, etykiety menu, powiadomienia administracyjne i przełącznik walut wyświetlają się w tym języku. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/installation#languages">Języki</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tłumaczenia-z-wordpressorg-docierają-do-ekranu-ustawień">Tłumaczenia z WordPress.org docierają do ekranu ustawień<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.1-release#t%C5%82umaczenia-z-wordpressorg-docieraj%C4%85-do-ekranu-ustawie%C5%84" class="hash-link" aria-label="Bezpośredni link do Tłumaczenia z WordPress.org docierają do ekranu ustawień" title="Bezpośredni link do Tłumaczenia z WordPress.org docierają do ekranu ustawień" translate="no">​</a></h2>
+<p>Tłumaczenia wykonane na <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a> trafiają na witrynę jako pakiet językowy. Do tej pory ekran ustawień ignorował ten pakiet w przypadku języków dostarczanych z wtyczką i zawsze pokazywał własne tłumaczenie wtyczki, więc poprawka wprowadzona na translate.wordpress.org nigdy do niego nie docierała. Teraz pakiet językowy ma pierwszeństwo na każdym ekranie.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="brakujące-teksty-korzystają-z-tłumaczenia-wtyczki">Brakujące teksty korzystają z tłumaczenia wtyczki<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.1-release#brakuj%C4%85ce-teksty-korzystaj%C4%85-z-t%C5%82umaczenia-wtyczki" class="hash-link" aria-label="Bezpośredni link do Brakujące teksty korzystają z tłumaczenia wtyczki" title="Bezpośredni link do Brakujące teksty korzystają z tłumaczenia wtyczki" translate="no">​</a></h2>
+<p>Pakiet językowy może nie nadążać za nowym wydaniem: teksty dodane w danym wydaniu wyświetlają się po angielsku, dopóki tłumacze ich nie uzupełnią. Teraz takie teksty korzystają zamiast tego z własnego tłumaczenia wtyczki, a pakiet językowy nadal ma pierwszeństwo wszędzie tam, gdzie zawiera dany tekst.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wordpress-66-i-67">WordPress 6.6 i 6.7<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.1-release#wordpress-66-i-67" class="hash-link" aria-label="Bezpośredni link do WordPress 6.6 i 6.7" title="Bezpośredni link do WordPress 6.6 i 6.7" translate="no">​</a></h2>
+<p>W WordPressie 6.6 i 6.7 etykiety menu, powiadomienia administracyjne i przełącznik walut pozostawały po angielsku, nawet jeśli wtyczka zawierała tłumaczenie na twój język. Teraz również tam są przetłumaczone, więc wtyczka wygląda tak samo w każdej obsługiwanej wersji.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.3.1" target="_blank" rel="noopener noreferrer" class="">Wersja 2.3.1 na GitHubie</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.3.0 — przełącznik walut obsługiwany z klawiatury i przeliczone ceny, które podążają za rzeczywistą ceną]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.0-release"/>
+        <updated>2026-11-04T02:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Wersja 2.3.0 umożliwia obsługę przełącznika walut z klawiatury, ukrywa przeliczone ceny zawsze wtedy, gdy ukryta jest cena samego produktu, i wczytuje mniej zasobów na stronach, które nie potrzebują przełącznika. Podnosi też minimalną wymaganą wersję WooCommerce do 9.1, więc przed aktualizacją sprawdź swoją wersję WooCommerce.]]></summary>
+        <content type="html"><![CDATA[<p>Wersja 2.3.0 umożliwia obsługę przełącznika walut z klawiatury, ukrywa przeliczone ceny zawsze wtedy, gdy ukryta jest cena samego produktu, i wczytuje mniej zasobów na stronach, które nie potrzebują przełącznika. Podnosi też minimalną wymaganą wersję WooCommerce do 9.1, więc przed aktualizacją sprawdź swoją wersję WooCommerce.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="woocommerce-91-lub-nowszy">WooCommerce 9.1 lub nowszy<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.0-release#woocommerce-91-lub-nowszy" class="hash-link" aria-label="Bezpośredni link do WooCommerce 9.1 lub nowszy" title="Bezpośredni link do WooCommerce 9.1 lub nowszy" translate="no">​</a></h2>
+<p>Wtyczka deklarowała wcześniej obsługę WooCommerce 7.4, ale nic tego nie testowało. Minimalna wersja wskazuje teraz najstarszą wersję WooCommerce, którą faktycznie instalują automatyczne testy wtyczki: <strong>9.1</strong>. Jeśli twój sklep działa na WooCommerce 7.4–9.0, najpierw zaktualizuj WooCommerce. Pełna lista wymagań znajduje się na <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/installation">stronie instalacji</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="przełącznik-działa-z-klawiatury">Przełącznik działa z klawiatury<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.0-release#prze%C5%82%C4%85cznik-dzia%C5%82a-z-klawiatury" class="hash-link" aria-label="Bezpośredni link do Przełącznik działa z klawiatury" title="Bezpośredni link do Przełącznik działa z klawiatury" translate="no">​</a></h2>
+<p>Do przełącznika można było dojść klawiszem Tab i otworzyć go klawiszem Enter, ale żaden klawisz nie pozwalał wybrać waluty. Teraz <strong>Enter</strong>, <strong>Spacja</strong>, <strong>↓</strong> lub <strong>↑</strong> otwierają listę na bieżącej walucie. <strong>↑ ↓ Home End</strong> przesuwają po niej, <strong>Enter</strong> lub <strong>Spacja</strong> wybierają walutę, a <strong>Escape</strong> zamyka listę bez wprowadzania zmian. Fokus klawiatury jest obramowany, także wtedy, gdy przełącznik znajduje się w menu nawigacyjnym, gdzie wcześniej był niewidoczny. Działa to tak samo w shortcodzie, widżecie Elementora i elemencie menu. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/display-options">Opcje wyświetlania</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="przeliczone-ceny-są-ukrywane-razem-z-ceną">Przeliczone ceny są ukrywane razem z ceną<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.0-release#przeliczone-ceny-s%C4%85-ukrywane-razem-z-cen%C4%85" class="hash-link" aria-label="Bezpośredni link do Przeliczone ceny są ukrywane razem z ceną" title="Bezpośredni link do Przeliczone ceny są ukrywane razem z ceną" translate="no">​</a></h2>
+<p>Jeśli motyw lub wtyczka ukrywały cenę produktu (tryb katalogu lub tryb konserwacji, „zaloguj się, aby zobaczyć ceny”), cena WooCommerce znikała, ale przeliczone ceny pozostawały wyświetlone pod nią. Widżet ceny produktu podąża teraz za ceną samego produktu. Gdy cena jest ukryta lub zastąpiona komunikatem, przeliczone ceny także znikają. Gdy wtyczka jedynie coś do ceny dodaje, na przykład informację „zawiera VAT”, pozostają widoczne.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mniej-do-wczytania-tam-gdzie-przełącznik-nie-jest-używany">Mniej do wczytania tam, gdzie przełącznik nie jest używany<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.3.0-release#mniej-do-wczytania-tam-gdzie-prze%C5%82%C4%85cznik-nie-jest-u%C5%BCywany" class="hash-link" aria-label="Bezpośredni link do Mniej do wczytania tam, gdzie przełącznik nie jest używany" title="Bezpośredni link do Mniej do wczytania tam, gdzie przełącznik nie jest używany" translate="no">​</a></h2>
+<p>Gdy ceny są przeliczane na twoim serwerze (wyłączona zgodność z pamięcią podręczną, zalogowani klienci, koszyk i zamówienie), skrypt przełącznika wczytuje się teraz tylko na stronach, które wyświetlają przełącznik. Tam, gdzie ceny przelicza przeglądarka (włączona zgodność z pamięcią podręczną, co jest ustawieniem domyślnym, dla niezalogowanych odwiedzających, poza koszykiem i zamówieniem), nic się nie zmienia.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.3.0" target="_blank" rel="noopener noreferrer" class="">2.3.0 w serwisie GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.2.1 — turecki w samej wtyczce i ostrzeżenia o pamięci podręcznej, które nie znikają]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.1-release"/>
+        <updated>2026-09-18T20:07:00.000Z</updated>
+        <summary type="html"><![CDATA[Wersja 2.2.1 naprawia dwa widoczne problemy. Na witrynie w języku tureckim wtyczka wyświetlała się po angielsku, a dwa ostrzeżenia o zgodności z pamięcią podręczną ciągle znikały i wracały. Oba problemy zostały naprawione i po aktualizacji nie musisz nic robić.]]></summary>
+        <content type="html"><![CDATA[<p>Wersja 2.2.1 naprawia dwa widoczne problemy. Na witrynie w języku tureckim wtyczka wyświetlała się po angielsku, a dwa ostrzeżenia o zgodności z pamięcią podręczną ciągle znikały i wracały. Oba problemy zostały naprawione i po aktualizacji nie musisz nic robić.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tłumaczenie-tureckie-jest-dostarczane-razem-z-wtyczką">Tłumaczenie tureckie jest dostarczane razem z wtyczką<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.1-release#t%C5%82umaczenie-tureckie-jest-dostarczane-razem-z-wtyczk%C4%85" class="hash-link" aria-label="Bezpośredni link do Tłumaczenie tureckie jest dostarczane razem z wtyczką" title="Bezpośredni link do Tłumaczenie tureckie jest dostarczane razem z wtyczką" translate="no">​</a></h2>
+<p>Po instalacji z WordPress.org wtyczka wyświetlała się po angielsku na witrynie w języku tureckim: w paczce wydania zabrakło skompilowanych plików tłumaczeń, a nie istniał pakiet językowy z WordPress.org, który mógłby je zastąpić. Pliki wróciły do paczki. W WordPressie 6.8 i nowszym cała wtyczka jest po turecku. W wersjach 6.6 i 6.7 ekran ustawień jest po turecku, ale tekst pochodzący z kodu PHP wtyczki, na przykład etykieta menu, pozostaje po angielsku — zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/known-limits">Znane ograniczenia</a>. Inne języki możesz dodać na <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ostrzeżenia-o-pamięci-podręcznej-już-nie-znikają-i-nie-wracają">Ostrzeżenia o pamięci podręcznej już nie znikają i nie wracają<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.1-release#ostrze%C5%BCenia-o-pami%C4%99ci-podr%C4%99cznej-ju%C5%BC-nie-znikaj%C4%85-i-nie-wracaj%C4%85" class="hash-link" aria-label="Bezpośredni link do Ostrzeżenia o pamięci podręcznej już nie znikają i nie wracają" title="Bezpośredni link do Ostrzeżenia o pamięci podręcznej już nie znikają i nie wracają" translate="no">​</a></h2>
+<p>Dwa ostrzeżenia o zgodności z pamięcią podręczną znikały wcześniej — razem z wyciszeniem ustawionym przez każdego administratora — za każdym razem, gdy strona nie mogła pokazać problemu (klient otwierał koszyk albo ty przeglądałeś sklep jako zalogowany użytkownik), a przy następnym wyświetleniu strony pojawiały się z powrotem. Każde sprawdzenie kończy się teraz jedną z trzech odpowiedzi: problem występuje, strona jest w porządku albo ta strona nie pozwala tego stwierdzić. Ostrzeżenie nadal wskazuje pierwszą stronę, na której zauważono problem, i znika dopiero wtedy, gdy ta sama strona wyrenderuje się bez problemu, gdy ta strona przestanie istnieć albo gdy zapiszesz ustawienia z wyłączoną zgodnością z pamięcią podręczną. Opcja <strong>Ukryj do czasu zmiany</strong> teraz faktycznie działa do czasu zmiany, a oba ostrzeżenia informują, kiedy znikną. Działanie każdego z ostrzeżeń opisano w <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/faq">FAQ</a>.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.2.1" target="_blank" rel="noopener noreferrer" class="">2.2.1 na GitHubie</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+        <category label="Tłumaczenie" term="Tłumaczenie"/>
+        <category label="Pamięć podręczna" term="Pamięć podręczna"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.2.0 — adresy IP odwiedzających nie opuszczają już twojego serwera]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.0-release"/>
+        <updated>2026-09-07T13:25:00.000Z</updated>
+        <summary type="html"><![CDATA[2.2.0 to poprawka dotycząca prywatności. W sklepie bez lokalnej bazy danych MaxMind geolokalizacja mogła wysyłać adres IP każdego nowego odwiedzającego do zdalnej usługi geolokalizacji. Teraz już nie może. Geolokalizacja jest też domyślnie wyłączona w nowych instalacjach. Jeśli z niej korzystasz, przeczytaj ostatnią sekcję: w niektórych sklepach do dalszego działania potrzebuje teraz jednego ustawienia.]]></summary>
+        <content type="html"><![CDATA[<p>2.2.0 to poprawka dotycząca prywatności. W sklepie bez lokalnej bazy danych MaxMind geolokalizacja mogła wysyłać adres IP każdego nowego odwiedzającego do zdalnej usługi geolokalizacji. Teraz już nie może. Geolokalizacja jest też domyślnie wyłączona w nowych instalacjach. Jeśli z niej korzystasz, przeczytaj ostatnią sekcję: w niektórych sklepach do dalszego działania potrzebuje teraz jednego ustawienia.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="co-się-zmieniło">Co się zmieniło<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.0-release#co-si%C4%99-zmieni%C5%82o" class="hash-link" aria-label="Bezpośredni link do Co się zmieniło" title="Bezpośredni link do Co się zmieniło" translate="no">​</a></h2>
+<p>Aby wykryć walutę odwiedzającego, wtyczka pyta WooCommerce, w jakim kraju znajduje się odwiedzający. Gdy WooCommerce nie miał lokalnej bazy danych MaxMind, to zapytanie mogło zostać przekazane do zdalnej usługi geolokalizacji, która otrzymywała adres IP odwiedzającego. Kod witryny sklepu WooCommerce wyłącza tę awaryjną ścieżkę; ta wtyczka wywoływała tę samą funkcję z ustawieniami domyślnymi, więc w przypadku tej funkcji ścieżka awaryjna pozostawała włączona. Wersja 2.2.0 również ją wyłącza. Wykrywanie korzysta teraz wyłącznie z nagłówka kraju CloudFlare lub z bazy danych MaxMind na twoim własnym serwerze — <strong>żadne dane o odwiedzającym nie opuszczają twojego serwera</strong>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="geolokalizacja-jest-domyślnie-wyłączona-w-nowych-instalacjach">Geolokalizacja jest domyślnie wyłączona w nowych instalacjach<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.0-release#geolokalizacja-jest-domy%C5%9Blnie-wy%C5%82%C4%85czona-w-nowych-instalacjach" class="hash-link" aria-label="Bezpośredni link do Geolokalizacja jest domyślnie wyłączona w nowych instalacjach" title="Bezpośredni link do Geolokalizacja jest domyślnie wyłączona w nowych instalacjach" translate="no">​</a></h2>
+<p>Ustalanie kraju odwiedzającego na podstawie jego adresu IP to przetwarzanie danych, dlatego w nowej instalacji jest to teraz coś, co świadomie włączasz na karcie <strong>Zaawansowane</strong>. <strong>Sklepy, które się aktualizują, zachowują dotychczasowe ustawienie</strong> — nic nie zostaje wyłączone za ciebie.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="️-jeśli-korzystasz-z-geolokalizacji-bez-cloudflare-lub-maxmind">⚠️ Jeśli korzystasz z geolokalizacji bez CloudFlare lub MaxMind<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.0-release#%EF%B8%8F-je%C5%9Bli-korzystasz-z-geolokalizacji-bez-cloudflare-lub-maxmind" class="hash-link" aria-label="Bezpośredni link do ⚠️ Jeśli korzystasz z geolokalizacji bez CloudFlare lub MaxMind" title="Bezpośredni link do ⚠️ Jeśli korzystasz z geolokalizacji bez CloudFlare lub MaxMind" translate="no">​</a></h2>
+<p>Wykrywanie nie znajdzie teraz niczego zamiast pytać zdalną usługę, a odwiedzający będą widzieć twoją walutę bazową, dopóki sami nie wybiorą waluty. Aby zachować tę funkcję, dodaj darmowy klucz licencyjny MaxMind GeoLite2 w <strong>WooCommerce &gt; Ustawienia &gt; Integracja &gt; MaxMind Geolocation</strong>. WooCommerce pobierze wtedy bazę danych i będzie ją aktualizować, a każde wyszukiwanie odbywa się na twoim własnym serwerze. Karta Zaawansowane informuje teraz, czego potrzebuje geolokalizacja, niezależnie od tego, czy jest włączona. Szczegóły: <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/advanced-settings">Ustawienia zaawansowane</a> i <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/currency-detection">Wykrywanie waluty</a>.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.2.0" target="_blank" rel="noopener noreferrer" class="">2.2.0 w serwisie GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+        <category label="Prywatność" term="Prywatność"/>
+        <category label="Geolokalizacja" term="Geolokalizacja"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.1.0 — w katalogu WordPress.org, z jednym prefiksem wszędzie]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.1.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.1.0-release"/>
+        <updated>2026-08-30T15:27:00.000Z</updated>
+        <summary type="html"><![CDATA[MHM Currency Switcher jest teraz dostępny w katalogu WordPress.org, a 2.1.0 to wersja, z którą tam trafił — od tej pory WordPress proponuje jego aktualizacje tak jak w przypadku każdej innej wtyczki. To wydanie kończy też porządkowanie nazw, które zmienia trzy rzeczy, na których może polegać własny kod, więc jeśli napisałeś CSS, JavaScript lub PHP współpracujący z wtyczką, przeczytaj pierwszą sekcję przed aktualizacją.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Currency Switcher jest teraz dostępny w katalogu WordPress.org, a 2.1.0 to wersja, z którą tam trafił — od tej pory WordPress proponuje jego aktualizacje tak jak w przypadku każdej innej wtyczki. To wydanie kończy też porządkowanie nazw, które zmienia trzy rzeczy, na których może polegać własny kod, więc jeśli napisałeś CSS, JavaScript lub PHP współpracujący z wtyczką, przeczytaj pierwszą sekcję przed aktualizacją.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="przed-aktualizacją-trzy-rzeczy-zmieniły-nazwę-lub-postać">Przed aktualizacją: trzy rzeczy zmieniły nazwę lub postać<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.1.0-release#przed-aktualizacj%C4%85-trzy-rzeczy-zmieni%C5%82y-nazw%C4%99-lub-posta%C4%87" class="hash-link" aria-label="Bezpośredni link do Przed aktualizacją: trzy rzeczy zmieniły nazwę lub postać" title="Bezpośredni link do Przed aktualizacją: trzy rzeczy zmieniły nazwę lub postać" translate="no">​</a></h2>
+<p><strong>Klasy CSS.</strong> Każda klasa używana przez przełącznik zmieniła prefiks z <code>mhm-cs-</code> na <code>mhmcs-</code>: <code>.mhm-cs-switcher</code> to teraz <code>.mhmcs-switcher</code>, <code>.mhm-cs-dropdown</code> to teraz <code>.mhmcs-dropdown</code> i tak dalej dla każdej klasy. Dla starych nazw nie zachowano aliasów, więc własny CSS lub JavaScript oparty na nich przestanie działać po aktualizacji. Pełna lista znajduje się na stronie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/css">Klasy CSS</a>.</p>
+<p><strong>Zapasowe źródło kursów wymiany.</strong> Gdy główne źródło kursów jest niedostępne, wtyczka wysyła teraz jedno żądanie do dziennego kanału kursów referencyjnych Europejskiego Banku Centralnego. Dwuetapowy łańcuch dodany w wersji 2.0.0 — najpierw Currency API, potem Frankfurter — został usunięty. Zakres obsługiwanych walut się nie zmienia, to około trzydziestu walut, ponieważ EBC był już ostatnim krokiem starego łańcucha. Jeśli twój kod filtruje adres zapasowego źródła, argument <code>$source</code> filtra <code>mhmcs_fallback_rates_url</code> ma teraz zawsze wartość <code>ecb</code>. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/managing-currencies">Zarządzanie walutami</a>.</p>
+<p><strong>Publiczny endpoint kursów.</strong> Usunięto nieuwierzytelnioną trasę REST <code>GET /mhmcs/v1/rates</code>; powielała ona to, co strona i tak pokazuje w cenach. Uwierzytelnione trasy używane przez ekran ustawień pozostają bez zmian. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/rest-api">Dokumentację REST API</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mniej-natrętne-powiadomienia-we-właściwym-miejscu">Mniej natrętne powiadomienia, we właściwym miejscu<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.1.0-release#mniej-natr%C4%99tne-powiadomienia-we-w%C5%82a%C5%9Bciwym-miejscu" class="hash-link" aria-label="Bezpośredni link do Mniej natrętne powiadomienia, we właściwym miejscu" title="Bezpośredni link do Mniej natrętne powiadomienia, we właściwym miejscu" translate="no">​</a></h2>
+<ul>
+<li class="">Dwa ostrzeżenia o zgodności z pamięcią podręczną można odłożyć na później. Odłożenie ukrywa ostrzeżenie tylko dla problemu wykrytego w danym momencie: jeśli później pojawi się nowy, inny problem z pamięcią podręczną, ostrzeżenie wróci, zamiast milczeć na zawsze. <em>Później: w wersji 2.2.1 odłożenie obowiązuje do momentu, aż ostrzeżenie samo zniknie — zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.1-release">informacje o wersji 2.2.1</a>.</em></li>
+<li class="">Powiadomienie o braku WooCommerce i dwa ostrzeżenia dotyczące pamięci podręcznej pojawiają się teraz tylko na ekranach, do których należą, a nie na każdym ekranie panelu administracyjnego, i tylko osobom, które mogą na nie zareagować: użytkownikom mogącym włączać wtyczki w przypadku pierwszego oraz użytkownikom mogącym zarządzać WooCommerce w przypadku dwóch pozostałych.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="także-w-tym-wydaniu">Także w tym wydaniu<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.1.0-release#tak%C5%BCe-w-tym-wydaniu" class="hash-link" aria-label="Bezpośredni link do Także w tym wydaniu" title="Bezpośredni link do Także w tym wydaniu" translate="no">​</a></h2>
+<ul>
+<li class="">Usunięto migrację ustawień dla instalacji, które nigdy nie zostały zaktualizowane powyżej wydania z 2026-03, wraz z odpowiadającymi jej gałęziami obsługi starych opcji w procedurze odinstalowania. Nie ma to wpływu na żadną wersję wydaną od 1.0.0 (2026-07).</li>
+<li class="">Ostatnie nazwy <code>mhm-cs-</code>, <code>mhm_cs_</code> i <code>mhm_currency_switcher_</code> pozostałe we wtyczce otrzymały prefiks <code>mhmcs</code>.</li>
+<li class="">Pakiet wydania nie zawiera już skompilowanych plików tłumaczeń. <em>Później: wersja 2.2.1 przywraca do wtyczki tłumaczenie tureckie — zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.2.1-release">informacje o wersji 2.2.1</a>.</em></li>
+</ul>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.1.0" target="_blank" rel="noopener noreferrer" class="">2.1.0 w serwisie GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Wydanie" term="Wydanie"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+        <category label="CSS" term="CSS"/>
+        <category label="REST API" term="REST API"/>
+    </entry>
+</feed>

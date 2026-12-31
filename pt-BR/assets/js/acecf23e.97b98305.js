@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmhm_currency_switcher_docs=self.webpackChunkmhm_currency_switcher_docs||[]).push([["3220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/mhm-currency-switcher-docs/pt-BR/blog","blogTitle":"Notas de vers\xe3o","authorsListPath":"/mhm-currency-switcher-docs/pt-BR/blog/authors"}')}}]);

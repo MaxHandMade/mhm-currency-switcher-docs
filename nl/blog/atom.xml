@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog</id>
+    <title>MHM Currency Switcher Release Notes</title>
+    <updated>2026-12-17T12:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog"/>
+    <subtitle>MHM Currency Switcher release notes</subtitle>
+    <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.1 — geen verkeerde prijzen na een wijziging van de basisvaluta]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.1-release"/>
+        <updated>2026-12-17T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.4.1 beschermt je prijzen wanneer de basisvaluta van de winkel verandert: een valuta waarvan de koers nog bij de oude basis hoort, wordt verborgen tot die koers is bijgewerkt. De plugin is ook getest met WordPress 7.2.]]></summary>
+        <content type="html"><![CDATA[<p>2.4.1 beschermt je prijzen wanneer de basisvaluta van de winkel verandert: een valuta waarvan de koers nog bij de oude basis hoort, wordt verborgen tot die koers is bijgewerkt. De plugin is ook getest met WordPress 7.2.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="een-valuta-met-een-verouderde-koers-wordt-verborgen-niet-getoond-met-een-verkeerde-prijs">Een valuta met een verouderde koers wordt verborgen, niet getoond met een verkeerde prijs<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.1-release#een-valuta-met-een-verouderde-koers-wordt-verborgen-niet-getoond-met-een-verkeerde-prijs" class="hash-link" aria-label="Direct link naar Een valuta met een verouderde koers wordt verborgen, niet getoond met een verkeerde prijs" title="Direct link naar Een valuta met een verouderde koers wordt verborgen, niet getoond met een verkeerde prijs" translate="no">​</a></h2>
+<p>Elke wisselkoers is gebaseerd op de basisvaluta van je winkel. Als je de basisvaluta in WooCommerce wijzigde, bleven de oude koersen in gebruik tot ze werden bijgewerkt, en waren omgerekende prijzen in de tussentijd verkeerd. Nu onthoudt elke koers zijn basis. Wanneer de basis verandert, verbergt de plugin elke valuta waarvan de koers bij de oude basis hoort, en zien bezoekers prijzen in de nieuwe basisvaluta. Bestaande bestellingen worden niet beïnvloed.</p>
+<p>Automatische koersen komen terug met een synchronisatie die kort na de wijziging vanzelf wordt uitgevoerd, of direct wanneer je op <strong>Koersen nu synchroniseren</strong> klikt. Handmatige koersen komen terug wanneer je de nieuwe koers invoert, of met één klik bevestigt dat het getal al klopt. Een melding in de beheeromgeving en het tabblad <strong>Valuta's beheren</strong> laten zien wat er nog wacht. De stappen staan onder <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/managing-currencies#base-currency-change">Wanneer de basisvaluta van je winkel verandert</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="voordat-je-bijwerkt">Voordat je bijwerkt<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.1-release#voordat-je-bijwerkt" class="hash-link" aria-label="Direct link naar Voordat je bijwerkt" title="Direct link naar Voordat je bijwerkt" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Als je je basisvaluta eerder hebt gewijzigd en er sindsdien geen synchronisatie is uitgevoerd,</strong> worden je automatische valuta's direct na de update verborgen. Hun prijzen waren al verkeerd. Klik op <strong>Koersen nu synchroniseren</strong> om ze terug te halen.</li>
+<li class=""><strong>Als je hem hebt gewijzigd terwijl je 2.4.0 gebruikte en er sindsdien een synchronisatie is uitgevoerd,</strong> controleer dan zelf je handmatige koersen. De plugin kan niet zien dat ze ten opzichte van de oude basis zijn ingevoerd. Zie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/known-limits#manual-rates-before-241">Bekende beperkingen</a>.</li>
+</ul>
+<p>Als je je basisvaluta nooit hebt gewijzigd, ziet niets er anders uit.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="voor-ontwikkelaars">Voor ontwikkelaars<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.1-release#voor-ontwikkelaars" class="hash-link" aria-label="Direct link naar Voor ontwikkelaars" title="Direct link naar Voor ontwikkelaars" translate="no">​</a></h2>
+<p>De <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/developers">conversie-API</a> meldt zo'n valuta als niet beschikbaar met de nieuwe reden <code>stale_base</code>. Als je plugin een onbekende reden al behandelt als 'kan niet omrekenen', hoef je niets te wijzigen.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.1" target="_blank" rel="noopener noreferrer" class="">2.4.1 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.4.0 — een conversie-API voor andere plugins]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.0-release"/>
+        <updated>2026-12-05T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.4.0 laat andere plugins bedragen omrekenen met de eigen koersen van je winkel en laat ze een product uitsluiten van de vaste prijs. Bij het betalen van een bestaande bestelling blijft nu de valuta behouden waarin de bestelling is geplaatst. Je hoeft niets in te stellen.]]></summary>
+        <content type="html"><![CDATA[<p>2.4.0 laat andere plugins bedragen omrekenen met de eigen koersen van je winkel en laat ze een product uitsluiten van de vaste prijs. Bij het betalen van een bestaande bestelling blijft nu de valuta behouden waarin de bestelling is geplaatst. Je hoeft niets in te stellen.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="een-conversie-api-voor-andere-plugins">Een conversie-API voor andere plugins<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.0-release#een-conversie-api-voor-andere-plugins" class="hash-link" aria-label="Direct link naar Een conversie-API voor andere plugins" title="Direct link naar Een conversie-API voor andere plugins" translate="no">​</a></h2>
+<p>Een plugin die eigen bedragen toont of in rekening brengt, zoals een boekings- of verhuurplugin, kan die nu omrekenen met vier functies: <code>mhmcs_convert()</code>, <code>mhmcs_can_convert()</code>, <code>mhmcs_get_rate()</code> en <code>mhmcs_get_decimals()</code>. <code>mhmcs_convert()</code> gebruikt dezelfde koers, opslag en afrondingsregel die je winkel toepast op een winkelwagenregel, zodat het bedrag dat een andere plugin toont overeenkomt met wat de winkelwagen in rekening brengt. Een valuta waarin niet verkocht kan worden, wordt geweigerd met een reden in plaats van met een verkeerd getal. De details staan op de nieuwe pagina <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/developers">Voor ontwikkelaars</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="een-andere-plugin-kan-een-product-uitsluiten-van-de-vaste-prijs">Een andere plugin kan een product uitsluiten van de vaste prijs<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.0-release#een-andere-plugin-kan-een-product-uitsluiten-van-de-vaste-prijs" class="hash-link" aria-label="Direct link naar Een andere plugin kan een product uitsluiten van de vaste prijs" title="Direct link naar Een andere plugin kan een product uitsluiten van de vaste prijs" translate="no">​</a></h2>
+<p>Een <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/fixed-prices">vaste prijs per product</a> vervangt de omgerekende prijs. Dat klopt voor een gewoon product, maar niet voor een product waarvan een andere plugin het bedrag per winkelwagenregel instelt, zoals een boeking waarvan de prijs per boeking verschilt. Met het nieuwe filter <code>mhmcs_use_fixed_price</code> kan die plugin aangeven: "reken de prijs van dit product in plaats daarvan om tegen de wisselkoers". Er verandert niets, tenzij een plugin het filter gebruikt.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="bij-het-betalen-van-een-bestaande-bestelling-blijft-de-valuta-behouden">Bij het betalen van een bestaande bestelling blijft de valuta behouden<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.0-release#bij-het-betalen-van-een-bestaande-bestelling-blijft-de-valuta-behouden" class="hash-link" aria-label="Direct link naar Bij het betalen van een bestaande bestelling blijft de valuta behouden" title="Direct link naar Bij het betalen van een bestaande bestelling blijft de valuta behouden" translate="no">​</a></h2>
+<p>Wanneer een bestelling die al bestaat via de blok-checkout wordt betaald, bijvoorbeeld via een betaallink die op een ander apparaat is geopend of een bestelling die een andere plugin in een vaste valuta heeft aangemaakt, legde de plugin voorheen de valuta van de betalende bezoeker erop vast. De vastgelegde valuta en koers van de bestelling konden dan niet overeenkomen met de totalen. De bestelling behoudt nu de valuta waarin ze is geplaatst. De gewone checkout is ongewijzigd.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ook-in-deze-release">Ook in deze release<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.0-release#ook-in-deze-release" class="hash-link" aria-label="Direct link naar Ook in deze release" title="Direct link naar Ook in deze release" translate="no">​</a></h2>
+<p>Het tabblad Over toont nu alle vier de talen waarin deze documentatie is geschreven: Engels, Turks, Duits en Spaans.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.0" target="_blank" rel="noopener noreferrer" class="">2.4.0 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.3.2 — nettere kolomkoppen, getest met WooCommerce 11.3]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.2-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.2-release"/>
+        <updated>2026-11-28T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.3.2 is een kleine onderhoudsrelease. Lange kolomkoppen op het tabblad Valuta's beheren worden nu tussen lettergrepen afgebroken, en de plugin is getest met WooCommerce 11.3. Er valt niets in te stellen.]]></summary>
+        <content type="html"><![CDATA[<p>2.3.2 is een kleine onderhoudsrelease. Lange kolomkoppen op het tabblad Valuta's beheren worden nu tussen lettergrepen afgebroken, en de plugin is getest met WooCommerce 11.3. Er valt niets in te stellen.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kolomkoppen-worden-tussen-lettergrepen-afgebroken">Kolomkoppen worden tussen lettergrepen afgebroken<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.2-release#kolomkoppen-worden-tussen-lettergrepen-afgebroken" class="hash-link" aria-label="Direct link naar Kolomkoppen worden tussen lettergrepen afgebroken" title="Direct link naar Kolomkoppen worden tussen lettergrepen afgebroken" translate="no">​</a></h2>
+<p>Als een kolomkop op het tabblad <strong>Valuta's beheren</strong> te lang is voor zijn kolom, loopt hij door op een tweede regel. Tot nu toe werd hij afgebroken bij de letter die toevallig de rand bereikte, bijvoorbeeld het Duitse "Reihenfolge" (Volgorde), dat werd gesplitst als "Reihenf / olge". Nu wordt hij tussen lettergrepen afgebroken en wordt er een afbreekstreepje toegevoegd: "Reihen- / folge". Engelse en Turkse kolomkoppen passen, net als voorheen, op één regel.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="getest-met-woocommerce-113">Getest met WooCommerce 11.3<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.2-release#getest-met-woocommerce-113" class="hash-link" aria-label="Direct link naar Getest met WooCommerce 11.3" title="Direct link naar Getest met WooCommerce 11.3" translate="no">​</a></h2>
+<p>De geautomatiseerde tests zijn uitgevoerd met WooCommerce 11.3.1 op WordPress 7.1.5, met en zonder HPOS, en zijn geslaagd. In de header "WC tested up to" van de plugin staat nu 11.3.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.3.2" target="_blank" rel="noopener noreferrer" class="">2.3.2 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.3.1 — Duits en Spaans, en vertalingen die elk scherm bereiken]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.1-release"/>
+        <updated>2026-11-21T09:40:00.000Z</updated>
+        <summary type="html"><![CDATA[2.3.1 voegt Duitse en Spaanse vertalingen toe en wijzigt welke vertaling de plugin gebruikt als er meer dan één is. Verder verandert er niets en hoef je niets in te stellen.]]></summary>
+        <content type="html"><![CDATA[<p>2.3.1 voegt Duitse en Spaanse vertalingen toe en wijzigt welke vertaling de plugin gebruikt als er meer dan één is. Verder verandert er niets en hoef je niets in te stellen.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="duits-en-spaans">Duits en Spaans<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.1-release#duits-en-spaans" class="hash-link" aria-label="Direct link naar Duits en Spaans" title="Direct link naar Duits en Spaans" translate="no">​</a></h2>
+<p>De plugin is nu beschikbaar in het Engels, Turks, Duits en Spaans. Op een Duitse of Spaanse site verschijnen het instellingenscherm, de menulabels, de beheermeldingen en de valutawisselaar in die taal. Zie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/installation#languages">Talen</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vertalingen-van-wordpressorg-bereiken-het-instellingenscherm">Vertalingen van WordPress.org bereiken het instellingenscherm<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.1-release#vertalingen-van-wordpressorg-bereiken-het-instellingenscherm" class="hash-link" aria-label="Direct link naar Vertalingen van WordPress.org bereiken het instellingenscherm" title="Direct link naar Vertalingen van WordPress.org bereiken het instellingenscherm" translate="no">​</a></h2>
+<p>Vertalingen die op <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a> worden gemaakt, komen binnen als taalpakket. Tot nu toe negeerde het instellingenscherm het pakket voor de talen die met de plugin worden meegeleverd en toonde het altijd de eigen vertaling van de plugin, waardoor een correctie op translate.wordpress.org daar nooit aankwam. Het taalpakket heeft nu voorrang op elk scherm.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ontbrekende-tekst-valt-terug-op-de-vertaling-van-de-plugin">Ontbrekende tekst valt terug op de vertaling van de plugin<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.1-release#ontbrekende-tekst-valt-terug-op-de-vertaling-van-de-plugin" class="hash-link" aria-label="Direct link naar Ontbrekende tekst valt terug op de vertaling van de plugin" title="Direct link naar Ontbrekende tekst valt terug op de vertaling van de plugin" translate="no">​</a></h2>
+<p>Een taalpakket kan achterlopen op een nieuwe release: tekst die in de release is toegevoegd, wordt in het Engels getoond totdat vertalers zijn bijgewerkt. Die tekst gebruikt nu in plaats daarvan de eigen vertaling van de plugin, en het taalpakket wint nog steeds overal waar het de tekst bevat.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wordpress-66-en-67">WordPress 6.6 en 6.7<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.1-release#wordpress-66-en-67" class="hash-link" aria-label="Direct link naar WordPress 6.6 en 6.7" title="Direct link naar WordPress 6.6 en 6.7" translate="no">​</a></h2>
+<p>Op WordPress 6.6 en 6.7 bleven de menulabels, beheermeldingen en de valutawisselaar in het Engels, zelfs als de plugin een vertaling voor jouw taal bevatte. Ze worden nu ook daar vertaald, zodat de plugin er op elke ondersteunde versie hetzelfde uitziet.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.3.1" target="_blank" rel="noopener noreferrer" class="">2.3.1 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.3.0 — een valutawisselaar die met het toetsenbord werkt, en omgerekende prijzen die de echte prijs volgen]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.0-release"/>
+        <updated>2026-11-04T02:30:00.000Z</updated>
+        <summary type="html"><![CDATA[2.3.0 maakt de valutawisselaar bruikbaar met het toetsenbord, verbergt de omgerekende prijzen wanneer de eigen prijs van een product verborgen is en laadt minder op pagina's die de valutawisselaar niet nodig hebben. Ook wordt de minimaal vereiste WooCommerce-versie verhoogd naar 9.1, dus controleer je WooCommerce-versie voordat je bijwerkt.]]></summary>
+        <content type="html"><![CDATA[<p>2.3.0 maakt de valutawisselaar bruikbaar met het toetsenbord, verbergt de omgerekende prijzen wanneer de eigen prijs van een product verborgen is en laadt minder op pagina's die de valutawisselaar niet nodig hebben. Ook wordt de minimaal vereiste WooCommerce-versie verhoogd naar 9.1, dus controleer je WooCommerce-versie voordat je bijwerkt.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="woocommerce-91-of-hoger">WooCommerce 9.1 of hoger<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.0-release#woocommerce-91-of-hoger" class="hash-link" aria-label="Direct link naar WooCommerce 9.1 of hoger" title="Direct link naar WooCommerce 9.1 of hoger" translate="no">​</a></h2>
+<p>De plugin gaf eerder aan WooCommerce 7.4 te ondersteunen, maar dat werd nergens getest. Het minimum is nu de oudste WooCommerce-versie die de geautomatiseerde tests van de plugin daadwerkelijk installeren: <strong>9.1</strong>. Draait je winkel op WooCommerce 7.4–9.0, werk dan eerst WooCommerce bij. De volledige lijst met vereisten staat op de <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/installation">installatiepagina</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="de-valutawisselaar-werkt-met-het-toetsenbord">De valutawisselaar werkt met het toetsenbord<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.0-release#de-valutawisselaar-werkt-met-het-toetsenbord" class="hash-link" aria-label="Direct link naar De valutawisselaar werkt met het toetsenbord" title="Direct link naar De valutawisselaar werkt met het toetsenbord" translate="no">​</a></h2>
+<p>Je kon de valutawisselaar met Tab bereiken en met Enter openen, maar met geen enkele toets kon je een valuta kiezen. Nu openen <strong>Enter</strong>, <strong>Spatie</strong>, <strong>↓</strong> of <strong>↑</strong> de lijst bij de huidige valuta. Met <strong>↑ ↓ Home End</strong> beweeg je door de lijst, met <strong>Enter</strong> of <strong>Spatie</strong> kies je een valuta en met <strong>Escape</strong> sluit je de lijst zonder iets te wijzigen. De toetsenbordfocus krijgt een omlijning, ook wanneer de valutawisselaar in een navigatiemenu staat, waar die eerder onzichtbaar was. Dit werkt hetzelfde in de shortcode, de Elementor-widget en het menu-item. Zie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/display-options">Weergaveopties</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="omgerekende-prijzen-worden-verborgen-als-de-prijs-verborgen-is">Omgerekende prijzen worden verborgen als de prijs verborgen is<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.0-release#omgerekende-prijzen-worden-verborgen-als-de-prijs-verborgen-is" class="hash-link" aria-label="Direct link naar Omgerekende prijzen worden verborgen als de prijs verborgen is" title="Direct link naar Omgerekende prijzen worden verborgen als de prijs verborgen is" translate="no">​</a></h2>
+<p>Als een thema of plugin de prijs van een product verborg (een catalogus- of onderhoudsmodus, 'log in om prijzen te zien'), verdween de prijs van WooCommerce, maar bleven de omgerekende prijzen eronder staan. De productprijs-widget volgt nu de eigen prijs van het product. Wanneer de prijs verborgen is of vervangen door een bericht, verdwijnen de omgerekende prijzen ook. Wanneer een plugin alleen iets aan de prijs toevoegt, zoals een opmerking 'inclusief btw', blijven ze staan.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="minder-te-laden-waar-de-valutawisselaar-niet-wordt-gebruikt">Minder te laden waar de valutawisselaar niet wordt gebruikt<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.3.0-release#minder-te-laden-waar-de-valutawisselaar-niet-wordt-gebruikt" class="hash-link" aria-label="Direct link naar Minder te laden waar de valutawisselaar niet wordt gebruikt" title="Direct link naar Minder te laden waar de valutawisselaar niet wordt gebruikt" translate="no">​</a></h2>
+<p>Wanneer prijzen op je server worden omgerekend (cachecompatibiliteit uit, ingelogde klanten, de winkelwagen en de afrekenpagina), wordt het script van de valutawisselaar nu alleen geladen op pagina's die een valutawisselaar tonen. Waar de browser prijzen omrekent (cachecompatibiliteit aan, wat de standaard is, voor bezoekers die niet zijn ingelogd, buiten de winkelwagen en de afrekenpagina), verandert er niets.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.3.0" target="_blank" rel="noopener noreferrer" class="">2.3.0 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.2.1 — Turks in de plugin, en cachewaarschuwingen die blijven staan]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.1-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.1-release"/>
+        <updated>2026-09-18T20:07:00.000Z</updated>
+        <summary type="html"><![CDATA[2.2.1 lost twee dingen op die je kon zien. Op een Turkse site verscheen de plugin in het Engels, en de twee waarschuwingen over cachecompatibiliteit verdwenen steeds en kwamen dan weer terug. Beide zijn opgelost, en na de update hoef je niets te doen.]]></summary>
+        <content type="html"><![CDATA[<p>2.2.1 lost twee dingen op die je kon zien. Op een Turkse site verscheen de plugin in het Engels, en de twee waarschuwingen over cachecompatibiliteit verdwenen steeds en kwamen dan weer terug. Beide zijn opgelost, en na de update hoef je niets te doen.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="de-turkse-vertaling-wordt-met-de-plugin-meegeleverd">De Turkse vertaling wordt met de plugin meegeleverd<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.1-release#de-turkse-vertaling-wordt-met-de-plugin-meegeleverd" class="hash-link" aria-label="Direct link naar De Turkse vertaling wordt met de plugin meegeleverd" title="Direct link naar De Turkse vertaling wordt met de plugin meegeleverd" translate="no">​</a></h2>
+<p>Als je de plugin vanaf WordPress.org installeerde, verscheen hij op een Turkse site in het Engels: in het releasepakket ontbraken de gecompileerde vertaalbestanden, en er was geen WordPress.org-taalpakket dat hun plaats kon innemen. Ze zitten weer in het pakket. Op WordPress 6.8 en later is de hele plugin in het Turks. Op 6.6 en 6.7 is het instellingenscherm in het Turks, maar tekst die uit de PHP-code van de plugin komt, zoals het menulabel, blijft in het Engels — zie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/known-limits">Bekende beperkingen</a>. Andere talen kunnen worden toegevoegd op <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="cachewaarschuwingen-komen-en-gaan-niet-meer">Cachewaarschuwingen komen en gaan niet meer<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.1-release#cachewaarschuwingen-komen-en-gaan-niet-meer" class="hash-link" aria-label="Direct link naar Cachewaarschuwingen komen en gaan niet meer" title="Direct link naar Cachewaarschuwingen komen en gaan niet meer" translate="no">​</a></h2>
+<p>De twee waarschuwingen over cachecompatibiliteit verdwenen vroeger, samen met het uitstel van elke beheerder, zodra een pagina het probleem niet kon laten zien — een klant die de winkelwagen opende, of jij die ingelogd door de winkel bladerde — en bij de volgende paginaweergave kwamen ze weer terug. Elke controle komt nu uit op een van drie antwoorden: het probleem is er, de pagina is schoon, of deze pagina kan het niet zeggen. Een waarschuwing blijft de eerste pagina noemen waarop het probleem werd gezien, en verdwijnt alleen wanneer diezelfde pagina zonder het probleem wordt weergegeven, wanneer die pagina niet meer bestaat, of wanneer je opslaat met cachecompatibiliteit uitgeschakeld. <strong>Uitstellen tot dit verandert</strong> blijft nu staan, en beide waarschuwingen vermelden wanneer ze verdwijnen. Hoe elke waarschuwing werkt, staat beschreven in de <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/faq">FAQ</a>.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.2.1" target="_blank" rel="noopener noreferrer" class="">2.2.1 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+        <category label="Vertaling" term="Vertaling"/>
+        <category label="Cache" term="Cache"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.2.0 — IP-adressen van bezoekers verlaten je server niet meer]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.0-release"/>
+        <updated>2026-09-07T13:25:00.000Z</updated>
+        <summary type="html"><![CDATA[2.2.0 is een privacyoplossing. In een winkel zonder lokale MaxMind-database kon geolocatie het IP-adres van elke nieuwe bezoeker naar een externe geolocatiedienst sturen. Dat kan niet meer. Geolocatie staat bij nieuwe installaties bovendien standaard uit. Vertrouw je erop, lees dan de laatste sectie: in sommige winkels is er nu één instelling nodig om het te laten blijven werken.]]></summary>
+        <content type="html"><![CDATA[<p>2.2.0 is een privacyoplossing. In een winkel zonder lokale MaxMind-database kon geolocatie het IP-adres van elke nieuwe bezoeker naar een externe geolocatiedienst sturen. Dat kan niet meer. Geolocatie staat bij nieuwe installaties bovendien standaard uit. Vertrouw je erop, lees dan de laatste sectie: in sommige winkels is er nu één instelling nodig om het te laten blijven werken.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="wat-er-is-veranderd">Wat er is veranderd<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.0-release#wat-er-is-veranderd" class="hash-link" aria-label="Direct link naar Wat er is veranderd" title="Direct link naar Wat er is veranderd" translate="no">​</a></h2>
+<p>Om de valuta van een bezoeker te detecteren, vraagt de plugin WooCommerce in welk land de bezoeker zich bevindt. Als WooCommerce geen lokale MaxMind-database had, kon die vraag terugvallen op een externe geolocatiedienst, die het IP-adres van de bezoeker ontving. De eigen winkelcode van WooCommerce schakelt die terugval uit; deze plugin riep dezelfde functie aan met de standaardwaarden, waardoor de terugval voor deze functie aan bleef. 2.2.0 schakelt hem nu ook uit. Detectie gebruikt nu alleen de landheader van CloudFlare of een MaxMind-database op je eigen server — <strong>niets over de bezoeker verlaat je server</strong>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="geolocatie-staat-bij-nieuwe-installaties-uit">Geolocatie staat bij nieuwe installaties uit<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.0-release#geolocatie-staat-bij-nieuwe-installaties-uit" class="hash-link" aria-label="Direct link naar Geolocatie staat bij nieuwe installaties uit" title="Direct link naar Geolocatie staat bij nieuwe installaties uit" translate="no">​</a></h2>
+<p>Het bepalen van het land van een bezoeker aan de hand van het IP-adres is gegevensverwerking, dus bij een nieuwe installatie is het nu iets wat je bewust inschakelt, op het tabblad <strong>Geavanceerd</strong>. <strong>Winkels die updaten behouden de instelling die ze al hadden</strong> — er wordt niets voor je uitgeschakeld.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="️-als-je-geolocatie-gebruikt-zonder-cloudflare-of-maxmind">⚠️ Als je geolocatie gebruikt zonder CloudFlare of MaxMind<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.0-release#%EF%B8%8F-als-je-geolocatie-gebruikt-zonder-cloudflare-of-maxmind" class="hash-link" aria-label="Direct link naar ⚠️ Als je geolocatie gebruikt zonder CloudFlare of MaxMind" title="Direct link naar ⚠️ Als je geolocatie gebruikt zonder CloudFlare of MaxMind" translate="no">​</a></h2>
+<p>Detectie vindt nu niets in plaats van een externe dienst te raadplegen, en bezoekers houden je basisvaluta totdat ze zelf een valuta kiezen. Wil je de functie behouden, voeg dan een gratis MaxMind GeoLite2-licentiesleutel toe onder <strong>WooCommerce &gt; Instellingen &gt; Integratie &gt; MaxMind-geolocatie</strong>. WooCommerce downloadt dan de database en houdt die up-to-date, en elke opzoeking gebeurt op je eigen server. Het tabblad Geavanceerd vermeldt nu wat geolocatie nodig heeft, of het nu is ingeschakeld of niet. Details: <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/advanced-settings">Geavanceerde instellingen</a> en <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/currency-detection">Valutadetectie</a>.</p>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.2.0" target="_blank" rel="noopener noreferrer" class="">2.2.0 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+        <category label="Privacy" term="Privacy"/>
+        <category label="Geolocatie" term="Geolocatie"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.1.0 — Op WordPress.org, met overal één prefix]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.1.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.1.0-release"/>
+        <updated>2026-08-30T15:27:00.000Z</updated>
+        <summary type="html"><![CDATA[MHM Currency Switcher staat nu op WordPress.org, en 2.1.0 is de versie waarmee de plugin daar verscheen — vanaf nu biedt WordPress de updates aan zoals bij elke andere plugin. Deze release rondt ook een opschoning van namen af die drie dingen verandert waarop eigen code kan vertrouwen. Heb je dus CSS, JavaScript of PHP voor de plugin geschreven, lees dan het eerste gedeelte voordat je bijwerkt.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Currency Switcher staat nu op WordPress.org, en 2.1.0 is de versie waarmee de plugin daar verscheen — vanaf nu biedt WordPress de updates aan zoals bij elke andere plugin. Deze release rondt ook een opschoning van namen af die drie dingen verandert waarop eigen code kan vertrouwen. Heb je dus CSS, JavaScript of PHP voor de plugin geschreven, lees dan het eerste gedeelte voordat je bijwerkt.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="voordat-je-bijwerkt-drie-dingen-kregen-een-andere-naam-of-vorm">Voordat je bijwerkt: drie dingen kregen een andere naam of vorm<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.1.0-release#voordat-je-bijwerkt-drie-dingen-kregen-een-andere-naam-of-vorm" class="hash-link" aria-label="Direct link naar Voordat je bijwerkt: drie dingen kregen een andere naam of vorm" title="Direct link naar Voordat je bijwerkt: drie dingen kregen een andere naam of vorm" translate="no">​</a></h2>
+<p><strong>CSS-klassen.</strong> Elke klasse die de valutawisselaar gebruikt, heeft een ander prefix gekregen: <code>mhmcs-</code> in plaats van <code>mhm-cs-</code>. <code>.mhm-cs-switcher</code> is nu <code>.mhmcs-switcher</code>, <code>.mhm-cs-dropdown</code> is nu <code>.mhmcs-dropdown</code>, en zo verder voor elke klasse. Er blijft geen alias voor de oude namen bestaan, dus eigen CSS of JavaScript die daarop is geschreven, matcht niet meer zodra je bijwerkt. De volledige lijst staat op de pagina <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/css">CSS-klassen</a>.</p>
+<p><strong>De terugvaloptie voor wisselkoersen.</strong> Als de hoofdbron voor koersen niet bereikbaar is, doet de plugin nu één verzoek aan de dagelijkse referentiefeed van de Europese Centrale Bank. De keten in twee stappen die in 2.0.0 werd toegevoegd — eerst Currency API, dan Frankfurter — is verdwenen. De dekking verandert niet, ongeveer dertig valuta's, omdat de ECB al de laatste stap van de oude keten was. Filtert je code het terugvaladres, dan is het argument <code>$source</code> van de filter <code>mhmcs_fallback_rates_url</code> nu altijd <code>ecb</code>. Zie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/managing-currencies">Valuta's beheren</a>.</p>
+<p><strong>Het openbare koersen-endpoint.</strong> De REST-route <code>GET /mhmcs/v1/rates</code> zonder authenticatie is verwijderd; die herhaalde wat de pagina al in haar prijzen toont. De geauthenticeerde routes die het instellingenscherm gebruikt, blijven ongewijzigd. Zie de <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/rest-api">REST API-referentie</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="rustigere-meldingen-op-de-juiste-plek">Rustigere meldingen, op de juiste plek<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.1.0-release#rustigere-meldingen-op-de-juiste-plek" class="hash-link" aria-label="Direct link naar Rustigere meldingen, op de juiste plek" title="Direct link naar Rustigere meldingen, op de juiste plek" translate="no">​</a></h2>
+<ul>
+<li class="">De twee waarschuwingen over cachecompatibiliteit kun je uitstellen. Uitstellen verbergt een waarschuwing alleen voor het probleem dat op dat moment is gedetecteerd: als er later een nieuw, ander cacheprobleem opduikt, komt de waarschuwing terug in plaats van voorgoed stil te blijven. <em>Later: in 2.2.1 blijft een uitstel gelden totdat de waarschuwing verdwijnt — zie de <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.1-release">notities bij 2.2.1</a>.</em></li>
+<li class="">De melding dat WooCommerce ontbreekt en de twee cachewaarschuwingen verschijnen nu alleen op de schermen waar ze thuishoren in plaats van op elk beheerscherm, en alleen voor mensen die er iets mee kunnen: gebruikers die plugins kunnen activeren voor de eerste, gebruikers die WooCommerce kunnen beheren voor de andere twee.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ook-in-deze-release">Ook in deze release<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.1.0-release#ook-in-deze-release" class="hash-link" aria-label="Direct link naar Ook in deze release" title="Direct link naar Ook in deze release" translate="no">​</a></h2>
+<ul>
+<li class="">De migratie van instellingen voor installaties die nooit verder zijn bijgewerkt dan de release van 2026-03 is verwijderd, samen met de bijbehorende takken voor oude opties in de verwijderroutine. Elke versie die sinds 1.0.0 (2026-07) is uitgebracht, blijft onaangetast.</li>
+<li class="">De laatste namen met <code>mhm-cs-</code>, <code>mhm_cs_</code> en <code>mhm_currency_switcher_</code> die nog in de plugin stonden, zijn hernoemd naar het prefix <code>mhmcs</code>.</li>
+<li class="">Het releasepakket bevat niet langer de gecompileerde vertaalbestanden. <em>Later: 2.2.1 zet de Turkse vertaling terug in de plugin — zie de <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.2.1-release">notities bij 2.2.1</a>.</em></li>
+</ul>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.1.0" target="_blank" rel="noopener noreferrer" class="">2.1.0 op GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+        <category label="CSS" term="CSS"/>
+        <category label="REST API" term="REST API"/>
+    </entry>
+</feed>
