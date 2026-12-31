@@ -28,12 +28,17 @@ const config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'tr', 'es', 'de'],
+    locales: ['en', 'tr', 'es', 'de', 'fr', 'it', 'pt-BR', 'nl', 'pl'],
     localeConfigs: {
       en: { label: 'English', htmlLang: 'en-US' },
       tr: { label: 'Türkçe', htmlLang: 'tr-TR' },
       es: { label: 'Español', htmlLang: 'es-ES' },
       de: { label: 'Deutsch', htmlLang: 'de-DE' },
+      fr: { label: 'Français', htmlLang: 'fr-FR' },
+      it: { label: 'Italiano', htmlLang: 'it-IT' },
+      'pt-BR': { label: 'Português (Brasil)', htmlLang: 'pt-BR' },
+      nl: { label: 'Nederlands', htmlLang: 'nl-NL' },
+      pl: { label: 'Polski', htmlLang: 'pl-PL' },
     },
   },
 

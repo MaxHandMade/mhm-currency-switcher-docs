@@ -30,3 +30,13 @@ i18n/es/docusaurus-plugin-content-docs/current/rest-api.md	/mhmcs/v1/rates	Elimi
 i18n/de/docusaurus-plugin-content-docs/current/rest-api.md	/mhmcs/v1/rates	Entfernt in 2.1.0
 i18n/es/docusaurus-plugin-content-docs/current/wp-cli.md	wp mhm-cs rates-sync	Renombrado en la 2.1.0
 i18n/de/docusaurus-plugin-content-docs/current/wp-cli.md	wp mhm-cs rates-sync	In 2.1.0 umbenannt
+i18n/fr/docusaurus-plugin-content-docs/current/rest-api.md	/mhmcs/v1/rates	Supprimé dans la version 2.1.0
+i18n/fr/docusaurus-plugin-content-docs/current/wp-cli.md	wp mhm-cs rates-sync	Renommé dans la version 2.1.0
+i18n/it/docusaurus-plugin-content-docs/current/rest-api.md	/mhmcs/v1/rates	Rimosso nella 2.1.0
+i18n/it/docusaurus-plugin-content-docs/current/wp-cli.md	wp mhm-cs rates-sync	Rinominato nella 2.1.0
+i18n/nl/docusaurus-plugin-content-docs/current/rest-api.md	/mhmcs/v1/rates	Verwijderd in 2.1.0
+i18n/nl/docusaurus-plugin-content-docs/current/wp-cli.md	wp mhm-cs rates-sync	Hernoemd in 2.1.0
+i18n/pl/docusaurus-plugin-content-docs/current/rest-api.md	/mhmcs/v1/rates	Usunięty w wersji 2.1.0
+i18n/pl/docusaurus-plugin-content-docs/current/wp-cli.md	wp mhm-cs rates-sync	Zmieniono nazwę w wersji 2.1.0
+i18n/pt-BR/docusaurus-plugin-content-docs/current/rest-api.md	/mhmcs/v1/rates	Removido na versão 2.1.0
+i18n/pt-BR/docusaurus-plugin-content-docs/current/wp-cli.md	wp mhm-cs rates-sync	Renomeado na versão 2.1.0

@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Note di rilascio",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Note di rilascio di MHM Currency Switcher",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Articoli recenti",
+    "description": "The label for the left sidebar"
+  }
+}

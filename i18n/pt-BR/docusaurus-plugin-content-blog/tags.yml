@@ -1,0 +1,26 @@
+# Blog tags (pt-BR). Keys and permalinks are the same as in blog/tags.yml;
+# only the displayed label is translated.
+release:
+  label: Versão
+  permalink: /release
+currency-switcher:
+  label: Currency Switcher
+  permalink: /currency-switcher
+css:
+  label: CSS
+  permalink: /css
+rest-api:
+  label: API REST
+  permalink: /rest-api
+privacy:
+  label: Privacidade
+  permalink: /privacy
+geolocation:
+  label: Geolocalização
+  permalink: /geolocation
+translation:
+  label: Tradução
+  permalink: /translation
+cache:
+  label: Cache
+  permalink: /cache
