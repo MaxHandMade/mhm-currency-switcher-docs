@@ -41,15 +41,15 @@ etiketler değişti.
 
 ## Elementor
 
-Elementor panelinden **Currency Switcher** widget'ını sürükleyip yerleşiminize bırakın.
+Elementor panelinden **Para birimi değiştirici** widget'ını sürükleyip yerleşiminize bırakın.
 
 ## Navigasyon menüsü (klasik temalar)
 
-**Görünüm → Menüler** sayfasına gidin ve **Currency Switcher** ögesini bir menüye ekleyin. Bu ekran yalnızca klasik temalarda bulunur; blok temada kısa kodu veya Elementor'u kullanın.
+**Görünüm → Menüler** sayfasına gidin ve **Para birimi değiştirici** ögesini bir menüye ekleyin. Bu ekran yalnızca klasik temalarda bulunur; blok temada kısa kodu veya Elementor'u kullanın.
 
 ## Ürün fiyatını birden çok para biriminde gösterme
 
-Fiyat listesi kısa kodunu bir ürün şablonuna ekleyerek fiyatı yapılandırdığınız tüm para birimlerinde gösterebilirsiniz. Aynı liste **Currency Prices** Elementor widget'ı olarak da kullanılabilir.
+Fiyat listesi kısa kodunu bir ürün şablonuna ekleyerek fiyatı yapılandırdığınız tüm para birimlerinde gösterebilirsiniz. Aynı liste **Para Birimi Fiyatları** Elementor widget'ı olarak da kullanılabilir.
 
 Görüntüleme Seçenekleri sekmesinden ürün fiyat widget'ını açtıysanız liste zaten her ürün sayfasında otomatik görünür; kısa kodu bir ürün şablonuna da eklerseniz iki kez gösterilir.
 

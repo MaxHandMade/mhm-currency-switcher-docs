@@ -15,7 +15,7 @@ Sunucu terminalinden eklentiyi yönetmek için `wp mhmcs <alt komut>` altında b
 wp mhmcs rates-sync
 ```
 
-Ana para biriminiz için güncel kurları çeker ve yalnızca gerçekten değişen para birimlerine yazar.
+Temel para biriminiz için güncel kurları çeker ve yalnızca gerçekten değişen para birimlerine yazar.
 
 ```
 Fetching rates for base currency: TRY...
@@ -43,7 +43,7 @@ Success: Rate retrieved for EUR.
 wp mhmcs cache-flush
 ```
 
-Ana para birimi için önbelleğe alınmış kurları siler. Sonraki senkronizasyon değerleri yeniden API'den çeker.
+Temel para birimi için önbelleğe alınmış kurları siler. Sonraki senkronizasyon değerleri yeniden API'den çeker.
 
 ```
 Success: Rate cache flushed for base currency: TRY.

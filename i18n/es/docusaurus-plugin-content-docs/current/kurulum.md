@@ -34,7 +34,7 @@ Necesitas la capacidad `manage_woocommerce` para ver la pantalla de ajustes (los
 
 La moneda base de tu tienda siempre procede de los ajustes de WooCommerce (**WooCommerce > Ajustes > Generales > Opciones de moneda**). No puedes añadir la moneda base a la lista de monedas del plugin: ya es el punto de partida de la conversión.
 
-## Las cuatro pestañas de ajustes
+## Las cinco pestañas de ajustes
 
 | Pestaña | Qué contiene |
 |---|---|
@@ -42,8 +42,9 @@ La moneda base de tu tienda siempre procede de los ajustes de WooCommerce (**Woo
 | **Opciones de visualización** | La apariencia del selector y el widget de precio del producto |
 | **Avanzado** | Geolocalización, la programación de la actualización automática de tipos de cambio y la compatibilidad con la caché |
 | **Cómo se usa** | Fragmentos para copiar para cada lugar de tu sitio donde se puede colocar el selector |
+| **Acerca de** | La versión del plugin, con enlaces a la documentación, el soporte y el código fuente |
 
-Los cambios sin guardar muestran una barra en la parte superior de la pantalla. **Guardar cambios** aparece tanto en esa barra como al final de la página, y guarda las cuatro pestañas en una sola petición.
+Los cambios sin guardar muestran una barra en la parte superior de la pantalla. **Guardar cambios** aparece tanto en esa barra como al final de la página, y guarda todas las pestañas en una sola petición.
 
 ## Idiomas
 

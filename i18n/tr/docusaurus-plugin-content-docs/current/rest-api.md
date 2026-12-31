@@ -54,7 +54,7 @@ Bu uç noktanın hizmet ettiği sayfalar önbelleğe alınmış sayfalardır; ok
 
 - Yalnızca **`price_html`** döner, ve yalnızca zaten herkese açık okunabilir ürünler için — aynı anonim çağıranın mağaza sayfalarından zaten okuyabileceği aynı metinler, mağazanın kur yayınladığı bir para biriminde.
 - Yayınlanmamış, parola korumalı veya ürün olmayan ID'ler **sessizce atlanır**. ID'yi anan bir hata, o ID'nin var olduğunu ve gizlendiğini doğrulamış olurdu — bunu sitenin kendisi bile söylemez.
-- Mağazanın sunmadığı bir para birimi hata vermez, ana para birimine döner; bu yüzden hiçbir durum kodu ikisini birbirinden ayırmaz. Yanıttaki `currency` alanı yine de hangi kodun kullanıldığını söyler, böylece çağıran sunulan bir para birimini reddedilenden ayırt edebilir — zaten `GET /rates` etkin para birimi listesini anonim çağıranlara yayınlıyor.
+- Mağazanın sunmadığı bir para birimi hata vermez, temel para birimine döner; bu yüzden hiçbir durum kodu ikisini birbirinden ayırmaz. Yanıttaki `currency` alanı yine de hangi kodun kullanıldığını söyler, böylece çağıran sunulan bir para birimini reddedilenden ayırt edebilir — zaten `GET /rates` etkin para birimi listesini anonim çağıranlara yayınlıyor.
 - Toplu istek **sunucu tarafında** sınırlıdır, istemcinin gönderdiği sayı üzerinden değil.
 - Hiçbir şey **yazılmaz**: çerez yok, seçenek (option) yok, post meta yok.
 
@@ -73,7 +73,7 @@ Retry-After: 60
 
 Mağazanız bir ters proxy veya CDN arkasındaysa ve her ziyaretçi aynı adresten geliyormuş gibi görünüyorsa, `mhmcs_convert_rate_limit` filtresiyle sınırı yükseltebilir veya kapatabilirsiniz.
 
-**Yalnızca başarılı dönüştürme yanıtı** `Cache-Control: no-store` başlığıyla döner — içerik ziyaretçinin çerezine bağlı olduğu için bir paylaşımlı önbellek tarafından saklanmamalıdır. Yukarıdaki 429 (hız sınırı) yanıtında bu başlık **yoktur**, yalnızca `Retry-After` bulunur. Bu fark mağazanız bir paylaşımlı proxy veya CDN arkasındaysa önemlidir: `no-store` taşımayan bir 429, aynı adresten gelen (ör. aynı NAT arkasındaki) başka ziyaretçilere de önbellekten sunulabilir — o ziyaretçiler fiyatların neden dönüştürülmediğine dair sayfada hiçbir açıklama görmeden, süresiz biçimde ana para biriminde takılı kalabilir.
+**Yalnızca başarılı dönüştürme yanıtı** `Cache-Control: no-store` başlığıyla döner — içerik ziyaretçinin çerezine bağlı olduğu için bir paylaşımlı önbellek tarafından saklanmamalıdır. Yukarıdaki 429 (hız sınırı) yanıtında bu başlık **yoktur**, yalnızca `Retry-After` bulunur. Bu fark mağazanız bir paylaşımlı proxy veya CDN arkasındaysa önemlidir: `no-store` taşımayan bir 429, aynı adresten gelen (ör. aynı NAT arkasındaki) başka ziyaretçilere de önbellekten sunulabilir — o ziyaretçiler fiyatların neden dönüştürülmediğine dair sayfada hiçbir açıklama görmeden, süresiz biçimde temel para biriminde takılı kalabilir.
 
 ## Yönetici Uç Noktaları
 
@@ -83,9 +83,9 @@ Mağazanız bir ters proxy veya CDN arkasındaysa ve her ziyaretçi aynı adrest
 |--------|----------|----------|
 | GET | `/settings` | Eklenti ayarlarını getirir |
 | POST | `/settings` | Eklenti ayarlarını kaydeder |
-| GET | `/currencies` | Ana para birimini ve yapılandırılmış para birimlerini getirir |
+| GET | `/currencies` | Temel para birimini ve yapılandırılmış para birimlerini getirir |
 | POST | `/currencies` | Para birimlerini kaydeder |
-| POST | `/currencies/confirm-rate` | Kaydedilmiş tek bir manuel kuru, geçerli ana para birimi için doğru olarak işaretler *(2.4.1)* |
+| POST | `/currencies/confirm-rate` | Kaydedilmiş tek bir manuel kuru, geçerli temel para birimi için doğru olarak işaretler *(2.4.1)* |
 | POST | `/rates/sync` | Kurları kaynaktan çekip günceller |
 | GET | `/rates/preview` | Her para birimi için ham ve efektif kuru döndürür |
 | POST | `/rates/preview` | Aynısını, henüz kaydedilmemiş gönderilen bir yapılandırma için döndürür — hiçbir şey kaydetmez |
@@ -100,4 +100,4 @@ WooCommerce'in kendi ürün uç noktalarına `currency` parametresi ekleyerek fi
 curl https://siteadiniz.com/wp-json/wc/v3/products?currency=EUR
 ```
 
-Yanıttaki `price`, `regular_price` ve `sale_price` alanları çevrilir ve yanıta `currency_code` alanı eklenir. Parametre yalnızca mağazanızda etkin olan bir para birimi kodu içeriyorsa dikkate alınır; hiç gönderilmezse veya geçersizse yanıt her zaman ana para biriminize sabitlenir — yani sonuç, çağıranın çerezine değil yalnızca isteğin kendisine bağlıdır.
+Yanıttaki `price`, `regular_price` ve `sale_price` alanları çevrilir ve yanıta `currency_code` alanı eklenir. Parametre yalnızca mağazanızda etkin olan bir para birimi kodu içeriyorsa dikkate alınır; hiç gönderilmezse veya geçersizse yanıt her zaman temel para biriminize sabitlenir — yani sonuç, çağıranın çerezine değil yalnızca isteğin kendisine bağlıdır.

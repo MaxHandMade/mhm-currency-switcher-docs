@@ -34,7 +34,7 @@ Du benötigst die Berechtigung `manage_woocommerce`, um die Einstellungsseite zu
 
 Die Basiswährung deines Shops stammt immer aus den Einstellungen von WooCommerce selbst (**WooCommerce > Einstellungen > Allgemein > Währungsoptionen**). Du kannst die Basiswährung nicht zur Währungsliste des Plugins hinzufügen – sie ist bereits der Ausgangspunkt der Umrechnung.
 
-## Die vier Einstellungs-Tabs
+## Die fünf Einstellungs-Tabs
 
 | Tab | Inhalt |
 |---|---|
@@ -42,8 +42,9 @@ Die Basiswährung deines Shops stammt immer aus den Einstellungen von WooCommerc
 | **Anzeigeoptionen** | Das Erscheinungsbild des Umschalters und das Produktpreis-Widget |
 | **Erweitert** | Geolokalisierung, der Zeitplan für die automatische Kursaktualisierung und Cache-Kompatibilität |
 | **Anleitung** | Kopierbare Snippets für jede Stelle deiner Website, an der der Umschalter platziert werden kann |
+| **Über** | Die Plugin-Version sowie Links zu Dokumentation, Support und Quellcode |
 
-Bei nicht gespeicherten Änderungen erscheint oben auf der Seite eine Leiste. **Änderungen speichern** wird sowohl in dieser Leiste als auch unten auf der Seite angezeigt und speichert alle vier Tabs in einer einzigen Anfrage.
+Bei nicht gespeicherten Änderungen erscheint oben auf der Seite eine Leiste. **Änderungen speichern** wird sowohl in dieser Leiste als auch unten auf der Seite angezeigt und speichert alle Tabs in einer einzigen Anfrage.
 
 ## Sprachen
 

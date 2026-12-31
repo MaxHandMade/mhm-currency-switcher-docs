@@ -14,7 +14,7 @@ Sınır yoktur — WooCommerce'in sunduğu her para birimini etkinleştirebilirs
 
 ### Döviz kurları nasıl ve ne sıklıkla güncellenir?
 
-Kurlar ExchangeRate-API'den gerçek zamanlı çekilir ve kullanılan kaynak ücretsizdir, API anahtarı gerektirmez. Bu kaynağa ulaşılamazsa eklenti tek bir yedeği — Avrupa Merkez Bankası'nın günlük referans kur akışını — dener; o da yanıt vermezse mevcut kurlarınız yerinde kalır. İkisi de kaynak ve koşullarıyla birlikte [Para Birimlerini Yönetme](/docs/managing-currencies) sayfasında listelidir; ağınız yedeği engelliyorsa `mhmcs_fallback_rates_url` filtresiyle başka bir adrese yönlendirebilirsiniz — 2.1.0'dan beri filtrenin kaynak argümanı her zaman `ecb`, çünkü zincirde tek yedek var. Güncelleme sıklığını **Gelişmiş** sekmesinden siz belirlersiniz: saatlik, günde iki kez, günlük veya yalnızca elle. **Kurları Senkronize Et** düğmesiyle her zaman elle de güncelleyebilirsiniz. Çekilen kurlar 1 gün önbellekte tutulur ve bu önbellek yalnızca fiyat ekranını besler — senkronizasyon her zaman API'ye gider.
+Kurlar ExchangeRate-API'den gerçek zamanlı çekilir ve kullanılan kaynak ücretsizdir, API anahtarı gerektirmez. Bu kaynağa ulaşılamazsa eklenti tek bir yedeği — Avrupa Merkez Bankası'nın günlük referans kur akışını — dener; o da yanıt vermezse mevcut kurlarınız yerinde kalır. İkisi de kaynak ve koşullarıyla birlikte [Para Birimlerini Yönetme](/docs/managing-currencies) sayfasında listelidir; ağınız yedeği engelliyorsa `mhmcs_fallback_rates_url` filtresiyle başka bir adrese yönlendirebilirsiniz — 2.1.0'dan beri filtrenin kaynak argümanı her zaman `ecb`, çünkü zincirde tek yedek var. Güncelleme sıklığını **Gelişmiş** sekmesinden siz belirlersiniz: saatlik, günde iki kez, günlük veya yalnızca elle. **Kurları eşitle** düğmesiyle her zaman elle de güncelleyebilirsiniz. Çekilen kurlar 1 gün önbellekte tutulur ve bu önbellek yalnızca fiyat ekranını besler — senkronizasyon her zaman API'ye gider.
 
 ### Kısa kodlar nelerdir, dönüştürücüyü sitemde nasıl gösteririm?
 
@@ -34,7 +34,7 @@ Her ikisi de Elementor widget'ı olarak kullanılabilir. Dönüştürücüyü he
 
 ### Belirli bir ürüne sabit fiyat verebilir miyim?
 
-Evet. Ürün düzenleme ekranındaki **Para Birimi Fiyatları** sekmesini kullanın — ayrıntılar için [Ürün Bazında Sabit Fiyatlar](/docs/fixed-prices) bölümüne bakın. Şunu bilerek kullanın: sabit fiyat ürün ve para birimi başına saklanır, fiyat türüne göre değil — yani aynı tutar hem normal fiyat hem de indirimli fiyat için kullanılır. Ana para biriminizde indirimde olan bir ürün, sabit fiyat verdiğiniz bir para biriminde indirimde değilmiş gibi görünür. İndirimin o para birimine de yansımasını istiyorsanız, o para birimini sabitlemek yerine döviz kuruna bırakın.
+Evet. Ürün düzenleme ekranındaki **Para Birimi Fiyatları** sekmesini kullanın — ayrıntılar için [Ürün Bazında Sabit Fiyatlar](/docs/fixed-prices) bölümüne bakın. Şunu bilerek kullanın: sabit fiyat ürün ve para birimi başına saklanır, fiyat türüne göre değil — yani aynı tutar hem normal fiyat hem de indirimli fiyat için kullanılır. Temel para biriminizde indirimde olan bir ürün, sabit fiyat verdiğiniz bir para biriminde indirimde değilmiş gibi görünür. İndirimin o para birimine de yansımasını istiyorsanız, o para birimini sabitlemek yerine döviz kuruna bırakın.
 
 ### WooCommerce HPOS (Yüksek Performanslı Sipariş Depolama) ile uyumlu mu?
 
@@ -42,7 +42,7 @@ Evet. Eklenti, WooCommerce'in Yüksek Performanslı Sipariş Depolama (HPOS / Cu
 
 ### Siparişler hangi para biriminde kaydedilir?
 
-Müşterinin sipariş sırasında kullandığı para biriminde. Siparişe para birimi kodu, uygulanan kur ve mağazanın o andaki ana para birimi birlikte kaydedilir. Bu kayıt sayesinde, WooCommerce Analytics farklı para birimlerindeki siparişleri birbirine ekleyip yanlış toplamlar üretse bile, siparişleri kendi kurlarıyla dışa aktarıp doğru şekilde yeniden hesaplayabilirsiniz.
+Müşterinin sipariş sırasında kullandığı para biriminde. Siparişe para birimi kodu, uygulanan kur ve mağazanın o andaki temel para birimi birlikte kaydedilir. Bu kayıt sayesinde, WooCommerce Analytics farklı para birimlerindeki siparişleri birbirine ekleyip yanlış toplamlar üretse bile, siparişleri kendi kurlarıyla dışa aktarıp doğru şekilde yeniden hesaplayabilirsiniz.
 
 ### Bir para birimini kaldırmak (listeden çıkarmak) verileri siler mi?
 
@@ -64,9 +64,9 @@ Bazı temalar ve eklentiler, header'da bir sepet toplamı göstermek için WooCo
 
 **Ertelemek.** **Bu değişene kadar ertele** düğmesi uyarıyı yalnızca sizin için gizler — WooCommerce'i yönetebilen diğer kullanıcılar görmeye devam eder — ve uyarı kalkana kadar geçerlidir. Sorun bundan sonra yeniden ortaya çıkarsa uyarı, aynı sayfa için bile yeniden gösterilir.
 
-### "Mini sepet ana para biriminde takılı kaldı" uyarısını görüyorum, bu ne demek?
+### "Mini sepet temel para biriminde takılı kaldı" uyarısını görüyorum, bu ne demek?
 
-Önbelleğe alınan bir sayfada mini sepet önce ana para biriminizde basılır, ardından WooCommerce'in `wc-cart-fragments` betiği onu yeniler. Bu yenileme sunucudan geçer; çeviri de orada yapılır. Temalar ve optimizasyon eklentileri hız için bu betiği sık sık kaldırır. Kaldırdıklarında sayfadaki diğer tüm fiyatlar tarayıcıda çevrilir, ama mini sepet toplamı ana para biriminde kalır.
+Önbelleğe alınan bir sayfada mini sepet önce temel para biriminizde basılır, ardından WooCommerce'in `wc-cart-fragments` betiği onu yeniler. Bu yenileme sunucudan geçer; çeviri de orada yapılır. Temalar ve optimizasyon eklentileri hız için bu betiği sık sık kaldırır. Kaldırdıklarında sayfadaki diğer tüm fiyatlar tarayıcıda çevrilir, ama mini sepet toplamı temel para biriminde kalır.
 
 Uyarı yalnızca dört koşulun hepsi birden sağlandığında görünür: önbellek uyumluluğu açık, sayfa önbelleğe alınan türden (oturum açmamış bir ziyaretçi; sepet, ödeme ya da hesap sayfası olmayan bir sayfa), gerçekten bir mini sepet basılmış ve WordPress betiği o sayfaya basmamış. Mini sepeti olmayan bir mağaza, betik kaldırılmış olsa bile bu uyarıyı hiç görmez. Düzeltmek için betiğin yeniden yüklenmesine izin verin ya da mini sepeti önbelleğe alınan sayfalardan kaldırın.
 
@@ -74,11 +74,11 @@ Bir sayfayı adıyla söyler; yukarıdaki önbellek uyumluluğu uyarısıyla ayn
 
 ### Yapılandırılmış veri (structured data) neden sayfadaki fiyattan farklı bir para birimi gösteriyor?
 
-Önbellek uyumluluğu açıkken sayfa ana para biriminizde üretilir ve fiyatları tarayıcı sonradan çevirir; bu yüzden bir tarayıcı robotunun okuduğu makine tarafından okunabilir ürün verisi ana para biriminde kalır. Bu kasıtlıdır ve düzeltilmez: tersini sabitlemek, verinin sayfayla anlaştığı tek durumda — önbellek uyumluluğu kapalıyken, hem sayfa hem yapılandırılmış veri sunucuda çevrildiğinde — ikisini birbirinden ayırırdı.
+Önbellek uyumluluğu açıkken sayfa temel para biriminizde üretilir ve fiyatları tarayıcı sonradan çevirir; bu yüzden bir tarayıcı robotunun okuduğu makine tarafından okunabilir ürün verisi temel para biriminde kalır. Bu kasıtlıdır ve düzeltilmez: tersini sabitlemek, verinin sayfayla anlaştığı tek durumda — önbellek uyumluluğu kapalıyken, hem sayfa hem yapılandırılmış veri sunucuda çevrildiğinde — ikisini birbirinden ayırırdı.
 
 ### WooCommerce REST API'si çevrilmiş fiyatlar döndürür mü?
 
-Yalnızca istek bir para birimi belirtiyorsa: bir `wc/v3` ürün isteğinde `?currency=EUR` parametresi `price`, `regular_price` ve `sale_price` alanlarını çevirir ve bir `currency_code` alanı ekler. Parametre yoksa yanıt ana para biriminize sabitlenir; yani cevap, isteği yapanın çerezlerine hiçbir zaman bağlı değildir. Burada da ürün bazında sabit fiyat, tıpkı mağaza sayfasında olduğu gibi, döviz kurunun önüne geçer.
+Yalnızca istek bir para birimi belirtiyorsa: bir `wc/v3` ürün isteğinde `?currency=EUR` parametresi `price`, `regular_price` ve `sale_price` alanlarını çevirir ve bir `currency_code` alanı ekler. Parametre yoksa yanıt temel para biriminize sabitlenir; yani cevap, isteği yapanın çerezlerine hiçbir zaman bağlı değildir. Burada da ürün bazında sabit fiyat, tıpkı mağaza sayfasında olduğu gibi, döviz kurunun önüne geçer.
 
 Bilinen bir sınır: `price_html` alanı aynı şekilde sabitlenmez. Normal bir `wc/v3` istemcisi bu durumda ona erişemez — yalnızca sayfa render'ı sırasında dahili bir REST isteği gönderen kod erişebilir — dolayısıyla hiçbir entegrasyon onu görmez, ama diğer üç sayısal alanla tutarlı değildir ve bu nedenle burada kayıt altına alınmıştır.
 
@@ -86,7 +86,7 @@ Bilinen bir sınır: `price_html` alanı aynı şekilde sabitlenmez. Normal bir 
 
 1. Para biriminin **Etkin** olduğundan emin olun.
 2. Kurun sıfır olmadığını doğrulayın — sıfır kurda fiyat çevrilmeden bırakılır.
-3. **Kurları Senkronize Et** düğmesiyle güncel kuru çekin.
+3. **Kurları eşitle** düğmesiyle güncel kuru çekin.
 4. Tarayıcı önbelleğini temizleyin (Ctrl+Shift+R).
 5. Sayfa önbellekleme eklentiniz varsa önbelleği boşaltın — seçilen para birimi çerezde tutulduğu için önbelleğe alınmış sayfalar eski para birimini gösterebilir.
 

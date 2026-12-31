@@ -34,7 +34,7 @@ You need the `manage_woocommerce` capability to see the settings screen (the Sho
 
 Your store's base currency always comes from WooCommerce's own settings (**WooCommerce > Settings > General > Currency options**). You cannot add the base currency to the plugin's currency list — it is already the conversion's starting point.
 
-## The four settings tabs
+## The five settings tabs
 
 | Tab | What it holds |
 |---|---|
@@ -42,8 +42,9 @@ Your store's base currency always comes from WooCommerce's own settings (**WooCo
 | **Display Options** | The switcher's appearance and the product price widget |
 | **Advanced** | Geolocation, the automatic rate-update schedule, and cache compatibility |
 | **How to use** | Copyable snippets for every place the switcher can be placed on your site |
+| **About** | The plugin version, with links to the documentation, support and source code |
 
-Unsaved changes show a bar at the top of the screen. **Save Changes** appears both in that bar and at the bottom of the page, and saves all four tabs in one request.
+Unsaved changes show a bar at the top of the screen. **Save Changes** appears both in that bar and at the bottom of the page, and saves all tabs in one request.
 
 ## Languages
 

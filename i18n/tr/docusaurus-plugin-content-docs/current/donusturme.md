@@ -32,7 +32,7 @@ slug: /currency-conversion
 
 ### Pratik Örnek
 
-Ana para birimi TRY, ürün fiyatı 500 TRY:
+Temel para birimi TRY, ürün fiyatı 500 TRY:
 
 | Para Birimi | Ham Kur | Komisyon | Efektif Kur | Çevrilmiş Fiyat |
 |------------|---------|----------|-------------|-----------------|
@@ -65,7 +65,7 @@ Her para birimi kendi biçimlendirme ayarlarıyla gösterilir. Bu değerler para
 
 ## Dönüştürülen Fiyatlar
 
-Ziyaretçi ana para birimi dışında bir para birimi seçtiğinde şunlar çevrilir:
+Ziyaretçi temel para birimi dışında bir para birimi seçtiğinde şunlar çevrilir:
 
 | Alan | Durum |
 |------|-------|
@@ -82,10 +82,10 @@ Ziyaretçi ana para birimi dışında bir para birimi seçtiğinde şunlar çevr
 
 - **Yüzde indirimli kuponlar** — oran para biriminden bağımsız olduğu için olduğu gibi uygulanır.
 
-> **Düzeltme:** Kılavuzun eski sürümü "vergi tutarları kargo satırında ayrıca çevrilmez" diyordu. 1.1.0'dan beri bu doğru değil — kargo vergisi artık kargo ücretiyle birlikte çevrilir; aksi halde sepet bir para biriminde fiyatlanırken vergi ana para biriminde kalırdı.
+> **Düzeltme:** Kılavuzun eski sürümü "vergi tutarları kargo satırında ayrıca çevrilmez" diyordu. 1.1.0'dan beri bu doğru değil — kargo vergisi artık kargo ücretiyle birlikte çevrilir; aksi halde sepet bir para biriminde fiyatlanırken vergi temel para biriminde kalırdı.
 
 **Neden bazı tutarlar yuvarlanmıyor?** Kargo vergisi ve kuponun asgari/azami harcama sınırı kasıtlı olarak yuvarlama dışı bırakılmıştır. Yuvarlama kuralının amacı müşteriden tahsil edilen tutarı düzgün bir rakama oturtmaktır; oysa bu iki değer müşterinin ödediği bir tutar değildir — vergi, kargo ücretinden türetilen bir yan hesaptır, kuponun asgari/azami sınırı ise indirimin ne zaman devreye gireceğini belirleyen bir eşiktir. Bu eşiği yuvarlamak, satıcının belirlediği kuralı (örneğin "123 üzeri alışverişte" şartını) kendiliğinden değiştirmiş olurdu.
 
 ### Siparişler
 
-Sipariş oluşturulurken müşterinin kullandığı para birimi, o anki kur ve ana para birimi siparişe kaydedilir. Sipariş yönetiminde ve sipariş e-postalarında tutarlar müşterinin ödediği para birimiyle gösterilir. Eklenti daha önce oluşturulmuş siparişlerin kayıtlı tutarlarını değiştirmez; eklenti kurulmadan önce alınan siparişler olduğu gibi kalır.
+Sipariş oluşturulurken müşterinin kullandığı para birimi, o anki kur ve temel para birimi siparişe kaydedilir. Sipariş yönetiminde ve sipariş e-postalarında tutarlar müşterinin ödediği para birimiyle gösterilir. Eklenti daha önce oluşturulmuş siparişlerin kayıtlı tutarlarını değiştirmez; eklenti kurulmadan önce alınan siparişler olduğu gibi kalır.
