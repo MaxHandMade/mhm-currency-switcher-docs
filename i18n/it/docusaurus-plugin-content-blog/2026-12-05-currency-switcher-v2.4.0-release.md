@@ -24,6 +24,6 @@ Quando un ordine già esistente veniva pagato tramite il pagamento a blocchi, ad
 
 ## Inoltre in questa versione
 
-La scheda Informazioni ora elenca tutte e quattro le lingue in cui è scritta questa documentazione: inglese, turco, tedesco e spagnolo.
+La scheda Info ora elenca tutte e quattro le lingue in cui è scritta questa documentazione: inglese, turco, tedesco e spagnolo.
 
 [2.4.0 su GitHub](https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.0)

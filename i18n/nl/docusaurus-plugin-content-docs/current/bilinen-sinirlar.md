@@ -30,7 +30,7 @@ Er gaat niets kapot en de bezoeker krijgt geen foutmelding te zien — de pagina
 
 ### Variabele producten doen één extra verzoek, en sommige swatch-plugins verliezen de prijs
 
-Op een cachebare pagina dwingt de plugin WooCommerce om variatieprijzen via AJAX op te halen, omdat de variatie-JSON die WooCommerce anders in de pagina zou insluiten prijzen in de basisvaluta bevat die de eigen scripts van WooCommerce rechtstreeks in de pagina schrijven. De prijs daarvan is één verzoek wanneer een bezoeker een variatie kiest, en die `data-product_variations` is `false`: swatch-plugins van derden voor kleur of maat die prijzen uit die JSON lezen in plaats van ze aan WooCommerce te vragen, tonen mogelijk geen prijs meer. Gebruik je zo'n plugin, controleer dan een variabel product voordat je live gaat.
+Op een cachebare pagina dwingt de plugin WooCommerce om variatieprijzen via AJAX op te halen, omdat de variatie-JSON die WooCommerce anders in de pagina zou insluiten prijzen in de basisvaluta bevat die de eigen scripts van WooCommerce rechtstreeks in de pagina schrijven. De prijs daarvan is één verzoek wanneer een bezoeker een variatie kiest, en dat `data-product_variations` `false` is: swatch-plugins van derden voor kleur of maat die prijzen uit die JSON lezen in plaats van ze aan WooCommerce te vragen, tonen mogelijk geen prijs meer. Gebruik je zo'n plugin, controleer dan een variabel product voordat je live gaat.
 
 ### De mini-winkelwagen is afhankelijk van WooCommerce-winkelwagenfragmenten
 

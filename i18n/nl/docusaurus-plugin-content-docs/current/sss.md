@@ -51,7 +51,7 @@ Nee. Een valuta uit de lijst halen verwijdert die alleen uit je configuratie. Be
 
 ### Is er een limiet op hoe vaak het conversie-endpoint kan worden aangeroepen?
 
-Ja. Als de cachecompatibiliteitsmodus aan staat, worden prijzen op gecachte pagina's omgerekend via een openbaar REST-endpoint, en één adres mag dat standaard 120 keer per minuut aanroepen. Normaal surfen komt daar bij lange na niet aan — een pagina doet één verzoek. Als je winkel achter een reverse proxy of een CDN staat waardoor elke bezoeker hetzelfde adres lijkt te hebben, verhoog of schakel de limiet dan uit met het filter `mhmcs_convert_rate_limit`. Let op: het adres wordt gelezen uit de proxyheaders die WooCommerce doorgeeft, die WooCommerce onvoorwaardelijk vertrouwt en die kunnen worden vervalst; de limiet beperkt onbedoeld overbelasten, niet een vastberaden aanvaller.
+Ja. Als de cachecompatibiliteitsmodus aan staat, worden prijzen op gecachte pagina's omgerekend via een openbaar REST-endpoint, en één adres mag dat standaard 120 keer per minuut aanroepen. Normaal surfen komt daar bij lange na niet aan — een pagina doet één verzoek. Als je winkel achter een reverse proxy of een CDN staat waardoor elke bezoeker hetzelfde adres lijkt te hebben, verhoog dan de limiet of schakel hem uit met het filter `mhmcs_convert_rate_limit`. Let op: het adres wordt gelezen uit de proxyheaders die WooCommerce doorgeeft, die WooCommerce onvoorwaardelijk vertrouwt en die kunnen worden vervalst; de limiet beperkt onbedoeld overbelasten, niet een vastberaden aanvaller.
 
 ### Ik zie een waarschuwing dat cachecompatibiliteit niet wordt toegepast. Wat betekent dat?
 
@@ -85,7 +85,7 @@ Eén bekende beperking: het veld `price_html` wordt niet op dezelfde manier vast
 
 ### De prijzen veranderen niet — wat moet ik controleren?
 
-1. Zorg dat de valuta **Actief** is.
+1. Zorg dat de valuta **Ingeschakeld** is.
 2. Controleer of de koers niet nul is — bij een koers van nul worden prijzen niet omgerekend.
 3. Haal een nieuwe koers op met de knop **Koersen synchroniseren**.
 4. Leeg je browsercache (Ctrl+Shift+R).

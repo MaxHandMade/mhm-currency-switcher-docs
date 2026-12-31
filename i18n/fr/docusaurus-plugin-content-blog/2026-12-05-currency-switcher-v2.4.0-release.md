@@ -6,7 +6,7 @@ tags: [release, currency-switcher]
 date: 2026-12-05T12:00
 ---
 
-La version 2.4.0 permet aux autres extensions de convertir des montants avec les taux de votre boutique, et de soustraire un produit à son prix fixe. Le paiement d’une commande existante conserve désormais la devise dans laquelle la commande a été passée. Il n’y a rien à configurer.
+La version 2.4.0 permet aux autres extensions de convertir des montants avec les taux de votre boutique, et d’écarter le prix fixe d’un produit. Le paiement d’une commande existante conserve désormais la devise dans laquelle la commande a été passée. Il n’y a rien à configurer.
 
 {/* truncate */}
 
@@ -14,7 +14,7 @@ La version 2.4.0 permet aux autres extensions de convertir des montants avec les
 
 Une extension qui affiche ou facture ses propres montants, comme une extension de réservation ou de location, peut désormais les convertir avec quatre fonctions : `mhmcs_convert()`, `mhmcs_can_convert()`, `mhmcs_get_rate()` et `mhmcs_get_decimals()`. `mhmcs_convert()` utilise le même taux, la même majoration et la même règle d’arrondi que ceux que votre boutique applique à une ligne du panier, de sorte que le montant affiché par une autre extension correspond à ce que facture le panier. Une devise dans laquelle il est impossible de vendre est refusée avec un motif, au lieu de produire un montant erroné. Les détails figurent sur la nouvelle page [Pour les développeurs](/docs/developers).
 
-## Une autre extension peut soustraire un produit à son prix fixe
+## Une autre extension peut écarter le prix fixe d’un produit
 
 Un [prix fixe par produit](/docs/fixed-prices) remplace le prix converti. C’est le bon comportement pour un produit ordinaire, mais pas pour un produit dont le montant est défini par une autre extension sur chaque ligne du panier, comme une réservation dont le prix varie d’une réservation à l’autre. Le nouveau filtre `mhmcs_use_fixed_price` permet à cette extension d’indiquer « convertir plutôt le prix de ce produit au taux de change ». Rien ne change tant qu’aucune extension n’utilise ce filtre.
 

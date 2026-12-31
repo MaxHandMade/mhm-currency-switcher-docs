@@ -10,7 +10,7 @@ Ta strona łączy sekcję FAQ z pliku readme.txt wtyczki z kilkoma pytaniami typ
 
 ### Ile walut mogę dodać?
 
-Tyle, ile potrzebuje twój sklep — możesz włączyć każdą walutę oferowaną przez WooCommerce i nic nie jest zarezerwowane dla wersji płatnej. REST API odrzuca żądanie zawierające ponad 500 wierszy walut; to zabezpieczenie przed zbyt dużymi danymi, a limit znacznie przekracza liczbę kodów oferowanych przez samo WooCommerce, więc z poziomu panelu nie da się go osiągnąć. Jedynym miejscem, w którym limit jest widoczny dla użytkownika, jest widget cen produktu: karta **Opcje wyświetlania** pozwala pokazać w nim jednocześnie najwyżej 5 walut.
+Tyle, ile potrzebuje twój sklep — możesz włączyć każdą walutę oferowaną przez WooCommerce i nic nie jest zarezerwowane dla wersji płatnej. REST API odrzuca żądanie zawierające ponad 500 wierszy walut; to zabezpieczenie przed zbyt dużymi danymi, a limit znacznie przekracza liczbę kodów oferowanych przez samo WooCommerce, więc z poziomu panelu nie da się go osiągnąć. Jedynym miejscem, w którym limit jest widoczny dla użytkownika, jest widżet cen produktu: karta **Opcje wyświetlania** pozwala pokazać w nim jednocześnie najwyżej 5 walut.
 
 ### Jak pobierane są kursy wymiany?
 
@@ -20,7 +20,7 @@ Jeśli to źródło jest nieosiągalne, wtyczka próbuje jednego źródła zapas
 
 Pobrane kursy są przechowywane w pamięci podręcznej przez 1 dzień, a ta pamięć podręczna obsługuje wyłącznie wyświetlanie cen klientom — synchronizacja zawsze ją pomija i sięga bezpośrednio do źródła, niezależnie od tego, czy klikniesz **Synchronizuj kursy**, uruchomisz polecenie WP-CLI, czy pozwolisz wykonać się zaplanowanemu zadaniu.
 
-### Jakie są shortcody?
+### Jakie są shortcode'y?
 
 `[mhmcs_currency_switcher]` wyświetla rozwijaną listę walut. Przyjmuje jeden atrybut, `size`, który może mieć wartość `small`, `medium` lub `large`; pomiń go, aby użyć rozmiaru zapisanego w opcjach wyświetlania.
 
@@ -31,7 +31,7 @@ Pobrane kursy są przechowywane w pamięci podręcznej przez 1 dzień, a ta pami
 - `price` — wycena konkretnej kwoty zamiast ceny produktu.
 - `show_flags` — `true` lub `false`, zastępuje ustawienie zapisane w opcjach wyświetlania.
 
-Oba są też dostępne jako widgety Elementora. Historię zmian nazw shortcodów i wszystkie sposoby dodania ich do witryny znajdziesz w sekcji [Umieszczanie przełącznika](/docs/placing-the-switcher).
+Oba są też dostępne jako widżety Elementora. Historię zmian nazw shortcode'ów i wszystkie sposoby dodania ich do witryny znajdziesz w sekcji [Umieszczanie przełącznika](/docs/placing-the-switcher).
 
 ### Czy mogę ustawić stałą cenę dla konkretnego produktu?
 
@@ -75,13 +75,13 @@ Wskazuje stronę, jest wyświetlane tym samym osobom na tych samych ekranach i m
 
 ### Dlaczego dane strukturalne pokazują inną walutę niż cena na stronie?
 
-Przy włączonym trybie zgodności z pamięcią podręczną strona jest generowana w walucie bazowej, a przeglądarka przelicza ceny później, więc odczytywane przez roboty dane produktu w formacie maszynowym pozostają w walucie bazowej. Jest to celowe i nie jest korygowane: ustalenie tego odwrotnie sprawiłoby, że dane byłyby niezgodne ze stroną w jedynym przypadku, w którym obecnie są zgodne — przy wyłączonym trybie zgodności z pamięcią podręczną, gdy zarówno strona, jak i dane strukturalne są przeliczane na serwerze.
+Przy włączonym trybie zgodności z pamięcią podręczną strona jest generowana w walucie bazowej, a przeglądarka przelicza ceny później, więc odczytywane przez roboty dane produktu w formacie maszynowym pozostają w walucie bazowej. Jest to celowe i nie jest korygowane: przypięcie ich odwrotnie sprawiłoby, że dane byłyby niezgodne ze stroną w jedynym przypadku, w którym obecnie są zgodne — przy wyłączonym trybie zgodności z pamięcią podręczną, gdy zarówno strona, jak i dane strukturalne są przeliczane na serwerze.
 
 ### Czy REST API WooCommerce zwraca przeliczone ceny?
 
-Tylko wtedy, gdy żądanie określa walutę: `?currency=EUR` w żądaniu produktu `wc/v3` przelicza `price`, `regular_price` i `sale_price` oraz dodaje pole `currency_code`. Bez tego parametru odpowiedź jest ustalona na walutę bazową, więc wynik nigdy nie zależy od ciasteczek wywołującego. Stała cena produktu ma tu pierwszeństwo przed kursem wymiany, dokładnie tak jak na stronie sklepu.
+Tylko wtedy, gdy żądanie określa walutę: `?currency=EUR` w żądaniu produktu `wc/v3` przelicza `price`, `regular_price` i `sale_price` oraz dodaje pole `currency_code`. Bez tego parametru odpowiedź jest przypięta do waluty bazowej, więc wynik nigdy nie zależy od ciasteczek wywołującego. Stała cena produktu ma tu pierwszeństwo przed kursem wymiany, dokładnie tak jak na stronie sklepu.
 
-Jedno znane ograniczenie: pole `price_html` nie jest ustalane w ten sam sposób. Zwykły klient `wc/v3` nie może do niego dotrzeć w tym stanie — może to zrobić tylko kod wysyłający wewnętrzne żądanie REST podczas generowania strony — więc żadna integracja tego nie zauważy, ale pole nie jest spójne z trzema polami liczbowymi i zostało tu odnotowane, zamiast je przemilczeć.
+Jedno znane ograniczenie: pole `price_html` nie jest przypinane w ten sam sposób. Zwykły klient `wc/v3` nie może do niego dotrzeć w tym stanie — może to zrobić tylko kod wysyłający wewnętrzne żądanie REST podczas generowania strony — więc żadna integracja tego nie zauważy, ale pole nie jest spójne z trzema polami liczbowymi i zostało tu odnotowane, zamiast je przemilczeć.
 
 ### Ceny się nie zmieniają — co sprawdzić?
 

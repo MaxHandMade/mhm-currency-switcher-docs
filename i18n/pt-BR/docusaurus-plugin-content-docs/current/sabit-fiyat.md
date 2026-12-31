@@ -23,5 +23,5 @@ Em produtos variáveis, a linha de preços de cada variação tem seus próprios
 
 Definir um preço fixo para uma moeda faz com que o preço normal **e** o preço promocional desse produto fiquem iguais ao mesmo valor único. Se você quiser exibir uma promoção em uma moeda, não defina um preço fixo para ela.
 
-O FAQ completo está na página [FAQ](/docs/faq); a lista completa de limitações conhecidas está
+As perguntas frequentes completas estão na página [Perguntas frequentes](/docs/faq); a lista completa de limitações conhecidas está
 na página [Limitações conhecidas](/docs/known-limits).

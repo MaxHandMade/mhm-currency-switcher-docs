@@ -16,7 +16,7 @@ Wtyczka deklarowała wcześniej obsługę WooCommerce 7.4, ale nic tego nie test
 
 ## Przełącznik działa z klawiatury
 
-Do przełącznika można było dojść klawiszem Tab i otworzyć go klawiszem Enter, ale żaden klawisz nie pozwalał wybrać waluty. Teraz **Enter**, **Spacja**, **↓** lub **↑** otwierają listę na bieżącej walucie. **↑ ↓ Home End** przesuwają po niej, **Enter** lub **Spacja** wybierają walutę, a **Escape** zamyka listę bez wprowadzania zmian. Fokus klawiatury jest obramowany, także wtedy, gdy przełącznik znajduje się w menu nawigacyjnym, gdzie wcześniej był niewidoczny. Działa to tak samo w shortcodzie, widżecie Elementor i elemencie menu. Zobacz [Opcje wyświetlania](/docs/display-options).
+Do przełącznika można było dojść klawiszem Tab i otworzyć go klawiszem Enter, ale żaden klawisz nie pozwalał wybrać waluty. Teraz **Enter**, **Spacja**, **↓** lub **↑** otwierają listę na bieżącej walucie. **↑ ↓ Home End** przesuwają po niej, **Enter** lub **Spacja** wybierają walutę, a **Escape** zamyka listę bez wprowadzania zmian. Fokus klawiatury jest obramowany, także wtedy, gdy przełącznik znajduje się w menu nawigacyjnym, gdzie wcześniej był niewidoczny. Działa to tak samo w shortcodzie, widżecie Elementora i elemencie menu. Zobacz [Opcje wyświetlania](/docs/display-options).
 
 ## Przeliczone ceny są ukrywane razem z ceną
 

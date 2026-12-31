@@ -16,13 +16,13 @@ Efektywny kurs uwzględnia rodzaj narzutu ustawiony dla danej waluty:
 
 | Rodzaj narzutu | Wzór |
 |---|---|
-| Brak | Efektywny kurs = Kurs bazowy |
-| Procentowy | Efektywny kurs = Kurs bazowy × (1 + Narzut / 100) |
-| Stały | Efektywny kurs = Kurs bazowy + Stały narzut |
+| Brak | Efektywny kurs = Surowy kurs |
+| Procentowy | Efektywny kurs = Surowy kurs × (1 + Narzut / 100) |
+| Stały | Efektywny kurs = Surowy kurs + Stały narzut |
 
 **Przykład** — waluta bazowa TRY, cena produktu 500:
 
-| Waluta | Kurs bazowy | Narzut | Efektywny kurs | Przeliczona cena |
+| Waluta | Surowy kurs | Narzut | Efektywny kurs | Przeliczona cena |
 |---|---|---|---|---|
 | EUR | 0.0267 | 2,5% | 0.0274 | 13,68 € |
 | USD | 0.0293 | Brak | 0.0293 | 14,65 $ |
@@ -51,4 +51,4 @@ Dwa wiersze oznaczone jako „niezaokrąglane” są celowe, a nie przeoczeniem:
 
 ## Zamówienia
 
-Waluta, kurs i waluta bazowa obowiązujące w momencie realizacji zamówienia są zapisywane w zamówieniu. Ekrany zamówień w panelu administracyjnym i e-maile dotyczące zamówień zawsze pokazują kwotę, którą klient faktycznie zapłacił, w walucie, w której zapłacił — a zamówienia złożone przed instalacją wtyczki lub przed daną zmianą cen nigdy nie są zmieniane wstecz.
+Waluta, kurs i waluta bazowa obowiązujące w momencie składania zamówienia są zapisywane w zamówieniu. Ekrany zamówień w panelu administracyjnym i e-maile dotyczące zamówień zawsze pokazują kwotę, którą klient faktycznie zapłacił, w walucie, w której zapłacił — a zamówienia złożone przed instalacją wtyczki lub przed daną zmianą cen nigdy nie są zmieniane wstecz.

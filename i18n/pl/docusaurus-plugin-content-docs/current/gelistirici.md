@@ -34,7 +34,7 @@ Kody walut są przycinane i zamieniane na wielkie litery. Kod, który nie skład
 |---|---|
 | `unknown_currency` | Kod nie jest skonfigurowany lub nie jest kodem trzyliterowym. |
 | `disabled` | Waluta jest skonfigurowana, ale nie jest włączona. |
-| `no_usable_rate` | Kurs wynosi zero lub mniej albo narzut sprowadza tam efektywny kurs. |
+| `no_usable_rate` | Kurs wynosi zero lub mniej albo narzut obniża efektywny kurs do takiej wartości. |
 | `not_finite` | Przeliczona kwota jest nieskończona lub nie jest liczbą. |
 | `stale_base` | *Od wersji 2.4.1.* Kurs został wprowadzony lub ostatnio zsynchronizowany względem wcześniejszej waluty bazowej. Nie jest używany, dopóki nie zostanie ponownie zsynchronizowany lub potwierdzony, ponieważ dawałby błędną kwotę. |
 
@@ -68,7 +68,7 @@ W prawdziwej integracji wywołanie umieszczasz tam, gdzie potrzebujesz kwoty, a 
 
 - `$amount` jest typu float. Ceny w WooCommerce są ciągami znaków, więc rzutuj je samodzielnie za pomocą `(float) $product->get_price()`. W pliku deklarującym `strict_types=1` przekazanie ciągu znaków powoduje `TypeError`.
 - Podawaj kwotę bazową jako float z maksymalnie 6 miejscami dziesiętnymi. W ten sposób witryna sklepu przekazuje pozycji koszyka jej cenę bazową i tę ścieżkę opisuje gwarancja wtyczki.
-- Kwota ujemna jest odrzucana. Przelicz jej wartość bezwzględną i samodzielnie przywróć znak, tak jak wtyczka robi to dla narzutów.
+- Kwota ujemna jest odrzucana. Przelicz jej wartość bezwzględną i samodzielnie przywróć znak, tak jak wtyczka robi to dla opłat.
 - Kurs ma charakter informacyjny. `mhmcs_convert()` nie zawsze równa się `amount × mhmcs_get_rate()`, ponieważ dodatkowo stosowana jest reguła zaokrąglania waluty. Do uzyskania kwoty używaj `mhmcs_convert()`.
 - W obrębie jednego żądania synchronizacja kursów wymiany może zmienić kurs między dwoma wywołaniami. Jeśli kilka kwot musi być ze sobą zgodnych, wykonuj wywołania jedno po drugim.
 

@@ -34,7 +34,7 @@ Shortcode van de valutawisselaar: `[mhmcs_currency_switcher]` · Prijslijst: `[m
 `[mhm_currency_prices]`. De oude schrijfwijzen zijn verwijderd in plaats van als
 aliassen behouden, dus een pagina die er nog een bevat, toont de ruwe tekst in plaats van de valutawisselaar
 — werk elk bericht, elke pagina of template bij die ze gebruikt. WordPress.org leest het
-voorvoegsel van een shortcode tot aan het eerste liggende streepje, waardoor het voorvoegsel van de oude tags "mhm" was:
+voorvoegsel van een shortcode tot aan het eerste lage streepje (_), waardoor het voorvoegsel van de oude tags "mhm" was:
 drie letters tegenover een minimum van vier. Je opgeslagen gegevens blijven ongewijzigd;
 alleen de tags die je in content typt, zijn veranderd.
 

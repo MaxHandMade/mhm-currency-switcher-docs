@@ -16,7 +16,7 @@ Para detectar a moeda de um visitante, o plugin pergunta ao WooCommerce em qual 
 
 ## A geolocalização começa desativada em novas instalações
 
-Descobrir o país de um visitante a partir do endereço IP dele é um tratamento de dados, por isso, em uma nova instalação, agora é algo que você ativa de forma deliberada, na aba **Avançado**. **As lojas que forem atualizadas mantêm a configuração que já tinham** — nada é desativado sem você saber.
+Descobrir o país de um visitante a partir do endereço IP dele é um tratamento de dados, por isso, em uma nova instalação, agora é algo que você ativa de forma deliberada, na aba **Avançado**. **As lojas que forem atualizadas mantêm a configuração que já tinham** — nada é desativado automaticamente.
 
 ## ⚠️ Se você usa a geolocalização sem CloudFlare ou MaxMind
 

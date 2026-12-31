@@ -7,7 +7,7 @@ title: "Dokumentacja REST API"
 
 **Przestrzeń nazw:** `mhmcs/v1` · **Bazowy URL:** `/wp-json/mhmcs/v1/`
 
-Większość witryn nigdy nie wywołuje tych punktów końcowych bezpośrednio — przełącznik walut, widget produktu i tryb zgodności z pamięcią podręczną korzystają z nich automatycznie. Opisujemy je tutaj z myślą o osobach, które tworzą integrację lub diagnozują konfigurację pamięci podręcznej.
+Większość witryn nigdy nie wywołuje tych punktów końcowych bezpośrednio — przełącznik walut, widżet produktu i tryb zgodności z pamięcią podręczną korzystają z nich automatycznie. Opisujemy je tutaj z myślą o osobach, które tworzą integrację lub diagnozują konfigurację pamięci podręcznej.
 
 ## Publiczne punkty końcowe
 
@@ -27,7 +27,7 @@ Większość witryn nigdy nie wywołuje tych punktów końcowych bezpośrednio �
 }
 ```
 
-`detected` ma wartość `true` tylko wtedy, gdy walutę ustalił sam serwer (geolokalizacja się powiodła, a w żądaniu nie wysłano `currency`) — dla jawnie podanego `currency` ma wartość `false`, a `false`, gdy wykrywanie również nic nie dało. Ma to znaczenie, ponieważ od tej wartości zależy zapis ciasteczka przez przeglądarkę: `price-converter.js` zapisuje ciasteczko tylko wtedy, gdy `detected: true`, więc nieudane wykrywanie nie przypina odwiedzającego na stałe do waluty bazowej, a geolokalizacja zostanie ponowiona na następnej stronie, którą odwiedzi.
+`detected` ma wartość `true` tylko wtedy, gdy walutę ustalił sam serwer (geolokalizacja się powiodła, a w żądaniu nie wysłano `currency`) — dla jawnie podanego `currency` ma wartość `false`, podobnie jak wtedy, gdy wykrywanie nic nie dało. Ma to znaczenie, ponieważ od tej wartości zależy zapis ciasteczka przez przeglądarkę: `price-converter.js` zapisuje ciasteczko tylko wtedy, gdy `detected: true`, więc nieudane wykrywanie nie przypina odwiedzającego na stałe do waluty bazowej, a geolokalizacja zostanie ponowiona na następnej stronie, którą odwiedzi.
 
 Punkt końcowy jest celowo nieuwierzytelniony — obsługiwane przez niego strony czytają niezalogowani odwiedzający, którzy nie mają nonce do wysłania — ale ma ściśle ograniczony zakres: zwraca wyłącznie i tak publiczny HTML produktów, niczego nie zapisuje po stronie serwera i ma limit **120 żądań na minutę** na adres, który możesz zmienić filtrem `mhmcs_convert_rate_limit`. Przekroczenie limitu zwraca `429` z nagłówkiem `Retry-After`. Pełne wyjaśnienie, dlaczego działa to w ten sposób, znajdziesz w pytaniu [„Czy istnieje limit częstotliwości wywoływania punktu końcowego konwersji?”](/docs/faq) w naszym FAQ.
 

@@ -30,13 +30,13 @@
     "message": "Documentation de MHM Currency Switcher"
   },
   "home.description": {
-    "message": "Le multidevise pour WooCommerce qui résiste au cache de page"
+    "message": "La gestion multidevise pour WooCommerce qui résiste au cache de page"
   },
   "home.hero.title": {
     "message": "Documentation de MHM Currency Switcher"
   },
   "home.hero.subtitle": {
-    "message": "Le multidevise pour WooCommerce, de l’installation à l’API REST"
+    "message": "La gestion multidevise pour WooCommerce, de l’installation à l’API REST"
   },
   "home.hero.cta": {
     "message": "Commencer"

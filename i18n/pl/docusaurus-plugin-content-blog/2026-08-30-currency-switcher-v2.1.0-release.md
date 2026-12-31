@@ -20,7 +20,7 @@ MHM Currency Switcher jest teraz dostępny w katalogu WordPress.org, a 2.1.0 to 
 
 ## Mniej natrętne powiadomienia, we właściwym miejscu
 
-- Dwa ostrzeżenia o zgodności z pamięcią podręczną można odłożyć na później. Odłożenie ukrywa ostrzeżenie tylko dla problemu wykrytego w danym momencie: jeśli później pojawi się nowy, inny problem z pamięcią podręczną, ostrzeżenie wróci, zamiast milczeć na zawsze. *Później: w wersji 2.2.1 odłożenie obowiązuje do momentu, aż ostrzeżenie przestanie dotyczyć problemu — zobacz [informacje o wersji 2.2.1](/blog/currency-switcher-v2.2.1-release).*
+- Dwa ostrzeżenia o zgodności z pamięcią podręczną można odłożyć na później. Odłożenie ukrywa ostrzeżenie tylko dla problemu wykrytego w danym momencie: jeśli później pojawi się nowy, inny problem z pamięcią podręczną, ostrzeżenie wróci, zamiast milczeć na zawsze. *Później: w wersji 2.2.1 odłożenie obowiązuje do momentu, aż ostrzeżenie samo zniknie — zobacz [informacje o wersji 2.2.1](/blog/currency-switcher-v2.2.1-release).*
 - Powiadomienie o braku WooCommerce i dwa ostrzeżenia dotyczące pamięci podręcznej pojawiają się teraz tylko na ekranach, do których należą, a nie na każdym ekranie panelu administracyjnego, i tylko osobom, które mogą na nie zareagować: użytkownikom mogącym włączać wtyczki w przypadku pierwszego oraz użytkownikom mogącym zarządzać WooCommerce w przypadku dwóch pozostałych.
 
 ## Także w tym wydaniu

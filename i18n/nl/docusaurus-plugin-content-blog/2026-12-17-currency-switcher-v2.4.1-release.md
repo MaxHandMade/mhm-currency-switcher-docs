@@ -14,11 +14,11 @@ date: 2026-12-17T12:00
 
 Elke wisselkoers is gebaseerd op de basisvaluta van je winkel. Als je de basisvaluta in WooCommerce wijzigde, bleven de oude koersen in gebruik tot ze werden bijgewerkt, en waren omgerekende prijzen in de tussentijd verkeerd. Nu onthoudt elke koers zijn basis. Wanneer de basis verandert, verbergt de plugin elke valuta waarvan de koers bij de oude basis hoort, en zien bezoekers prijzen in de nieuwe basisvaluta. Bestaande bestellingen worden niet beïnvloed.
 
-Automatische koersen komen terug met een synchronisatie die kort na de wijziging vanzelf wordt uitgevoerd, of direct wanneer je op **Sync rates now** klikt. Handmatige koersen komen terug wanneer je de nieuwe koers invoert, of met één klik bevestigt dat het getal al klopt. Een melding in de beheeromgeving en het tabblad **Valuta's beheren** laten zien wat er nog wacht. De stappen staan onder [Wanneer de basisvaluta van je winkel verandert](/docs/managing-currencies#base-currency-change).
+Automatische koersen komen terug met een synchronisatie die kort na de wijziging vanzelf wordt uitgevoerd, of direct wanneer je op **Koersen nu synchroniseren** klikt. Handmatige koersen komen terug wanneer je de nieuwe koers invoert, of met één klik bevestigt dat het getal al klopt. Een melding in de beheeromgeving en het tabblad **Valuta's beheren** laten zien wat er nog wacht. De stappen staan onder [Wanneer de basisvaluta van je winkel verandert](/docs/managing-currencies#base-currency-change).
 
 ## Voordat je bijwerkt
 
-- **Als je je basisvaluta eerder hebt gewijzigd en er sindsdien geen synchronisatie is uitgevoerd,** worden je automatische valuta's direct na de update verborgen. Hun prijzen waren al verkeerd. Klik op **Sync rates now** om ze terug te halen.
+- **Als je je basisvaluta eerder hebt gewijzigd en er sindsdien geen synchronisatie is uitgevoerd,** worden je automatische valuta's direct na de update verborgen. Hun prijzen waren al verkeerd. Klik op **Koersen nu synchroniseren** om ze terug te halen.
 - **Als je hem hebt gewijzigd terwijl je 2.4.0 gebruikte en er sindsdien een synchronisatie is uitgevoerd,** controleer dan zelf je handmatige koersen. De plugin kan niet zien dat ze ten opzichte van de oude basis zijn ingevoerd. Zie [Bekende beperkingen](/docs/known-limits#manual-rates-before-241).
 
 Als je je basisvaluta nooit hebt gewijzigd, ziet niets er anders uit.

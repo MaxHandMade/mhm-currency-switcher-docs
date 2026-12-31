@@ -8,7 +8,7 @@ mdx:
 
 # Umieszczanie przełącznika
 
-Dodaj przełącznik walut i listę cen produktu do swojej witryny za pomocą shortcode'u, widgetu Elementora, elementu menu nawigacyjnego w motywie klasycznym albo bloku Shortcode w motywie blokowym.
+Dodaj przełącznik walut i listę cen produktu do swojej witryny za pomocą shortcode'u, widżetu Elementora, elementu menu nawigacyjnego w motywie klasycznym albo bloku Shortcode w motywie blokowym.
 
 ## Shortcode
 
@@ -40,7 +40,7 @@ zmieniły się tylko tagi, które wpisujesz w treści.
 
 ## Elementor
 
-Przeciągnij widget **Przełącznik walut** z panelu Elementora do swojego układu. Lista cen produktu jest dostępna w ten sam sposób, jako widget **Ceny w walutach**.
+Przeciągnij widget **Przełącznik walut** z panelu Elementora do swojego układu. Lista cen produktu jest dostępna w ten sam sposób, jako widżet **Ceny w walutach**.
 
 ## Menu nawigacyjne (motywy klasyczne)
 

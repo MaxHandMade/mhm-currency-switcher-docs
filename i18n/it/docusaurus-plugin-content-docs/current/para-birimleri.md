@@ -29,7 +29,7 @@ La valuta di base **non** è una riga di questa tabella: è indicata sopra la ta
 
 *Dalla versione 1.3.0.*
 
-Sotto ogni riga c'è una riga di anteprima: `Customer sees: 100.00 <base> → …`. Viene calcolata sul
+Sotto ogni riga c'è una riga di anteprima: `Il cliente vede: 100.00 <base> → …`. Viene calcolata sul
 server dal formattatore dei prezzi del negozio stesso, non stimata nel browser, quindi applica lo stesso
 tasso, la stessa maggiorazione, lo stesso arrotondamento e lo stesso formato numerico che applicherà il negozio, **comprese le modifiche che non hai
 ancora salvato**. Una riga il cui tasso non può produrre un prezzo mostra invece un trattino.
@@ -43,7 +43,7 @@ ancora salvato**. Una riga il cui tasso non può produrre un prezzo mostra invec
 | Campo | Cosa fa |
 |---|---|
 | **Simbolo** | Il simbolo mostrato insieme all'importo |
-| **Posizione** | A sinistra, A destra, A sinistra con spazio oppure A destra con spazio |
+| **Posizione** | Sinistra, Destra, Sinistra, con spazio oppure Destra, con spazio |
 | **Decimali** | Quante cifre decimali, da 0 a 4 |
 | **Separatore decimale** | Un carattere |
 | **Separatore delle migliaia** | Un carattere |
@@ -80,7 +80,7 @@ Ogni tasso appartiene alla valuta di base rispetto alla quale è stato inserito 
 Finché qualcosa è in attesa, nelle schermate di amministrazione compare un avviso e **Gestisci valute** indica le valute nascoste. Per ripristinarle:
 
 - Tassi **Auto**: poco dopo la modifica viene eseguita automaticamente una sincronizzazione. Per non dover aspettare, fai clic su **Sincronizza i tassi ora**. Se la fonte non restituisce un tasso per una valuta, la sua riga offre **Riprova**, oppure puoi impostarla su **Manuale** e inserire il tasso tu stesso.
-- Tassi **Manuale**: una sincronizzazione non li modifica. Inserisci il nuovo tasso e salva oppure, se il valore è già corretto per la nuova valuta di base, fai clic su **Questo tasso è corretto per …** in quella riga.
+- Tassi **Manuale**: una sincronizzazione non li modifica. Inserisci il nuovo tasso e salva oppure, se il valore è già corretto per la nuova valuta di base, fai clic su **Questo tasso è corretto rispetto a …** in quella riga.
 
 L'avviso non può essere ignorato. Scompare quando nessuna valuta abilitata è più in attesa.
 

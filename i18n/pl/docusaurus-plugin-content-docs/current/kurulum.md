@@ -39,7 +39,7 @@ Waluta bazowa twojego sklepu zawsze pochodzi z ustawień samego WooCommerce (**W
 | Karta | Co zawiera |
 |---|---|
 | **Zarządzaj walutami** | Listę walut: kurs, narzut, zaokrąglanie, kolejność |
-| **Opcje wyświetlania** | Wygląd przełącznika walut i widget ceny produktu |
+| **Opcje wyświetlania** | Wygląd przełącznika walut i widżet ceny produktu |
 | **Zaawansowane** | Geolokalizację, harmonogram automatycznej aktualizacji kursów i zgodność z pamięcią podręczną |
 | **Jak używać** | Fragmenty kodu do skopiowania dla każdego miejsca w witrynie, w którym można umieścić przełącznik walut |
 

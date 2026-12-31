@@ -30,7 +30,7 @@ Non si rompe nulla e al visitatore non viene mostrato alcun errore — la pagina
 
 ### I prodotti variabili effettuano una richiesta in più, e alcuni plugin di swatch perdono il prezzo
 
-Su una pagina memorizzabile in cache il plugin obbliga WooCommerce a recuperare i prezzi delle varianti tramite AJAX, perché il JSON delle varianti che WooCommerce altrimenti incorporerebbe nella pagina contiene prezzi nella valuta di base che i suoi stessi script scrivono direttamente nella pagina. Il costo è una richiesta quando un visitatore sceglie una variante, e quel `data-product_variations` è `false`: i plugin di terze parti per gli swatch di colore o taglia che leggono i prezzi da quel JSON invece di interrogare WooCommerce potrebbero smettere di mostrare un prezzo. Se usi un plugin di questo tipo, controlla un prodotto variabile prima di andare online.
+Su una pagina memorizzabile in cache il plugin obbliga WooCommerce a recuperare i prezzi delle varianti tramite AJAX, perché il JSON delle varianti che WooCommerce altrimenti incorporerebbe nella pagina contiene prezzi nella valuta di base che i suoi stessi script scrivono direttamente nella pagina. Il costo è una richiesta quando un visitatore sceglie una variante, e il fatto che `data-product_variations` è `false`: i plugin di terze parti per gli swatch di colore o taglia che leggono i prezzi da quel JSON invece di interrogare WooCommerce potrebbero smettere di mostrare un prezzo. Se usi un plugin di questo tipo, controlla un prodotto variabile prima di andare online.
 
 ### Il mini-carrello si basa sui frammenti del carrello di WooCommerce
 

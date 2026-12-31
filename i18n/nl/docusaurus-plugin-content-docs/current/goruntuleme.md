@@ -24,7 +24,7 @@ Het label wordt opgebouwd uit de onderdelen die aan staan, in deze volgorde: sym
 | Grootte | Lettergrootte |
 |---|---|
 | Klein | 12px |
-| Gemiddeld (standaard) | 14px |
+| Medium (standaard) | 14px |
 | Groot | 16px |
 
 ## Bediening met het toetsenbord

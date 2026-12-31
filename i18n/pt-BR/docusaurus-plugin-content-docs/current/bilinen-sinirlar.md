@@ -30,7 +30,7 @@ Nada quebra e nenhum erro é exibido ao visitante — a página simplesmente man
 
 ### Produtos variáveis fazem uma requisição extra, e alguns plugins de amostras perdem o preço
 
-Em uma página que pode ser armazenada em cache, o plugin força o WooCommerce a buscar os preços das variações via AJAX, porque o JSON de variações que o WooCommerce incorporaria à página contém preços na moeda base que os próprios scripts dele escrevem diretamente na página. O custo é uma requisição quando um visitante escolhe uma variação, e esse `data-product_variations` é `false`: plugins de terceiros de amostras de cor ou tamanho que leem os preços desse JSON em vez de consultar o WooCommerce podem deixar de exibir um preço. Se você usa um plugin desse tipo, verifique um produto variável antes de colocar o site no ar.
+Em uma página que pode ser armazenada em cache, o plugin força o WooCommerce a buscar os preços das variações via AJAX, porque o JSON de variações que o WooCommerce incorporaria à página contém preços na moeda base que os próprios scripts dele escrevem diretamente na página. O custo é uma requisição quando um visitante escolhe uma variação, além de `data-product_variations` ficar como `false`: plugins de terceiros de amostras de cor ou tamanho que leem os preços desse JSON em vez de consultar o WooCommerce podem deixar de exibir um preço. Se você usa um plugin desse tipo, verifique um produto variável antes de colocar o site no ar.
 
 ### O minicarrinho depende dos fragmentos de carrinho do WooCommerce
 

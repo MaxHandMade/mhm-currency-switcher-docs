@@ -1,9 +1,9 @@
 ---
 sidebar_position: 12
-title: "Referência da REST API"
+title: "Referência da API REST"
 ---
 
-# Referência da REST API
+# Referência da API REST
 
 **Namespace:** `mhmcs/v1` · **URL base:** `/wp-json/mhmcs/v1/`
 

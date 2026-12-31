@@ -16,7 +16,7 @@ L’extension indiquait auparavant prendre en charge WooCommerce 7.4, mais rien 
 
 ## Le sélecteur fonctionne au clavier
 
-Vous pouviez atteindre le sélecteur avec la touche Tab et l’ouvrir avec Entrée, mais aucune touche ne permettait de choisir une devise. Désormais, **Entrée**, **Espace**, **↓** ou **↑** ouvrent la liste sur la devise actuelle. **↑ ↓ Début Fin** permettent de la parcourir, **Entrée** ou **Espace** sélectionne une devise, et **Échap** ferme la liste sans rien modifier. Le focus clavier est mis en évidence par un contour, y compris lorsque le sélecteur se trouve dans un menu de navigation, où il était auparavant invisible. Ce fonctionnement est identique dans le shortcode, le widget Elementor et l’élément de menu. Consultez les [options d’affichage](/docs/display-options).
+Vous pouviez atteindre le sélecteur avec la touche Tab et l’ouvrir avec Entrée, mais aucune touche ne permettait de choisir une devise. Désormais, **Entrée**, **Espace**, **↓** ou **↑** ouvrent la liste sur la devise actuelle. **↑ ↓ Début Fin** permettent de la parcourir, **Entrée** ou **Espace** sélectionne une devise, et **Échap** ferme la liste sans rien modifier. Le focus clavier est mis en évidence par un contour, y compris lorsque le sélecteur se trouve dans un menu de navigation, où il était auparavant invisible. Ce fonctionnement est identique dans le code court, le widget Elementor et l’élément de menu. Consultez les [options d’affichage](/docs/display-options).
 
 ## Les prix convertis sont masqués lorsque le prix l’est
 

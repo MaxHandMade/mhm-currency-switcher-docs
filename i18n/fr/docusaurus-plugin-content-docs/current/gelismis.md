@@ -1,10 +1,10 @@
 ---
 sidebar_position: 5
-title: "Paramètres avancés"
+title: "Réglages avancés"
 slug: /advanced-settings
 ---
 
-# Paramètres avancés
+# Réglages avancés
 
 **WooCommerce > MHM Currency > Avancé**
 
@@ -12,7 +12,7 @@ Cet onglet regroupe quatre paramètres.
 
 ## Détection par géolocalisation
 
-| Paramètre | Rôle |
+| Réglage | Rôle |
 |---|---|
 | **Activer la détection de la devise par géolocalisation** | Détecte le pays du visiteur et affiche la devise correspondante |
 
@@ -67,7 +67,7 @@ Le **mode de compatibilité avec le cache**, activé par défaut, évite ce prob
 
 Cette séparation est volontaire : seuls les prix *affichés* sont convertis dans le navigateur. Le panier, la validation de commande, les totaux de commande, les e-mails de commande et l’API REST de WooCommerce sont toujours calculés côté serveur, dans la devise réellement choisie par le client — le montant débité ne peut donc pas être modifié depuis le navigateur.
 
-| Paramètre | Rôle |
+| Réglage | Rôle |
 |---|---|
 | **Mettre en cache les pages dans la devise de base** | Désactiver ce paramètre rétablit la conversion des prix côté serveur, comme avant la version 1.1.0 — ce qui ne fonctionne pas bien avec une extension de cache de pages. Dans tous les cas, le panier, la validation de commande et les totaux de commande sont toujours convertis côté serveur. |
 
@@ -77,7 +77,7 @@ Désactiver ce mode ne rétablit pas exactement le comportement de la version 1.
 
 *Depuis la version 1.3.0.*
 
-| Paramètre | Rôle |
+| Réglage | Rôle |
 |---|---|
 | **Supprimer toutes les données lors de la suppression de l’extension** | Désactivé par défaut. S’il reste désactivé, vos réglages ainsi que la devise et le taux de change enregistrés sur chaque commande sont conservés lors de la suppression de l’extension. |
 

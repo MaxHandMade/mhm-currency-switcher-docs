@@ -41,7 +41,7 @@ Un bandeau sous le prix principal des pages produit, qui affiche le prix convert
 | **Devises à afficher** | Choisissez jusqu’à 5 devises |
 | **Afficher les drapeaux dans le widget** | Affiche un drapeau à côté de chaque prix |
 
-Une fois activé, il apparaît automatiquement dans le récapitulatif du prix du produit : vous n’avez pas besoin d’ajouter de shortcode pour cela. Il reste masqué si aucune devise n’est sélectionnée. Il est également masqué chaque fois que le prix du produit lui-même l’est : si un thème ou une extension masque les prix (mode catalogue ou maintenance, « connectez-vous pour voir les prix »), les prix convertis le sont aussi. Une extension qui se contente d’ajouter un élément au prix, comme un suffixe « TVA incluse », ne le masque pas.
+Une fois activé, il apparaît automatiquement dans le récapitulatif du prix du produit : vous n’avez pas besoin d’ajouter de code court pour cela. Il reste masqué si aucune devise n’est sélectionnée. Il est également masqué chaque fois que le prix du produit lui-même l’est : si un thème ou une extension masque les prix (mode catalogue ou maintenance, « connectez-vous pour voir les prix »), les prix convertis le sont aussi. Une extension qui se contente d’ajouter un élément au prix, comme un suffixe « TVA incluse », ne le masque pas.
 
 **Exemple :**
 

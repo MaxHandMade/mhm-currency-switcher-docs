@@ -14,11 +14,11 @@ A versão 2.4.1 protege seus preços quando a moeda base da loja muda: uma moeda
 
 Toda taxa de câmbio se baseia na moeda base da sua loja. Se você alterava a moeda base no WooCommerce, as taxas antigas continuavam em uso até serem atualizadas, e os preços convertidos ficavam errados nesse meio-tempo. Agora cada taxa guarda a sua base. Quando a base muda, o plugin oculta cada moeda cuja taxa pertence à base antiga, e os visitantes veem os preços na nova moeda base. Os pedidos existentes não são afetados.
 
-As taxas automáticas voltam com uma sincronização que é executada sozinha logo após a mudança, ou na hora, quando você clica em **Sync rates now**. As taxas manuais voltam quando você informa a nova taxa ou confirma com um clique que o valor já está correto. Um aviso no painel administrativo e a aba **Gerenciar moedas** mostram o que está pendente. As etapas estão em [Quando a moeda base da sua loja muda](/docs/managing-currencies#base-currency-change).
+As taxas automáticas voltam com uma sincronização que é executada sozinha logo após a mudança, ou na hora, quando você clica em **Sincronizar taxas agora**. As taxas manuais voltam quando você informa a nova taxa ou confirma com um clique que o valor já está correto. Um aviso no painel administrativo e a aba **Gerenciar moedas** mostram o que está pendente. As etapas estão em [Quando a moeda base da sua loja muda](/docs/managing-currencies#base-currency-change).
 
 ## Antes de atualizar
 
-- **Se você alterou sua moeda base antes e nenhuma sincronização foi executada desde então,** suas moedas automáticas ficam ocultas logo após a atualização. Os preços delas já estavam errados. Clique em **Sync rates now** para trazê-las de volta.
+- **Se você alterou sua moeda base antes e nenhuma sincronização foi executada desde então,** suas moedas automáticas ficam ocultas logo após a atualização. Os preços delas já estavam errados. Clique em **Sincronizar taxas agora** para trazê-las de volta.
 - **Se você a alterou usando a versão 2.4.0 e uma sincronização já foi executada desde então,** verifique você mesmo as suas taxas manuais. O plugin não tem como saber que elas foram informadas com base na moeda antiga. Consulte [Limitações conhecidas](/docs/known-limits#manual-rates-before-241).
 
 Se você nunca alterou sua moeda base, nada muda na aparência.

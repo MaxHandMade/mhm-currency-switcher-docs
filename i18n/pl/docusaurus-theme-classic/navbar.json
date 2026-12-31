@@ -8,7 +8,7 @@
     "description": "Navbar item with label Docs"
   },
   "item.label.Release Notes": {
-    "message": "Informacje o wydaniu",
+    "message": "Informacje o wydaniach",
     "description": "Navbar item with label Release Notes"
   },
   "item.label.GitHub": {

@@ -23,8 +23,8 @@ L'etichetta viene composta dalle parti attive, in questo ordine: simbolo → cod
 
 | Dimensione | Dimensione del carattere |
 |---|---|
-| Piccola | 12px |
-| Media (predefinita) | 14px |
+| Piccolo | 12px |
+| Medio (predefinito) | 14px |
 | Grande | 16px |
 
 ## Uso da tastiera

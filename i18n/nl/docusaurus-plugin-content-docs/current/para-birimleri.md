@@ -29,7 +29,7 @@ De basisvaluta is hier **geen** rij — die wordt boven de tabel vermeld en komt
 
 *Sinds 1.3.0.*
 
-Onder elke rij staat een voorbeeldregel: `Customer sees: 100.00 <base> → …`. Deze wordt op de
+Onder elke rij staat een voorbeeldregel: `Klant ziet: 100.00 <base> → …`. Deze wordt op de
 server berekend door de eigen prijsopmaak van de winkel, niet geschat in de browser, dus er worden dezelfde
 koers, opslag, afronding en getalnotatie toegepast als in de winkel — **inclusief wijzigingen die je
 nog niet hebt opgeslagen**. Een rij waarvan de koers geen prijs kan opleveren, toont in plaats daarvan een streepje.
@@ -66,7 +66,7 @@ Elke rij heeft een statusregel en de koptekst van het tabblad toont een samenvat
 | **handmatig ingevoerd** | De koers is een **Handmatig**-waarde; er is geen synchronisatie aan te pas gekomen |
 | **Nog geen koers — deze valuta wordt niet in de winkel getoond** | De koers is 0 of ontbreekt, dus de winkel laat deze valuta weg |
 | **koers opgeslagen, geen synchronisatie geregistreerd** | Er is een koers, maar geen tijdstempel van een synchronisatie voor deze rij |
-| **N geleden bijgewerkt** | Een synchronisatie heeft deze waarde N geleden opgeleverd |
+| **N geleden geüpdatet** | Een synchronisatie heeft deze waarde N geleden opgeleverd |
 
 'Nog geen synchronisatie geregistreerd' betekent precies dat — er is niets geregistreerd. Het beweert niet dat er nooit een synchronisatie is uitgevoerd;
 dat is de eerlijke lezing bij een winkel die bijwerkt vanaf een versie die geen tijdstempel bijhield.
@@ -79,8 +79,8 @@ Elke koers hoort bij de basisvaluta waarmee hij is ingevoerd of gesynchroniseerd
 
 Zolang er iets wacht, verschijnt er een melding op de beheerschermen en vermeldt **Valuta's beheren** welke valuta's verborgen zijn. Zo maak je ze weer zichtbaar:
 
-- **Automatisch**-koersen: kort na de wijziging wordt vanzelf één synchronisatie uitgevoerd. Wil je niet wachten, klik dan op **Sync rates now**. Als de bron geen koers voor een valuta teruggeeft, biedt de rij **Opnieuw proberen**, of je kunt de koers op **Handmatig** zetten en zelf invoeren.
-- **Handmatig**-koersen: een synchronisatie laat deze ongemoeid. Voer de nieuwe koers in en sla op, of klik, als het getal al klopt voor de nieuwe basis, op die rij op **This rate is correct for …**.
+- **Automatisch**-koersen: kort na de wijziging wordt vanzelf één synchronisatie uitgevoerd. Wil je niet wachten, klik dan op **Koersen nu synchroniseren**. Als de bron geen koers voor een valuta teruggeeft, biedt de rij **Opnieuw proberen**, of je kunt de koers op **Handmatig** zetten en zelf invoeren.
+- **Handmatig**-koersen: een synchronisatie laat deze ongemoeid. Voer de nieuwe koers in en sla op, of klik, als het getal al klopt voor de nieuwe basis, op die rij op **Deze koers is correct ten opzichte van …**.
 
 De melding kan niet worden weggeklikt. Ze verdwijnt zodra er geen ingeschakelde valuta meer wacht.
 

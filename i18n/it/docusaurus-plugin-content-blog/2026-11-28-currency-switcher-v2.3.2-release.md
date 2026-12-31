@@ -12,7 +12,7 @@ La 2.3.2 è una piccola release di manutenzione. Le intestazioni lunghe delle co
 
 ## Le intestazioni delle colonne vanno a capo tra le sillabe
 
-Quando un'intestazione di colonna nella scheda **Gestisci valute** è troppo lunga per la sua colonna, va a capo su una seconda riga. Finora si spezzava in corrispondenza di qualsiasi lettera raggiungesse il bordo: ad esempio, il tedesco "Reihenfolge" (Ordine) veniva diviso in "Reihenf / olge". Ora va a capo tra le sillabe e aggiunge un trattino: "Reihen- / folge". Le intestazioni in inglese e in turco stanno su una sola riga, come prima.
+Quando un'intestazione di colonna nella scheda **Gestisci valute** è troppo lunga per la sua colonna, va a capo su una seconda riga. Finora si spezzava in corrispondenza di qualsiasi lettera raggiungesse il bordo: ad esempio, il tedesco "Reihenfolge" (Ordinamento) veniva diviso in "Reihenf / olge". Ora va a capo tra le sillabe e aggiunge un trattino: "Reihen- / folge". Le intestazioni in inglese e in turco stanno su una sola riga, come prima.
 
 ## Testato con WooCommerce 11.3
 

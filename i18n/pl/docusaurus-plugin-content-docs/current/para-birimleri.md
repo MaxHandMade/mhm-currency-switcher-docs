@@ -29,7 +29,7 @@ Waluta bazowa **nie** jest tu osobnym wierszem — jej nazwa widnieje nad tabel�
 
 *Od wersji 1.3.0.*
 
-Pod każdym wierszem znajduje się linia podglądu: `Customer sees: 100.00 <base> → …`. Jest ona obliczana na
+Pod każdym wierszem znajduje się linia podglądu: `Klient widzi: 100.00 <base> → …`. Jest ona obliczana na
 serwerze przez własny mechanizm formatowania cen sklepu, a nie szacowana w przeglądarce, więc stosuje ten sam
 kurs, narzut, zaokrąglanie i format liczb, jakie zastosuje witryna sklepu — **łącznie ze zmianami, których
 jeszcze nie zapisano**. Wiersz, którego kurs nie pozwala wyliczyć ceny, zamiast tego pokazuje myślnik.
@@ -43,7 +43,7 @@ jeszcze nie zapisano**. Wiersz, którego kurs nie pozwala wyliczyć ceny, zamias
 | Pole | Do czego służy |
 |---|---|
 | **Symbol** | Symbol wyświetlany przy kwocie |
-| **Pozycja** | Z lewej, z prawej, z lewej ze spacją lub z prawej ze spacją |
+| **Pozycja** | Do lewej, do prawej, do lewej ze spacją lub do prawej ze spacją |
 | **Miejsca dziesiętne** | Liczba miejsc dziesiętnych, od 0 do 4 |
 | **Separator dziesiętny** | Jeden znak |
 | **Separator tysięcy** | Jeden znak |
@@ -79,8 +79,8 @@ Każdy kurs należy do waluty bazowej, względem której został wpisany lub zsy
 
 Dopóki coś oczekuje, na ekranach administracyjnych pojawia się powiadomienie, a karta **Zarządzaj walutami** wymienia ukryte waluty. Aby je przywrócić:
 
-- Kursy **Automatycznie**: jedna synchronizacja uruchamia się sama wkrótce po zmianie. Aby nie czekać, kliknij **Synchronizuj kursy teraz**. Jeśli źródło nie zwróci kursu dla danej waluty, jej wiersz oferuje przycisk **Spróbuj ponownie**; możesz też ustawić ją na **Ręczny** i samodzielnie wpisać kurs.
-- Kursy **Ręczny**: synchronizacja ich nie zmienia. Wpisz nowy kurs i zapisz albo, jeśli liczba jest już poprawna dla nowej waluty bazowej, kliknij **Ten kurs jest poprawny dla …** w tym wierszu.
+- Kursy typu **Automatycznie**: jedna synchronizacja uruchamia się sama wkrótce po zmianie. Aby nie czekać, kliknij **Synchronizuj kursy teraz**. Jeśli źródło nie zwróci kursu dla danej waluty, jej wiersz oferuje przycisk **Spróbuj ponownie**; możesz też ustawić ją na **Ręczny** i samodzielnie wpisać kurs.
+- Kursy typu **Ręczny**: synchronizacja ich nie zmienia. Wpisz nowy kurs i zapisz albo, jeśli liczba jest już poprawna dla nowej waluty bazowej, kliknij **Ten kurs jest prawidłowy dla …** w tym wierszu.
 
 Powiadomienia nie można zamknąć. Znika, gdy żadna włączona waluta już nie oczekuje.
 
@@ -99,7 +99,7 @@ Nowo dodana waluta ma na początku: stan włączony, typ kursu **Automatycznie**
 - **Automatycznie** — pole kursu jest tylko do odczytu; jego wartość pochodzi z synchronizacji.
 - **Ręczny** — kurs wpisujesz samodzielnie, z dokładnością do 6 miejsc dziesiętnych.
 
-Synchronizacja aktualizuje tylko kursy **Automatycznie**. Kurs **Ręczny** zachowuje wpisaną wartość, dopóki sam jej nie zmienisz.
+Synchronizacja aktualizuje tylko kursy typu **Automatycznie**. Kurs **Ręczny** zachowuje wpisaną wartość, dopóki sam jej nie zmienisz.
 
 ## Narzuty
 

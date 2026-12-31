@@ -6,13 +6,13 @@ tags: [release, currency-switcher]
 date: 2026-12-05T12:00
 ---
 
-Wersja 2.4.0 pozwala innym wtyczkom przeliczać kwoty według kursów Twojego sklepu oraz wyłączać dla produktu jego stałą cenę. Opłacenie istniejącego zamówienia zachowuje teraz walutę, w której zamówienie zostało złożone. Nie musisz niczego konfigurować.
+Wersja 2.4.0 pozwala innym wtyczkom przeliczać kwoty według kursów twojego sklepu oraz wyłączać dla produktu jego stałą cenę. Opłacenie istniejącego zamówienia zachowuje teraz walutę, w której zamówienie zostało złożone. Nie musisz niczego konfigurować.
 
 {/* truncate */}
 
 ## API konwersji dla innych wtyczek
 
-Wtyczka, która wyświetla lub pobiera własne kwoty, na przykład wtyczka do rezerwacji lub wypożyczeń, może teraz przeliczać je za pomocą czterech funkcji: `mhmcs_convert()`, `mhmcs_can_convert()`, `mhmcs_get_rate()` i `mhmcs_get_decimals()`. `mhmcs_convert()` stosuje ten sam kurs, narzut i regułę zaokrąglania, które Twój sklep stosuje do pozycji w koszyku, dzięki czemu kwota wyświetlana przez inną wtyczkę zgadza się z kwotą naliczaną w koszyku. Waluta, w której nie można prowadzić sprzedaży, zostaje odrzucona wraz z podaniem przyczyny zamiast zwrócenia błędnej liczby. Szczegóły znajdziesz na nowej stronie [Dla programistów](/docs/developers).
+Wtyczka, która wyświetla lub pobiera własne kwoty, na przykład wtyczka do rezerwacji lub wypożyczeń, może teraz przeliczać je za pomocą czterech funkcji: `mhmcs_convert()`, `mhmcs_can_convert()`, `mhmcs_get_rate()` i `mhmcs_get_decimals()`. `mhmcs_convert()` stosuje ten sam kurs, narzut i regułę zaokrąglania, które twój sklep stosuje do pozycji w koszyku, dzięki czemu kwota wyświetlana przez inną wtyczkę zgadza się z kwotą naliczaną w koszyku. Waluta, w której nie można prowadzić sprzedaży, zostaje odrzucona wraz z podaniem przyczyny zamiast zwrócenia błędnej liczby. Szczegóły znajdziesz na nowej stronie [Dla programistów](/docs/developers).
 
 ## Inna wtyczka może wyłączyć stałą cenę produktu
 
@@ -24,6 +24,6 @@ Gdy istniejące już zamówienie jest opłacane przez blokowy proces zamówienia
 
 ## Również w tym wydaniu
 
-Karta O wtyczce zawiera teraz listę wszystkich czterech języków, w których napisana jest ta dokumentacja: angielskiego, tureckiego, niemieckiego i hiszpańskiego.
+Karta Informacje zawiera teraz listę wszystkich czterech języków, w których napisana jest ta dokumentacja: angielskiego, tureckiego, niemieckiego i hiszpańskiego.
 
 [Wersja 2.4.0 w serwisie GitHub](https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.4.0)

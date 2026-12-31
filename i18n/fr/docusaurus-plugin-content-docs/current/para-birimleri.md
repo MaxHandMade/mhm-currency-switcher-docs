@@ -29,7 +29,7 @@ La devise de base ne figure **pas** sous forme de ligne ici : elle est indiqué
 
 *Depuis la version 1.3.0.*
 
-Sous chaque ligne figure une ligne d’aperçu : `Customer sees: 100.00 <base> → …`. Elle est calculée sur le
+Sous chaque ligne figure une ligne d’aperçu : `Le client voit : 100.00 <base> → …`. Elle est calculée sur le
 serveur par le formateur de prix de la boutique elle-même, et non estimée dans le navigateur ; elle applique donc le même
 taux, la même majoration, le même arrondi et le même format de nombre que la boutique — **y compris les modifications que vous n’avez
 pas encore enregistrées**. Une ligne dont le taux ne permet pas de produire un prix affiche un tiret à la place.

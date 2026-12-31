@@ -31,7 +31,7 @@ Les taux récupérés sont mis en cache pendant 1 jour, et ce cache ne sert qu�
 - `price` — calcule le prix d’un montant précis au lieu de celui d’un produit.
 - `show_flags` — `true` ou `false`, en remplacement du réglage enregistré dans les options d’affichage.
 
-Tous deux sont également disponibles sous forme de widgets Elementor. Consultez [Placer le sélecteur](/docs/placing-the-switcher) pour l’historique des changements de nom des shortcodes et toutes les façons de les ajouter à votre site.
+Tous deux sont également disponibles sous forme de widgets Elementor. Consultez [Placer le sélecteur](/docs/placing-the-switcher) pour l’historique des changements de nom des codes courts et toutes les façons de les ajouter à votre site.
 
 ### Puis-je définir un prix fixe pour un produit spécifique ?
 
@@ -85,7 +85,7 @@ Une limite connue : le champ `price_html` n’est pas fixé de la même façon. 
 
 ### Les prix ne changent pas — que dois-je vérifier ?
 
-1. Assurez-vous que la devise est **Active**.
+1. Assurez-vous que la devise est **Activé**.
 2. Vérifiez que le taux n’est pas nul — avec un taux nul, les prix ne sont pas convertis.
 3. Récupérez un taux à jour avec le bouton **Synchroniser les taux**.
 4. Videz le cache de votre navigateur (Ctrl+Maj+R).

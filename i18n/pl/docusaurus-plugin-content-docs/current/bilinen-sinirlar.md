@@ -38,7 +38,7 @@ Mini-koszyk jest renderowany na każdej stronie, więc nie da się go sklasyfiko
 
 ### Koszyk lub kasa na stronie, o której WooCommerce nie wie, muszą być wykluczone z pamięci podręcznej
 
-Mechanizmy pamięci podręcznej stron automatycznie wykluczają koszyk i kasę, ponieważ rozpoznają strony przypisane przez WooCommerce. Jeśli umieścisz shortcode lub blok koszyka bądź kasy na innej stronie, wyklucz tę stronę samodzielnie. W przeciwnym razie pojawiają się dwa problemy: decyzja o przeliczaniu zmienia się na „przeliczaj” w trakcie renderowania, więc reszta strony jest generowana już po przeliczeniu i bez znaczników, których szuka przeglądarka, a koszyk i kasa oparte na blokach osadzają podczas renderowania swoje kwoty na stronie w postaci JSON. W obu przypadkach pamięć podręczna serwuje potem wszystkim walutę pierwszego odwiedzającego. Zawartość koszyka i tak jest osobista; taka strona nie powinna trafiać do pamięci podręcznej.
+Mechanizmy pamięci podręcznej stron automatycznie wykluczają koszyk i kasę, ponieważ rozpoznają strony przypisane przez WooCommerce. Jeśli umieścisz shortcode lub blok koszyka bądź kasy na innej stronie, wyklucz tę stronę samodzielnie. W przeciwnym razie pojawiają się dwa problemy: decyzja o przeliczaniu zmienia się na „przeliczaj” w trakcie renderowania, więc reszta strony jest generowana z już przeliczonymi cenami i bez znaczników, których szuka przeglądarka, a koszyk i kasa oparte na blokach osadzają podczas renderowania swoje kwoty na stronie w postaci JSON. W obu przypadkach pamięć podręczna serwuje potem wszystkim walutę pierwszego odwiedzającego. Zawartość koszyka i tak jest osobista; taka strona nie powinna trafiać do pamięci podręcznej.
 
 ### `?currency=` mnoży wpisy w pamięci podręcznej
 

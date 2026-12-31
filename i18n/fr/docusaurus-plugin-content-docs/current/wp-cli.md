@@ -5,7 +5,7 @@ title: "Commandes WP-CLI"
 
 # Commandes WP-CLI
 
-Si vous gérez le site depuis un terminal, cinq commandes `wp mhmcs <subcommand>` couvrent tout ce que fait l’écran d’administration pour les taux et l’état du plugin.
+Si vous gérez le site depuis un terminal, cinq commandes `wp mhmcs <subcommand>` couvrent tout ce que fait l’écran d’administration pour les taux et l’état de l’extension.
 
 *Renommé dans la version 2.1.0.* L’espace de noms des commandes était `wp mhm-cs` avant cette version. L’écriture avec trait d’union n’existe plus : un script ou une tâche cron qui appelle encore `wp mhm-cs rates-sync` échoue désormais avec une erreur de commande inconnue — supprimez le trait d’union.
 
@@ -63,7 +63,7 @@ Base currency: TRY
 +------+--------+---------+--------+
 ```
 
-### Vérifier l’état du plugin
+### Vérifier l’état de l’extension
 
 ```bash
 wp mhmcs status
@@ -79,4 +79,4 @@ Success: Status check complete.
 
 La ligne de version reflète toujours la version que vous avez installée — `1.2.0` ci-dessus n’est qu’un exemple de sortie, pas une version minimale.
 
-Ces cinq sous-commandes sont les seules sous-commandes `wp mhmcs` que le plugin enregistre.
+Ces cinq commandes sont les seules sous-commandes `wp mhmcs` que l’extension enregistre.

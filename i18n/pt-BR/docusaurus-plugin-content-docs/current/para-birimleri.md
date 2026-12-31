@@ -29,7 +29,7 @@ A moeda base **não** é uma linha aqui — ela é indicada acima da tabela e ve
 
 *Desde a 1.3.0.*
 
-Abaixo de cada linha há uma linha de pré-visualização: `Customer sees: 100.00 <base> → …`. Ela é calculada no
+Abaixo de cada linha há uma linha de pré-visualização: `O cliente vê: 100.00 <base> → …`. Ela é calculada no
 servidor pelo próprio formatador de preços da loja, e não estimada no navegador, portanto aplica a mesma
 taxa, acréscimo, arredondamento e formato numérico que a loja aplicará — **inclusive alterações que você
 ainda não salvou**. Uma linha cuja taxa não consegue gerar um preço mostra um traço em vez disso.
@@ -43,7 +43,7 @@ ainda não salvou**. Uma linha cuja taxa não consegue gerar um preço mostra um
 | Campo | O que faz |
 |---|---|
 | **Símbolo** | O símbolo exibido com o valor |
-| **Posição** | Esquerda, Direita, Esquerda com espaço ou Direita com espaço |
+| **Posição** | Esquerda, Direita, "Esquerda, com espaço" ou "Direita, com espaço" |
 | **Casas decimais** | Quantas casas decimais, de 0 a 4 |
 | **Separador decimal** | Um caractere |
 | **Separador de milhar** | Um caractere |
@@ -79,8 +79,8 @@ Cada taxa pertence à moeda base em relação à qual foi inserida ou sincroniza
 
 Enquanto houver algo pendente, um aviso aparece nas telas do painel e **Gerenciar moedas** indica as moedas que estão ocultas. Para trazê-las de volta:
 
-- Taxas **Auto**: uma sincronização é executada automaticamente pouco depois da alteração. Para não esperar, clique em **Sync rates now**. Se a fonte não retornar uma taxa para uma moeda, a linha dela oferece **Tente novamente**, ou você pode defini-la como **Manual** e inserir a taxa você mesmo.
-- Taxas **Manual**: a sincronização não as altera. Insira a nova taxa e salve ou, se o número já estiver correto para a nova moeda base, clique em **This rate is correct for …** nessa linha.
+- Taxas **Auto**: uma sincronização é executada automaticamente pouco depois da alteração. Para não esperar, clique em **Sincronizar taxas agora**. Se a fonte não retornar uma taxa para uma moeda, a linha dela oferece **Tente novamente**, ou você pode defini-la como **Manual** e inserir a taxa você mesmo.
+- Taxas **Manual**: a sincronização não as altera. Insira a nova taxa e salve ou, se o número já estiver correto para a nova moeda base, clique em **Esta taxa está correta para …** nessa linha.
 
 O aviso não pode ser dispensado. Ele desaparece quando nenhuma moeda ativada estiver pendente.
 
@@ -155,5 +155,5 @@ lista de permissões, permita `www.ecb.europa.eu`.
 
 Se você tiver acesso ao servidor, pode sincronizar as taxas ou limpar o cache pela linha de comando — consulte [Comandos WP-CLI](/docs/wp-cli).
 
-O FAQ completo está na página [FAQ](/docs/faq); a lista completa de limitações conhecidas está
+As perguntas frequentes completas estão na página [Perguntas frequentes](/docs/faq); a lista completa de limitações conhecidas está
 na página [Limitações conhecidas](/docs/known-limits).

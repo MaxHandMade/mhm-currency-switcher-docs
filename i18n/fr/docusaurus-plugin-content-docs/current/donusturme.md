@@ -16,7 +16,7 @@ Le taux effectif intègre le type de majoration défini pour la devise, quel qu�
 
 | Type de majoration | Formule |
 |---|---|
-| Aucune | Taux effectif = Taux brut |
+| Aucun | Taux effectif = Taux brut |
 | Pourcentage | Taux effectif = Taux brut × (1 + Majoration / 100) |
 | Fixe | Taux effectif = Taux brut + Majoration fixe |
 
