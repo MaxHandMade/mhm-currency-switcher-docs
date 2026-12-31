@@ -34,7 +34,7 @@ Vous devez disposer de la capacité `manage_woocommerce` pour voir l’écran de
 
 La devise de base de votre boutique provient toujours des réglages de WooCommerce lui-même (**WooCommerce > Réglages > Général > Options de devise**). Vous ne pouvez pas ajouter la devise de base à la liste des devises de l’extension — elle constitue déjà le point de départ de la conversion.
 
-## Les quatre onglets de réglages
+## Les cinq onglets de réglages
 
 | Onglet | Contenu |
 |---|---|
@@ -42,8 +42,9 @@ La devise de base de votre boutique provient toujours des réglages de WooCommer
 | **Options d’affichage** | L’apparence du sélecteur et le widget de prix produit |
 | **Avancé** | La géolocalisation, la planification de la mise à jour automatique des taux et la compatibilité avec le cache |
 | **Mode d’emploi** | Des extraits à copier pour chaque emplacement de votre site où le sélecteur peut être placé |
+| **À propos** | La version de l’extension, avec des liens vers la documentation, l’assistance et le code source |
 
-Les modifications non enregistrées font apparaître une barre en haut de l’écran. **Enregistrer les modifications** figure à la fois dans cette barre et en bas de la page, et enregistre les quatre onglets en une seule requête.
+Les modifications non enregistrées font apparaître une barre en haut de l’écran. **Enregistrer les modifications** figure à la fois dans cette barre et en bas de la page, et enregistre tous les onglets en une seule requête.
 
 ## Langues {/* #languages */}
 

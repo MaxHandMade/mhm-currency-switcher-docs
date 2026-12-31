@@ -34,7 +34,7 @@ Aby zobaczyć ekran ustawień, potrzebujesz uprawnienia `manage_woocommerce` (ro
 
 Waluta bazowa twojego sklepu zawsze pochodzi z ustawień samego WooCommerce (**WooCommerce > Ustawienia > Ogólne > Opcje waluty**). Nie możesz dodać waluty bazowej do listy walut wtyczki — jest ona już punktem wyjścia przeliczania.
 
-## Cztery karty ustawień
+## Pięć kart ustawień
 
 | Karta | Co zawiera |
 |---|---|
@@ -42,8 +42,9 @@ Waluta bazowa twojego sklepu zawsze pochodzi z ustawień samego WooCommerce (**W
 | **Opcje wyświetlania** | Wygląd przełącznika walut i widżet ceny produktu |
 | **Zaawansowane** | Geolokalizację, harmonogram automatycznej aktualizacji kursów i zgodność z pamięcią podręczną |
 | **Jak używać** | Fragmenty kodu do skopiowania dla każdego miejsca w witrynie, w którym można umieścić przełącznik walut |
+| **Informacje** | Wersję wtyczki oraz linki do dokumentacji, pomocy technicznej i kodu źródłowego |
 
-Niezapisane zmiany powodują wyświetlenie paska u góry ekranu. Przycisk **Zapisz zmiany** pojawia się zarówno na tym pasku, jak i na dole strony, i zapisuje wszystkie cztery karty w jednym żądaniu.
+Niezapisane zmiany powodują wyświetlenie paska u góry ekranu. Przycisk **Zapisz zmiany** pojawia się zarówno na tym pasku, jak i na dole strony, i zapisuje wszystkie karty w jednym żądaniu.
 
 ## Języki {/* #languages */}
 

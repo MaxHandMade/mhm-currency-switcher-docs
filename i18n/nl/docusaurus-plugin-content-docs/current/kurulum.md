@@ -34,7 +34,7 @@ Je hebt de capability `manage_woocommerce` nodig om het instellingenscherm te zi
 
 De basisvaluta van je winkel komt altijd uit de eigen instellingen van WooCommerce (**WooCommerce > Instellingen > Algemeen > Valuta-opties**). Je kunt de basisvaluta niet aan de valutalijst van de plugin toevoegen — deze is al het vertrekpunt van de omrekening.
 
-## De vier instellingentabbladen
+## De vijf instellingentabbladen
 
 | Tabblad | Wat het bevat |
 |---|---|
@@ -42,8 +42,9 @@ De basisvaluta van je winkel komt altijd uit de eigen instellingen van WooCommer
 | **Weergave opties** | Het uiterlijk van de valutawisselaar en de productprijswidget |
 | **Geavanceerd** | Geolocatie, het schema voor automatische koersupdates en cachecompatibiliteit |
 | **Gebruiksaanwijzing** | Kopieerbare codefragmenten voor elke plek op je site waar de valutawisselaar geplaatst kan worden |
+| **Over** | De pluginversie, met links naar de documentatie, ondersteuning en broncode |
 
-Bij niet-opgeslagen wijzigingen verschijnt bovenaan het scherm een balk. **Wijzigingen opslaan** staat zowel in die balk als onderaan de pagina, en slaat alle vier de tabbladen in één verzoek op.
+Bij niet-opgeslagen wijzigingen verschijnt bovenaan het scherm een balk. **Wijzigingen opslaan** staat zowel in die balk als onderaan de pagina, en slaat alle tabbladen in één verzoek op.
 
 ## Talen {/* #languages */}
 
