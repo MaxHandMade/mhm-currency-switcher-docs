@@ -111,6 +111,8 @@ Tres formas de añadir un margen sobre el tipo de cambio:
 | **Porcentaje** | El tipo de cambio se incrementa en un porcentaje | 2,5 % → 0,92 × 1,025 = 0,943 |
 | **Fijo** | Se suma una cantidad fija al tipo de cambio | 0,03 → 0,92 + 0,03 = 0,95 |
 
+Un recargo **Fijo** se suma al tipo de cambio, no al precio, así que el mismo número pesa más cuando el tipo de cambio es pequeño: 1 sobre un tipo de cambio de 0,0193 multiplica los precios aproximadamente por 53. *Desde la versión 2.5.0*, la fila muestra la suma debajo de un recargo fijo mayor que cero y avisa cuando los precios se multiplican al menos por uno y medio.
+
 ## Redondeo
 
 El redondeo se aplica **después** del tipo de cambio y del recargo, y no se limita a los precios de los productos: desde la versión 1.1.0 también redondea del mismo modo los envíos, los cargos y los descuentos de cupones.
@@ -146,6 +148,8 @@ Los tipos de cambio obtenidos se guardan en caché durante 1 día, y esa caché 
 de precios que ven los compradores. **Sincronizar tipos de cambio** —tanto si haces clic en el botón, como si ejecutas
 `wp mhmcs rates-sync` o dejas que se ejecute la tarea programada— siempre omite la caché
 y va directamente a la API.
+
+*Desde la versión 2.5.0.* Si tu moneda base no es USD, el plugin envía a ExchangeRate-API una segunda solicitud, para obtener su tabla en USD, y con ella calcula con más exactitud los tipos de cambio pequeños. Si esa solicitud falla, se usan los tipos de cambio tal como los da la fuente.
 
 *Cambiado en la versión 2.1.0.* Antes la cadena tenía dos alternativas, Currency API y después
 Frankfurter, y ahora tiene una. La cobertura no cambia: el feed del BCE ya era

@@ -14,7 +14,7 @@ So viele, wie dein Shop benötigt – jede Währung, die WooCommerce anbietet, k
 
 ### Wie werden Wechselkurse abgerufen?
 
-Wechselkurse werden in Echtzeit von ExchangeRate-API abgerufen, entweder auf Abruf oder nach einem von dir festgelegten Zeitplan (stündlich, zweimal täglich, täglich oder nur manuell), damit deine Kurse ohne manuelles Eingreifen aktuell bleiben.
+Wechselkurse werden von ExchangeRate-API abgerufen, entweder auf Abruf oder nach einem von dir festgelegten Zeitplan (stündlich, zweimal täglich, täglich oder nur manuell), damit deine Kurse ohne manuelles Eingreifen aktuell bleiben.
 
 Wenn diese Quelle nicht erreichbar ist, versucht das Plugin eine Ausweichquelle – den täglichen Referenzkurs-Feed der Europäischen Zentralbank –, bevor es aufgibt und deine bestehenden Kurse beibehält. Beide werden mit ihren Nutzungsbedingungen auf der Seite [Währungen verwalten](/docs/managing-currencies) genannt. Wenn dein Netzwerk die Ausweichquelle blockiert, kannst du sie mit dem Filter `mhmcs_fallback_rates_url` auf eine andere Adresse umleiten; seit 2.1.0 ist das Quellargument des Filters immer `ecb`, da die Kette nur eine einzige Ausweichquelle hat.
 

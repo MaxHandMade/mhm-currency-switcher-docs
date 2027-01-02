@@ -10,9 +10,11 @@ slug: /installation
 
 | Prérequis | Version minimale |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+Avec une version plus ancienne de WordPress ou de PHP, WordPress n’installe pas la mise à jour et votre version actuelle continue de fonctionner. Avec une version plus ancienne de WooCommerce, mettez WooCommerce à jour avant cette extension.
 
 Cette page est la seule de ce site à indiquer ces versions minimales — consultez-les ici, et non ailleurs.
 
@@ -48,7 +50,7 @@ Les modifications non enregistrées font apparaître une barre en haut de l’é
 
 ## Langues {/* #languages */}
 
-L’extension est fournie en anglais, en turc, en allemand et en espagnol ; sur un site dans l’une de ces langues, l’ensemble de l’extension s’affiche dans cette langue sur toutes les versions de WordPress prises en charge (6.6 et ultérieures). Lorsque WordPress.org propose un paquet de langue pour votre langue, ce paquet est prioritaire, et la traduction propre à l’extension complète les textes que le paquet ne contient pas encore. Les traductions dans d’autres langues sont réalisées sur [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), où toute personne disposant d’un compte WordPress.org peut contribuer.
+L’extension est fournie en anglais, en turc, en allemand, en espagnol, en français, en italien, en portugais du Brésil, en néerlandais et en polonais ; sur un site dans l’une de ces langues, l’ensemble de l’extension s’affiche dans cette langue sur toutes les versions de WordPress prises en charge (7.0 et ultérieures). Lorsque WordPress.org propose un paquet de langue pour votre langue, ce paquet est prioritaire, et la traduction propre à l’extension complète les textes que le paquet ne contient pas encore. Les traductions dans d’autres langues sont réalisées sur [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), où toute personne disposant d’un compte WordPress.org peut contribuer.
 
 La FAQ complète se trouve sur la page [FAQ](/docs/faq) ; la liste complète des limites connues se trouve
 sur la page [Limites connues](/docs/known-limits).

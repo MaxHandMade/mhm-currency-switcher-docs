@@ -10,9 +10,11 @@ slug: /installation
 
 | Gereksinim | Minimum Sürüm |
 |-----------|---------------|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+WordPress veya PHP sürümünüz daha eskiyse WordPress güncellemeyi kurmaz, mevcut sürümünüz çalışmaya devam eder. WooCommerce sürümünüz daha eskiyse bu eklentiden önce WooCommerce'i güncelleyin.
 
 ## Kurulum Adımları
 
@@ -50,4 +52,4 @@ Değişiklikleriniz kaydedilmemişse sayfanın üstünde bir uyarı çubuğu bel
 
 ## Diller
 
-Eklenti İngilizce, Türkçe, Almanca ve İspanyolca gelir; bu dillerden birini kullanan bir sitede eklentinin tamamı, desteklenen her WordPress sürümünde (6.6 ve üstü) o dilde görünür. WordPress.org'da dilinize ait bir dil paketi varsa öncelik pakettedir; paketin henüz taşımadığı metinleri eklentinin kendi çevirisi tamamlar. Başka dillere çeviriler [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/) üzerinde yapılır; WordPress.org hesabı olan herkes katkıda bulunabilir.
+Eklenti İngilizce, Türkçe, Almanca, İspanyolca, Fransızca, İtalyanca, Brezilya Portekizcesi, Felemenkçe ve Lehçe gelir; bu dillerden birini kullanan bir sitede eklentinin tamamı, desteklenen her WordPress sürümünde (7.0 ve üstü) o dilde görünür. WordPress.org'da dilinize ait bir dil paketi varsa öncelik pakettedir; paketin henüz taşımadığı metinleri eklentinin kendi çevirisi tamamlar. Başka dillere çeviriler [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/) üzerinde yapılır; WordPress.org hesabı olan herkes katkıda bulunabilir.

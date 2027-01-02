@@ -14,7 +14,7 @@ Quantas a sua loja precisar — todas as moedas que o WooCommerce oferece podem 
 
 ### Como as taxas de câmbio são obtidas?
 
-As taxas de câmbio são obtidas da ExchangeRate-API em tempo real, sob demanda ou em um agendamento que você configura (a cada hora, duas vezes ao dia, diariamente ou somente manual), para que suas taxas fiquem atualizadas sem intervenção manual.
+As taxas de câmbio são obtidas da ExchangeRate-API, sob demanda ou em um agendamento que você configura (a cada hora, duas vezes ao dia, diariamente ou somente manual), para que suas taxas fiquem atualizadas sem intervenção manual.
 
 Se essa fonte não puder ser acessada, o plugin tenta uma alternativa — o feed diário de referência do Banco Central Europeu — antes de desistir e manter as taxas que você já tem. As duas fontes, com seus termos, são indicadas na página [Gerenciando moedas](/docs/managing-currencies). Se a sua rede bloquear a alternativa, o filtro `mhmcs_fallback_rates_url` pode apontá-la para outro lugar; desde a versão 2.1.0, o argumento de origem do filtro é sempre `ecb`, porque a cadeia tem uma única alternativa.
 

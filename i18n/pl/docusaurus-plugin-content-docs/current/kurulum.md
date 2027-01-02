@@ -10,9 +10,11 @@ slug: /installation
 
 | Wymaganie | Minimalna wersja |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+Przy starszej wersji WordPressa lub PHP WordPress nie zainstaluje aktualizacji, a twoja obecna wersja będzie nadal działać. Przy starszej wersji WooCommerce najpierw zaktualizuj WooCommerce, a potem tę wtyczkę.
 
 To jedyna strona w tej dokumentacji, która podaje te minimalne wersje — sprawdzaj je tutaj, a nie gdzie indziej.
 
@@ -48,7 +50,7 @@ Niezapisane zmiany powodują wyświetlenie paska u góry ekranu. Przycisk **Zapi
 
 ## Języki {/* #languages */}
 
-Wtyczka jest dostarczana w języku angielskim, tureckim, niemieckim i hiszpańskim, a w witrynie w jednym z tych języków cała wtyczka wyświetla się w tym języku w każdej obsługiwanej wersji WordPressa (6.6 i nowszych). Gdy WordPress.org ma pakiet językowy dla twojego języka, pakiet ma pierwszeństwo, a własne tłumaczenie wtyczki uzupełnia teksty, których pakiet jeszcze nie zawiera. Tłumaczenia na inne języki powstają na [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), gdzie każdy z kontem WordPress.org może dołączyć do tłumaczenia.
+Wtyczka jest dostarczana w języku angielskim, tureckim, niemieckim, hiszpańskim, francuskim, włoskim, portugalskim (Brazylia), niderlandzkim i polskim, a w witrynie w jednym z tych języków cała wtyczka wyświetla się w tym języku w każdej obsługiwanej wersji WordPressa (7.0 i nowszych). Gdy WordPress.org ma pakiet językowy dla twojego języka, pakiet ma pierwszeństwo, a własne tłumaczenie wtyczki uzupełnia teksty, których pakiet jeszcze nie zawiera. Tłumaczenia na inne języki powstają na [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), gdzie każdy z kontem WordPress.org może dołączyć do tłumaczenia.
 
 Pełne FAQ znajdziesz na stronie [FAQ](/docs/faq); pełna lista znanych ograniczeń jest
 na stronie [Znane ograniczenia](/docs/known-limits).

@@ -14,7 +14,7 @@ Tutte quelle di cui il tuo negozio ha bisogno: puoi attivare ogni valuta offerta
 
 ### Come vengono recuperati i tassi di cambio?
 
-I tassi di cambio vengono recuperati da ExchangeRate-API in tempo reale, su richiesta oppure secondo una pianificazione che configuri tu (ogni ora, due volte al giorno, una volta al giorno o solo manualmente), così i tuoi tassi restano aggiornati senza interventi manuali.
+I tassi di cambio vengono recuperati da ExchangeRate-API, su richiesta oppure secondo una pianificazione che configuri tu (ogni ora, due volte al giorno, una volta al giorno o solo manualmente), così i tuoi tassi restano aggiornati senza interventi manuali.
 
 Se questa fonte non è raggiungibile, il plugin prova una sola fonte di riserva, il feed di riferimento giornaliero della Banca Centrale Europea, prima di rinunciare e lasciare invariati i tassi esistenti. Entrambe sono indicate, con i relativi termini, nella pagina [Gestire le valute](/docs/managing-currencies). Se la tua rete blocca la fonte di riserva, il filtro `mhmcs_fallback_rates_url` può puntarla altrove; dalla versione 2.1.0 l'argomento source del filtro è sempre `ecb`, perché la catena ha un'unica fonte di riserva.
 

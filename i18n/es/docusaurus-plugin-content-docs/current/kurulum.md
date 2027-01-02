@@ -10,9 +10,11 @@ slug: /installation
 
 | Requisito | Versión mínima |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+Con una versión anterior de WordPress o PHP, WordPress no instala la actualización y tu versión actual sigue funcionando. Con una versión anterior de WooCommerce, actualiza WooCommerce antes que este plugin.
 
 Esta es la única página de este sitio que indica estos mínimos: consúltalos aquí y no en otro lugar.
 
@@ -48,7 +50,7 @@ Los cambios sin guardar muestran una barra en la parte superior de la pantalla. 
 
 ## Idiomas
 
-El plugin incluye inglés, turco, alemán y español, y en un sitio en uno de estos idiomas todo el plugin aparece en ese idioma en todas las versiones de WordPress compatibles (6.6 y posteriores). Cuando WordPress.org tiene un paquete de idioma para tu idioma, el paquete tiene prioridad, y la traducción propia del plugin completa cualquier texto que el paquete aún no tenga. Las traducciones a otros idiomas se hacen en [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), donde cualquiera con una cuenta de WordPress.org puede colaborar.
+El plugin incluye inglés, turco, alemán, español, francés, italiano, portugués de Brasil, neerlandés y polaco, y en un sitio en uno de estos idiomas todo el plugin aparece en ese idioma en todas las versiones de WordPress compatibles (7.0 y posteriores). Cuando WordPress.org tiene un paquete de idioma para tu idioma, el paquete tiene prioridad, y la traducción propia del plugin completa cualquier texto que el paquete aún no tenga. Las traducciones a otros idiomas se hacen en [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), donde cualquiera con una cuenta de WordPress.org puede colaborar.
 
 Las preguntas frecuentes completas están en la página [Preguntas frecuentes](/docs/faq); la lista completa de limitaciones conocidas está
 en la página [Limitaciones conocidas](/docs/known-limits).

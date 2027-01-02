@@ -111,6 +111,8 @@ Tre modi per aggiungere una maggiorazione sopra il tasso di cambio:
 | **Percentuale** | Il tasso viene aumentato di una percentuale | 2.5% → 0.92 × 1.025 = 0.943 |
 | **Fissa** | Al tasso viene aggiunto un importo fisso | 0.03 → 0.92 + 0.03 = 0.95 |
 
+Una maggiorazione **Fissa** si aggiunge al tasso, non al prezzo, quindi lo stesso numero pesa di più quando il tasso è piccolo: 1 su un tasso di 0.0193 moltiplica i prezzi per circa 53. *Dalla versione 2.5.0* la riga mostra la somma sotto una maggiorazione fissa superiore a zero e un avviso quando i prezzi vengono moltiplicati per almeno uno e mezzo.
+
 ## Arrotondamento
 
 L'arrotondamento viene eseguito **dopo** l'applicazione del tasso e della maggiorazione e non si limita ai prezzi dei prodotti: dalla versione 1.1.0 arrotonda allo stesso modo anche spedizioni, commissioni e sconti dei coupon.
@@ -146,6 +148,8 @@ I tassi recuperati vengono memorizzati nella cache per 1 giorno ed è questa cac
 mostrati agli acquirenti. **Sincronizza tassi**, sia che tu faccia clic sul pulsante, esegua
 `wp mhmcs rates-sync` o lasci partire l'attività pianificata, ignora sempre la cache
 e interroga direttamente l'API.
+
+*Dalla versione 2.5.0.* Se la tua valuta di base non è USD, il plugin invia a ExchangeRate-API una seconda richiesta, per la sua tabella in USD, e la usa per calcolare con più precisione i tassi piccoli. Se questa richiesta non riesce, i tassi vengono usati così come li fornisce la fonte.
 
 *Modificato nella versione 2.1.0.* La catena prevedeva due fonti di riserva, Currency API e poi
 Frankfurter, e ora ne ha una sola. La copertura è invariata (il feed della BCE era già

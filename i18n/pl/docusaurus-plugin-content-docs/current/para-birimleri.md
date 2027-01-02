@@ -111,6 +111,8 @@ Trzy sposoby dodania narzutu do kursu wymiany:
 | **Procentowy** | Kurs zostaje zwiększony o procent | 2.5% → 0.92 × 1.025 = 0.943 |
 | **Stały** | Do kursu dodawana jest stała kwota | 0.03 → 0.92 + 0.03 = 0.95 |
 
+Narzut typu **Stały** jest dodawany do kursu, nie do ceny, więc ta sama liczba znaczy więcej, gdy kurs jest mały: 1 przy kursie 0.0193 sprawia, że ceny są około 53 razy wyższe. *Od wersji 2.5.0* wiersz pokazuje sumę pod stałym narzutem większym od zera oraz ostrzeżenie, gdy ceny stają się co najmniej półtora raza wyższe.
+
 ## Zaokrąglanie
 
 Zaokrąglanie odbywa się **po** zastosowaniu kursu i narzutu i nie ogranicza się do cen produktów — od wersji 1.1.0 w ten sam sposób zaokrągla również koszty wysyłki, opłaty i rabaty z kuponów.
@@ -146,6 +148,8 @@ Pobrane kursy są przechowywane w pamięci podręcznej przez 1 dzień i to z nie
 wyświetlanie cen kupującym. **Synchronizuj kursy** — niezależnie od tego, czy klikniesz przycisk, uruchomisz
 `wp mhmcs rates-sync`, czy pozwolisz działać zaplanowanemu zadaniu — zawsze pomija pamięć podręczną
 i odwołuje się bezpośrednio do API.
+
+*Od wersji 2.5.0.* Gdy walutą bazową nie jest USD, wtyczka wysyła do ExchangeRate-API drugie żądanie, o tabelę dla USD, i na jej podstawie dokładniej wylicza małe kursy. Jeśli to żądanie się nie powiedzie, kursy są używane w postaci podanej przez źródło.
 
 *Zmieniono w wersji 2.1.0.* Łańcuch miał wcześniej dwa źródła zapasowe, Currency API, a następnie
 Frankfurter, a teraz ma jedno. Zakres obsługiwanych walut się nie zmienił — kanał EBC był już

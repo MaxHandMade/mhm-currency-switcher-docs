@@ -111,6 +111,8 @@ Three ways to add a markup on top of the exchange rate:
 | **Percent** | The rate is increased by a percentage | 2.5% → 0.92 × 1.025 = 0.943 |
 | **Fixed** | A flat amount is added to the rate | 0.03 → 0.92 + 0.03 = 0.95 |
 
+A **Fixed** fee is added to the rate, not to the price, so the same number weighs more when the rate is small: 1 on a rate of 0.0193 makes prices about 53 times as high. *Since 2.5.0* the row shows the sum under a fixed fee above zero, and a warning when prices become at least one and a half times as high.
+
 ## Rounding
 
 Rounding runs **after** the rate and fee are applied, and it isn't limited to product prices — since 1.1.0 it also rounds shipping, fees and coupon discounts the same way.
@@ -146,6 +148,8 @@ Fetched rates are cached for 1 day, and that cache is what backs the price
 display shown to shoppers. **Sync Rates** — whether you click the button, run
 `wp mhmcs rates-sync`, or let the scheduled task fire — always skips the cache
 and goes straight to the API.
+
+*Since 2.5.0.* When your base currency is not USD, the plugin sends ExchangeRate-API a second request, for its USD table, and uses it to work out small rates more exactly. If that request fails, the rates are used as the source gave them.
 
 *Changed in 2.1.0.* The chain used to have two fallbacks, Currency API and then
 Frankfurter, and now has one. Coverage is unchanged — the ECB feed was already

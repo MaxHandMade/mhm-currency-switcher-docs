@@ -10,9 +10,11 @@ slug: /installation
 
 | Requirement | Minimum version |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+On an older WordPress or PHP, WordPress does not install the update and your current version keeps working. On an older WooCommerce, update WooCommerce before you update this plugin.
 
 This is the only page on this site that states these floors — see them here, not elsewhere.
 
@@ -48,7 +50,7 @@ Unsaved changes show a bar at the top of the screen. **Save Changes** appears bo
 
 ## Languages
 
-The plugin ships in English, Turkish, German and Spanish, and on a site in one of these languages the whole plugin appears in that language on every supported WordPress version (6.6 and later). When WordPress.org has a language pack for your language, the pack takes precedence, and the plugin's own translation fills any text the pack does not have yet. Translations into other languages are made on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), where anyone with a WordPress.org account can contribute.
+The plugin ships in English, Turkish, German, Spanish, French, Italian, Brazilian Portuguese, Dutch and Polish, and on a site in one of these languages the whole plugin appears in that language on every supported WordPress version (7.0 and later). When WordPress.org has a language pack for your language, the pack takes precedence, and the plugin's own translation fills any text the pack does not have yet. Translations into other languages are made on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), where anyone with a WordPress.org account can contribute.
 
 The full FAQ is on the [FAQ](/docs/faq) page; the full list of known limits is
 on the [Known limits](/docs/known-limits) page.

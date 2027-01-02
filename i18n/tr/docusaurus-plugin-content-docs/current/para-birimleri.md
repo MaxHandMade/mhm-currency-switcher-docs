@@ -112,6 +112,8 @@ Döviz kuruna ek komisyon uygulamak için üç seçenek vardır:
 | **Yüzde** | Kur, yüzde oranında artırılır | %2.5 → 0.92 × 1.025 = 0.943 |
 | **Sabit** | Kura sabit bir değer eklenir | 0.03 → 0.92 + 0.03 = 0.95 |
 
+**Sabit** komisyon fiyata değil, kura eklenir; bu yüzden kur küçükken aynı sayının etkisi büyür: 0.0193 kuruna eklenen 1, fiyatları yaklaşık 53 katına çıkarır. *2.5.0'dan beri* satır, sıfırdan büyük sabit komisyonun altında toplamı gösterir; fiyatlar en az bir buçuk katına çıkıyorsa uyarır.
+
 Komisyon türünü **Yok** yaptığınızda önceden girilmiş komisyon değeri de sıfırlanır.
 
 ## Yuvarlama
@@ -149,6 +151,8 @@ kurlar 1 gün önbelleklenir, ama bu önbellek yalnızca alıcıya gösterilen f
 ekranını besler. **Kurları eşitle** — ister düğmeye tıklayın, ister
 `wp mhmcs rates-sync` çalıştırın, ister zamanlanmış görev tetiklensin — her
 durumda önbelleği atlar ve doğrudan API'ye gider.
+
+*2.5.0'dan beri.* Temel para biriminiz USD değilse eklenti ExchangeRate-API'ye USD tablosu için ikinci bir istek gönderir ve küçük kurları bu tabloyla daha kesin hesaplar. Bu istek başarısız olursa kurlar kaynağın verdiği hâliyle kullanılır.
 
 *2.1.0'da değişti.* Zincirde önceden iki yedek vardı — önce Currency API, sonra
 Frankfurter — artık tek yedek var. Kapsam değişmedi: ECB akışı zaten eski

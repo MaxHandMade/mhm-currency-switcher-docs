@@ -111,6 +111,8 @@ Drie manieren om een opslag bovenop de wisselkoers toe te voegen:
 | **Percentage** | De koers wordt met een percentage verhoogd | 2.5% → 0.92 × 1.025 = 0.943 |
 | **Vast** | Er wordt een vast bedrag bij de koers opgeteld | 0.03 → 0.92 + 0.03 = 0.95 |
 
+Een opslag van het type **Vast** wordt bij de koers opgeteld, niet bij de prijs. Hetzelfde getal telt daardoor zwaarder als de koers klein is: 1 bij een koers van 0.0193 maakt prijzen ongeveer 53 keer zo hoog. *Sinds 2.5.0* toont de rij de som onder een vaste opslag boven nul, en een waarschuwing als prijzen minstens anderhalf keer zo hoog worden.
+
 ## Afronding
 
 Afronding vindt plaats **nadat** de koers en opslag zijn toegepast, en is niet beperkt tot productprijzen — sinds 1.1.0 worden verzendkosten, toeslagen en kortingen van kortingsbonnen op dezelfde manier afgerond.
@@ -146,6 +148,8 @@ Opgehaalde koersen worden 1 dag in de cache bewaard, en die cache vormt de basis
 prijsweergave die klanten zien. **Koersen synchroniseren** — of je nu op de knop klikt,
 `wp mhmcs rates-sync` uitvoert of de geplande taak laat draaien — slaat de cache altijd over
 en gaat rechtstreeks naar de API.
+
+*Sinds 2.5.0.* Als je basisvaluta niet USD is, stuurt de plugin ExchangeRate-API een tweede verzoek, voor de USD-tabel, en berekent kleine koersen daarmee nauwkeuriger. Mislukt dat verzoek, dan worden de koersen gebruikt zoals de bron ze geeft.
 
 *Gewijzigd in 2.1.0.* De keten had vroeger twee terugvalopties, Currency API en daarna
 Frankfurter, en heeft er nu één. De dekking is ongewijzigd — de ECB-feed was al

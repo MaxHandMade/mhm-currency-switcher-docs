@@ -10,9 +10,11 @@ slug: /installation
 
 | Requisito | Versione minima |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+Con una versione precedente di WordPress o PHP, WordPress non installa l'aggiornamento e la tua versione attuale continua a funzionare. Con una versione precedente di WooCommerce, aggiorna WooCommerce prima di questo plugin.
 
 Questa è l'unica pagina di questo sito che indica questi requisiti minimi: consultali qui, non altrove.
 
@@ -48,7 +50,7 @@ Le modifiche non salvate fanno comparire una barra nella parte superiore della s
 
 ## Lingue {/* #languages */}
 
-Il plugin è disponibile in inglese, turco, tedesco e spagnolo e, su un sito in una di queste lingue, l'intero plugin appare in quella lingua su ogni versione di WordPress supportata (6.6 e successive). Quando WordPress.org dispone di un pacchetto di lingua per la tua lingua, il pacchetto ha la precedenza e la traduzione propria del plugin completa i testi che il pacchetto non contiene ancora. Le traduzioni in altre lingue vengono realizzate su [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), dove chiunque abbia un account WordPress.org può contribuire.
+Il plugin è disponibile in inglese, turco, tedesco, spagnolo, francese, italiano, portoghese brasiliano, olandese e polacco e, su un sito in una di queste lingue, l'intero plugin appare in quella lingua su ogni versione di WordPress supportata (7.0 e successive). Quando WordPress.org dispone di un pacchetto di lingua per la tua lingua, il pacchetto ha la precedenza e la traduzione propria del plugin completa i testi che il pacchetto non contiene ancora. Le traduzioni in altre lingue vengono realizzate su [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), dove chiunque abbia un account WordPress.org può contribuire.
 
 Le FAQ complete si trovano nella pagina [FAQ](/docs/faq); l'elenco completo dei limiti noti si trova
 nella pagina [Limiti noti](/docs/known-limits).
