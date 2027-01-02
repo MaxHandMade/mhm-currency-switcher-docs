@@ -220,8 +220,11 @@ source_has() {   # $1 = token · 0 when the source backs the claim
         && grep -rqE "public function ${sub//-/_}[[:space:]]*\(" "$PLUGIN_SRC/src" 2>/dev/null
       ;;
     *)
+      # changelog.txt: since 2.5.0 the release notes up to 2.3.2, which name the
+      # removed shortcodes and classes, live there instead of in readme.txt.
       grep -rqF -- "$tok" "$PLUGIN_SRC/src" "$PLUGIN_SRC/assets" \
         "$PLUGIN_SRC/admin-app/src" "$PLUGIN_SRC/readme.txt" \
+        "$PLUGIN_SRC/changelog.txt" \
         "$PLUGIN_SRC/mhm-currency-switcher.php" 2>/dev/null
       ;;
   esac

@@ -111,6 +111,8 @@ Trois façons d’ajouter une majoration au taux de change :
 | **Pourcentage** | Le taux est augmenté d’un pourcentage | 2,5 % → 0,92 × 1,025 = 0,943 |
 | **Fixe** | Un montant fixe est ajouté au taux | 0,03 → 0,92 + 0,03 = 0,95 |
 
+Une majoration **Fixe** s’ajoute au taux, pas au prix ; le même nombre pèse donc davantage quand le taux est petit : 1 sur un taux de 0,0193 multiplie les prix par environ 53. *Depuis la version 2.5.0*, la ligne affiche la somme sous une majoration fixe supérieure à zéro, et un avertissement lorsque les prix sont multipliés par au moins un et demi.
+
 ## Arrondi
 
 L’arrondi s’applique **après** le taux et la majoration, et il ne se limite pas aux prix des produits : depuis la version 1.1.0, il arrondit aussi de la même manière les frais de livraison, les frais et les remises des codes promo.
@@ -146,6 +148,8 @@ Les taux récupérés sont mis en cache pendant 1 jour, et c’est ce cache qui 
 des prix présenté aux clients. **Synchroniser les taux** — que vous cliquiez sur le bouton, exécutiez
 `wp mhmcs rates-sync` ou laissiez la tâche planifiée se déclencher — ignore toujours le cache
 et interroge directement l’API.
+
+*Depuis la version 2.5.0.* Si votre devise de base n’est pas l’USD, l’extension envoie à ExchangeRate-API une seconde requête, pour sa table en USD, et s’en sert pour calculer les petits taux avec plus de précision. Si cette requête échoue, les taux sont utilisés tels que la source les fournit.
 
 *Modifié dans la version 2.1.0.* La chaîne comportait auparavant deux sources de secours, Currency API puis
 Frankfurter, et n’en compte plus qu’une. La couverture est inchangée — le flux de la BCE était déjà

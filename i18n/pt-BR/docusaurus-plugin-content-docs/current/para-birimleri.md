@@ -111,6 +111,8 @@ Três formas de adicionar um acréscimo sobre a taxa de câmbio:
 | **Percentual** | A taxa é aumentada em uma porcentagem | 2.5% → 0.92 × 1.025 = 0.943 |
 | **Fixo** | Um valor fixo é somado à taxa | 0.03 → 0.92 + 0.03 = 0.95 |
 
+Um acréscimo **Fixo** é somado à taxa, não ao preço, então o mesmo número pesa mais quando a taxa é pequena: 1 sobre uma taxa de 0.0193 multiplica os preços por cerca de 53. *Desde a versão 2.5.0*, a linha mostra a soma abaixo de um acréscimo fixo maior que zero e um aviso quando os preços são multiplicados por pelo menos um e meio.
+
 ## Arredondamento
 
 O arredondamento é feito **depois** que a taxa e o acréscimo são aplicados, e não se limita aos preços dos produtos — desde a 1.1.0, ele também arredonda frete, taxas e descontos de cupons da mesma forma.
@@ -146,6 +148,8 @@ As taxas obtidas ficam em cache por 1 dia, e é esse cache que sustenta a exibi�
 de preços mostrada aos compradores. **Sincronizar taxas** — seja clicando no botão, executando
 `wp mhmcs rates-sync` ou deixando a tarefa agendada ser executada — sempre ignora o cache
 e vai direto à API.
+
+*Desde a versão 2.5.0.* Quando sua moeda base não é USD, o plugin envia à ExchangeRate-API uma segunda solicitação, para obter a tabela em USD, e a usa para calcular taxas pequenas com mais exatidão. Se essa solicitação falhar, as taxas são usadas como a fonte as forneceu.
 
 *Alterado na 2.1.0.* A cadeia tinha duas alternativas, Currency API e depois
 Frankfurter, e agora tem uma. A cobertura não mudou — o feed do BCE já era

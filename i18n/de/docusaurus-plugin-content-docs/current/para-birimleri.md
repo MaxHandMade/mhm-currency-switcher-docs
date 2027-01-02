@@ -111,6 +111,8 @@ Es gibt drei Möglichkeiten, einen Aufschlag auf den Wechselkurs zu erheben:
 | **Prozent** | Der Kurs wird um einen Prozentsatz erhöht | 2,5 % → 0,92 × 1,025 = 0,943 |
 | **Festbetrag** | Ein fester Betrag wird zum Kurs addiert | 0,03 → 0,92 + 0,03 = 0,95 |
 
+Ein Aufschlag vom Typ **Festbetrag** wird zum Kurs addiert, nicht zum Preis. Dieselbe Zahl wiegt deshalb bei einem kleinen Kurs schwerer: 1 bei einem Kurs von 0,0193 lässt die Preise auf etwa das 53-Fache steigen. *Seit 2.5.0* zeigt die Zeile unter einem Festbetrag über null die Summe an und warnt, wenn die Preise auf mindestens das Anderthalbfache steigen.
+
 ## Rundung
 
 Die Rundung erfolgt **nach** Anwendung von Kurs und Aufschlag und ist nicht auf Produktpreise beschränkt – seit 1.1.0 werden auch Versandkosten, Gebühren und Gutscheinrabatte auf dieselbe Weise gerundet.
@@ -146,6 +148,8 @@ Abgerufene Kurse werden 1 Tag lang zwischengespeichert, und dieser Cache liefert
 Preisanzeige für Käufer. **Kurse synchronisieren** – egal ob du auf den Button klickst,
 `wp mhmcs rates-sync` ausführst oder die geplante Aufgabe auslöst – umgeht immer den Cache
 und fragt direkt die API ab.
+
+*Seit 2.5.0.* Wenn deine Basiswährung nicht USD ist, sendet das Plugin eine zweite Anfrage an ExchangeRate-API, um die USD-Tabelle abzurufen, und berechnet kleine Kurse damit genauer. Schlägt diese Anfrage fehl, werden die Kurse so verwendet, wie die Quelle sie liefert.
 
 *Geändert in 2.1.0.* Die Kette hatte früher zwei Fallbacks, zuerst Currency API und dann
 Frankfurter, jetzt nur noch einen. Die Abdeckung ist unverändert – der EZB-Feed war bereits

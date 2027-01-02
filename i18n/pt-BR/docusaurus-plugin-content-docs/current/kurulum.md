@@ -10,9 +10,11 @@ slug: /installation
 
 | Requisito | Versão mínima |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+Com uma versão mais antiga do WordPress ou do PHP, o WordPress não instala a atualização e sua versão atual continua funcionando. Com uma versão mais antiga do WooCommerce, atualize o WooCommerce antes deste plugin.
 
 Esta é a única página deste site que informa essas versões mínimas — consulte-as aqui, não em outro lugar.
 
@@ -48,7 +50,7 @@ Alterações não salvas exibem uma barra no topo da tela. **Salvar alterações
 
 ## Idiomas {/* #languages */}
 
-O plugin vem em inglês, turco, alemão e espanhol e, em um site em um desses idiomas, todo o plugin aparece nesse idioma em todas as versões do WordPress compatíveis (6.6 e posteriores). Quando o WordPress.org tem um pacote de idioma para o seu idioma, o pacote tem prioridade, e a tradução do próprio plugin preenche qualquer texto que o pacote ainda não tenha. As traduções para outros idiomas são feitas em [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), onde qualquer pessoa com uma conta no WordPress.org pode contribuir.
+O plugin vem em inglês, turco, alemão, espanhol, francês, italiano, português do Brasil, holandês e polonês e, em um site em um desses idiomas, todo o plugin aparece nesse idioma em todas as versões do WordPress compatíveis (7.0 e posteriores). Quando o WordPress.org tem um pacote de idioma para o seu idioma, o pacote tem prioridade, e a tradução do próprio plugin preenche qualquer texto que o pacote ainda não tenha. As traduções para outros idiomas são feitas em [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), onde qualquer pessoa com uma conta no WordPress.org pode contribuir.
 
 As perguntas frequentes completas estão na página de [Perguntas frequentes](/docs/faq); a lista completa de limitações conhecidas está
 na página [Limitações conhecidas](/docs/known-limits).

@@ -14,7 +14,7 @@ Tyle, ile potrzebuje twój sklep — możesz włączyć każdą walutę oferowan
 
 ### Jak pobierane są kursy wymiany?
 
-Kursy wymiany są pobierane z ExchangeRate-API w czasie rzeczywistym — na żądanie albo według ustawionego harmonogramu (co godzinę, dwa razy dziennie, codziennie lub tylko ręcznie), dzięki czemu kursy pozostają aktualne bez twojej ingerencji.
+Kursy wymiany są pobierane z ExchangeRate-API — na żądanie albo według ustawionego harmonogramu (co godzinę, dwa razy dziennie, codziennie lub tylko ręcznie), dzięki czemu kursy pozostają aktualne bez twojej ingerencji.
 
 Jeśli to źródło jest nieosiągalne, wtyczka próbuje jednego źródła zapasowego — dziennego kursu referencyjnego Europejskiego Banku Centralnego — zanim się podda i pozostawi twoje dotychczasowe kursy bez zmian. Oba źródła, wraz z ich warunkami, są wymienione na stronie [Zarządzanie walutami](/docs/managing-currencies). Jeśli twoja sieć blokuje źródło zapasowe, filtr `mhmcs_fallback_rates_url` może wskazać inne; od wersji 2.1.0 argument źródła tego filtra ma zawsze wartość `ecb`, ponieważ łańcuch zawiera tylko jedno źródło zapasowe.
 

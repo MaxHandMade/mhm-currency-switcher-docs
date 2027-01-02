@@ -14,7 +14,7 @@ Autant que votre boutique en a besoin — toutes les devises proposées par WooC
 
 ### Comment les taux de change sont-ils récupérés ?
 
-Les taux de change sont récupérés auprès d’ExchangeRate-API en temps réel, soit à la demande, soit selon une planification que vous configurez (toutes les heures, deux fois par jour, une fois par jour ou uniquement en manuel), afin que vos taux restent à jour sans intervention manuelle.
+Les taux de change sont récupérés auprès d’ExchangeRate-API, soit à la demande, soit selon une planification que vous configurez (toutes les heures, deux fois par jour, une fois par jour ou uniquement en manuel), afin que vos taux restent à jour sans intervention manuelle.
 
 Si cette source est injoignable, l’extension essaie une source de secours — le flux de référence quotidien de la Banque centrale européenne — avant d’abandonner et de conserver vos taux existants. Les deux sources sont citées, avec leurs conditions, sur la page [Gérer les devises](/docs/managing-currencies). Si votre réseau bloque la source de secours, le filtre `mhmcs_fallback_rates_url` permet de la rediriger ailleurs ; depuis la version 2.1.0, l’argument de source de ce filtre vaut toujours `ecb`, car la chaîne ne comporte qu’une seule source de secours.
 

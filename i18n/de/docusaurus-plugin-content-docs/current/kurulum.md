@@ -10,9 +10,11 @@ slug: /installation
 
 | Voraussetzung | Mindestversion |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+Bei einer älteren WordPress- oder PHP-Version installiert WordPress das Update nicht, und deine aktuelle Version läuft weiter. Bei einer älteren WooCommerce-Version aktualisiere zuerst WooCommerce und dann dieses Plugin.
 
 Dies ist die einzige Seite dieser Website, auf der diese Mindestanforderungen genannt werden – schau sie dir hier an, nicht anderswo.
 
@@ -48,7 +50,7 @@ Bei nicht gespeicherten Änderungen erscheint oben auf der Seite eine Leiste. **
 
 ## Sprachen
 
-Das Plugin wird auf Englisch, Türkisch, Deutsch und Spanisch ausgeliefert, und auf einer Website in einer dieser Sprachen erscheint das gesamte Plugin unter jeder unterstützten WordPress-Version (6.6 und neuer) in dieser Sprache. Wenn es auf WordPress.org ein Sprachpaket für deine Sprache gibt, hat dieses Paket Vorrang, und die eigene Übersetzung des Plugins ergänzt alle Texte, die das Paket noch nicht enthält. Übersetzungen in weitere Sprachen entstehen auf [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), wo jeder mit einem WordPress.org-Konto mitwirken kann.
+Das Plugin wird auf Englisch, Türkisch, Deutsch, Spanisch, Französisch, Italienisch, brasilianischem Portugiesisch, Niederländisch und Polnisch ausgeliefert, und auf einer Website in einer dieser Sprachen erscheint das gesamte Plugin unter jeder unterstützten WordPress-Version (7.0 und neuer) in dieser Sprache. Wenn es auf WordPress.org ein Sprachpaket für deine Sprache gibt, hat dieses Paket Vorrang, und die eigene Übersetzung des Plugins ergänzt alle Texte, die das Paket noch nicht enthält. Übersetzungen in weitere Sprachen entstehen auf [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), wo jeder mit einem WordPress.org-Konto mitwirken kann.
 
 Die vollständigen FAQ findest du auf der Seite [FAQ](/docs/faq); die vollständige Liste der bekannten Einschränkungen findest du
 auf der Seite [Bekannte Einschränkungen](/docs/known-limits).

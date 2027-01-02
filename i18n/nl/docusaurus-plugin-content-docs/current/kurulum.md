@@ -10,9 +10,11 @@ slug: /installation
 
 | Vereiste | Minimale versie |
 |---|---|
-| WordPress | 6.6 |
-| PHP | 7.4 |
-| WooCommerce | 9.1 |
+| WordPress | 7.0 |
+| PHP | 8.2 |
+| WooCommerce | 11.1 |
+
+Bij een oudere versie van WordPress of PHP installeert WordPress de update niet en blijft je huidige versie werken. Bij een oudere versie van WooCommerce werk je eerst WooCommerce bij en daarna deze plugin.
 
 Dit is de enige pagina op deze site waar deze minimumversies staan — raadpleeg ze hier en niet elders.
 
@@ -48,7 +50,7 @@ Bij niet-opgeslagen wijzigingen verschijnt bovenaan het scherm een balk. **Wijzi
 
 ## Talen {/* #languages */}
 
-De plugin wordt geleverd in het Engels, Turks, Duits en Spaans, en op een site in een van deze talen verschijnt de hele plugin in die taal op elke ondersteunde WordPress-versie (6.6 en hoger). Als WordPress.org een taalpakket voor jouw taal heeft, krijgt dat pakket voorrang, en vult de eigen vertaling van de plugin alle teksten aan die het pakket nog niet heeft. Vertalingen naar andere talen worden gemaakt op [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), waar iedereen met een WordPress.org-account kan bijdragen.
+De plugin wordt geleverd in het Engels, Turks, Duits, Spaans, Frans, Italiaans, Braziliaans-Portugees, Nederlands en Pools, en op een site in een van deze talen verschijnt de hele plugin in die taal op elke ondersteunde WordPress-versie (7.0 en hoger). Als WordPress.org een taalpakket voor jouw taal heeft, krijgt dat pakket voorrang, en vult de eigen vertaling van de plugin alle teksten aan die het pakket nog niet heeft. Vertalingen naar andere talen worden gemaakt op [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/), waar iedereen met een WordPress.org-account kan bijdragen.
 
 De volledige FAQ staat op de pagina [FAQ](/docs/faq); de volledige lijst met bekende beperkingen staat
 op de pagina [Bekende beperkingen](/docs/known-limits).

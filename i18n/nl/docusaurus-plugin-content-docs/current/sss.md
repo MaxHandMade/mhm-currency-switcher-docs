@@ -14,7 +14,7 @@ Zoveel als je winkel nodig heeft — elke valuta die WooCommerce aanbiedt kan wo
 
 ### Hoe worden wisselkoersen opgehaald?
 
-Wisselkoersen worden in realtime opgehaald bij ExchangeRate-API, op verzoek of volgens een schema dat je instelt (elk uur, twee keer per dag, dagelijks of alleen handmatig), zodat je koersen actueel blijven zonder handmatige tussenkomst.
+Wisselkoersen worden opgehaald bij ExchangeRate-API, op verzoek of volgens een schema dat je instelt (elk uur, twee keer per dag, dagelijks of alleen handmatig), zodat je koersen actueel blijven zonder handmatige tussenkomst.
 
 Als die bron niet bereikbaar is, probeert de plugin één terugvaloptie — de dagelijkse referentiefeed van de Europese Centrale Bank — voordat hij het opgeeft en je bestaande koersen laat staan. Beide worden, met hun voorwaarden, genoemd op de pagina [Valuta's beheren](/docs/managing-currencies). Als je netwerk de terugvaloptie blokkeert, kun je die met het filter `mhmcs_fallback_rates_url` naar een andere plek laten verwijzen; sinds 2.1.0 is het bronargument van het filter altijd `ecb`, omdat de keten één enkele terugvaloptie heeft.
 

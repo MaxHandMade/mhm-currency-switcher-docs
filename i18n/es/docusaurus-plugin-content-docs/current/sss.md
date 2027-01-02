@@ -14,7 +14,7 @@ Tantas como necesite tu tienda: puedes activar todas las monedas que ofrece WooC
 
 ### ¿Cómo se obtienen los tipos de cambio?
 
-Los tipos de cambio se obtienen de ExchangeRate-API en tiempo real, ya sea bajo demanda o según una programación que configures (cada hora, dos veces al día, a diario o solo manualmente), para que tus tipos estén actualizados sin intervención manual.
+Los tipos de cambio se obtienen de ExchangeRate-API, ya sea bajo demanda o según una programación que configures (cada hora, dos veces al día, a diario o solo manualmente), para que tus tipos estén actualizados sin intervención manual.
 
 Si no se puede acceder a esa fuente, el plugin prueba una alternativa —la fuente de referencia diaria del Banco Central Europeo— antes de rendirse y dejar tus tipos actuales tal cual. Ambas se nombran, junto con sus condiciones, en la página [Gestionar monedas](/docs/managing-currencies). Si tu red bloquea la alternativa, el filtro `mhmcs_fallback_rates_url` puede apuntarla a otro sitio; desde la versión 2.1.0, el argumento de origen del filtro es siempre `ecb`, porque la cadena tiene una única alternativa.
 
