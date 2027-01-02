@@ -4,10 +4,41 @@
         <title>MHM Currency Switcher Release Notes</title>
         <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog</link>
         <description>MHM Currency Switcher release notes</description>
-        <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>de</language>
+        <item>
+            <title><![CDATA[Currency Switcher 2.5.0 – genauere kleine Kurse und fünf neue Sprachen]]></title>
+            <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.5.0-release</link>
+            <guid>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.5.0-release</guid>
+            <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+            <description><![CDATA[2.5.0 macht kleine Wechselkurse genauer, zeigt, was ein fester Aufschlag wirklich bewirkt, und bringt fünf Sprachen mit. Auch die Mindestversionen steigen, lies deshalb zuerst den nächsten Abschnitt.]]></description>
+            <content:encoded><![CDATA[<p>2.5.0 macht kleine Wechselkurse genauer, zeigt, was ein fester Aufschlag wirklich bewirkt, und bringt fünf Sprachen mit. Auch die Mindestversionen steigen, lies deshalb zuerst den nächsten Abschnitt.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vor-dem-update">Vor dem Update<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.5.0-release#vor-dem-update" class="hash-link" aria-label="Direkter Link zur Vor dem Update" title="Direkter Link zur Vor dem Update" translate="no">​</a></h2>
+<p>2.5.0 benötigt <strong>WordPress 7.0, WooCommerce 11.1 und PHP 8.2</strong> oder neuer.</p>
+<ul>
+<li class=""><strong>Bei einer älteren WordPress- oder PHP-Version</strong> installiert WordPress das Update nicht. Deine aktuelle Version läuft weiter.</li>
+<li class=""><strong>Bei einer älteren WooCommerce-Version</strong> aktualisiere zuerst WooCommerce und dann dieses Plugin.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kleine-kurse-sind-genauer">Kleine Kurse sind genauer<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.5.0-release#kleine-kurse-sind-genauer" class="hash-link" aria-label="Direkter Link zur Kleine Kurse sind genauer" title="Direkter Link zur Kleine Kurse sind genauer" translate="no">​</a></h2>
+<p>Wenn dein Shop eine schwache Basiswährung hat, sind seine Kurse kleine Zahlen, und die Kursquelle liefert dafür nur etwa drei Stellen. Mit der türkischen Lira als Basis kam eine Lira als 0,0193 US-Dollar zurück statt als 0,01933. Das Plugin ruft jetzt zusätzlich die US-Dollar-Tabelle ab und berechnet daraus die fehlenden Stellen. Du musst nichts einstellen, die nächste Synchronisierung erledigt das. Siehe <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/docs/managing-currencies">Währungen verwalten</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sieh-was-ein-fester-aufschlag-bewirkt">Sieh, was ein fester Aufschlag bewirkt<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.5.0-release#sieh-was-ein-fester-aufschlag-bewirkt" class="hash-link" aria-label="Direkter Link zur Sieh, was ein fester Aufschlag bewirkt" title="Direkter Link zur Sieh, was ein fester Aufschlag bewirkt" translate="no">​</a></h2>
+<p>Ein fester Aufschlag wird zum Wechselkurs addiert, nicht zum Preis. Bei einem kleinen Kurs macht das viel aus: Ein Aufschlag von 1 bei einem Kurs von 0,0193 lässt die Preise auf etwa das 53-Fache steigen. <strong>Währungen verwalten</strong> zeigt jetzt die Summe unter dem Aufschlag an und warnt dich, wenn die Preise stark steigen. Die Berechnung selbst hat sich nicht geändert.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fünf-weitere-sprachen">Fünf weitere Sprachen<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.5.0-release#f%C3%BCnf-weitere-sprachen" class="hash-link" aria-label="Direkter Link zur Fünf weitere Sprachen" title="Direkter Link zur Fünf weitere Sprachen" translate="no">​</a></h2>
+<p>Das Plugin gibt es jetzt auch auf Französisch, Italienisch, brasilianischem Portugiesisch, Niederländisch und Polnisch. Das sind maschinelle Übersetzungen, die noch niemand mit dieser Muttersprache geprüft hat. Korrekturen kannst du auf <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a> vorschlagen.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fehlerbehebungen">Fehlerbehebungen<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.5.0-release#fehlerbehebungen" class="hash-link" aria-label="Direkter Link zur Fehlerbehebungen" title="Direkter Link zur Fehlerbehebungen" translate="no">​</a></h2>
+<ul>
+<li class="">Nach einem Wechsel der Basiswährung konnte ein Produkt mit Varianten weiterhin seine alte Preisspanne anzeigen. Im Warenkorb wurde immer der richtige Preis berechnet.</li>
+<li class="">Im Menü von Storefront konnte sich die Währungsliste außerhalb des Bildschirms öffnen.</li>
+<li class="">Im Menü von Astra war die Währungsliste um ein Mehrfaches zu hoch.</li>
+<li class="">Auf dem Smartphone lag der letzte Einstellungs-Tab außerhalb des Bildschirms.</li>
+</ul>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.5.0" target="_blank" rel="noopener noreferrer" class="">2.5.0 auf GitHub</a></p>]]></content:encoded>
+            <category>Version</category>
+            <category>Currency Switcher</category>
+        </item>
         <item>
             <title><![CDATA[Currency Switcher 2.4.1 – keine falschen Preise nach einem Wechsel der Basiswährung]]></title>
             <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/de/blog/currency-switcher-v2.4.1-release</link>

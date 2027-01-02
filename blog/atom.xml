@@ -2,11 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/blog</id>
     <title>MHM Currency Switcher Release Notes</title>
-    <updated>2026-12-17T12:00:00.000Z</updated>
+    <updated>2027-01-02T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/blog"/>
     <subtitle>MHM Currency Switcher release notes</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.5.0 — more exact small rates and five new languages]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.5.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.5.0-release"/>
+        <updated>2027-01-02T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2.5.0 makes small exchange rates more exact, shows what a fixed fee really does, and adds five languages. It also raises the minimum versions, so read the next section first.]]></summary>
+        <content type="html"><![CDATA[<p>2.5.0 makes small exchange rates more exact, shows what a fixed fee really does, and adds five languages. It also raises the minimum versions, so read the next section first.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="before-you-update">Before you update<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.5.0-release#before-you-update" class="hash-link" aria-label="Direct link to Before you update" title="Direct link to Before you update" translate="no">​</a></h2>
+<p>2.5.0 needs <strong>WordPress 7.0, WooCommerce 11.1 and PHP 8.2</strong> or later.</p>
+<ul>
+<li class=""><strong>On an older WordPress or PHP,</strong> WordPress does not install the update. Your current version keeps working.</li>
+<li class=""><strong>On an older WooCommerce,</strong> update WooCommerce first, then this plugin.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="small-rates-are-more-exact">Small rates are more exact<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.5.0-release#small-rates-are-more-exact" class="hash-link" aria-label="Direct link to Small rates are more exact" title="Direct link to Small rates are more exact" translate="no">​</a></h2>
+<p>If your store's base currency is weak, its rates are small numbers, and the rate source gives only about three digits for them. With Turkish lira as the base, one lira came back as 0.0193 US dollars instead of 0.01933. The plugin now also asks for the US dollar table and works out the missing digits from it. There is nothing to set; the next sync does it. See <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/docs/managing-currencies">Syncing rates</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="see-what-a-fixed-fee-does">See what a fixed fee does<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.5.0-release#see-what-a-fixed-fee-does" class="hash-link" aria-label="Direct link to See what a fixed fee does" title="Direct link to See what a fixed fee does" translate="no">​</a></h2>
+<p>A fixed fee is added to the exchange rate, not to the price. On a small rate that makes a big difference: a fee of 1 on a rate of 0.0193 makes prices about 53 times as high. <strong>Manage Currencies</strong> now shows the sum under the fee and warns you when prices rise steeply. The calculation itself has not changed.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="five-more-languages">Five more languages<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.5.0-release#five-more-languages" class="hash-link" aria-label="Direct link to Five more languages" title="Direct link to Five more languages" translate="no">​</a></h2>
+<p>The plugin now also comes in French, Italian, Brazilian Portuguese, Dutch and Polish. These are machine translations that a native speaker has not reviewed yet. You can correct them on <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixes">Fixes<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.5.0-release#fixes" class="hash-link" aria-label="Direct link to Fixes" title="Direct link to Fixes" translate="no">​</a></h2>
+<ul>
+<li class="">After the base currency changed, a product with variations could keep showing its old price range. The cart always charged the right price.</li>
+<li class="">In Storefront's menu, the currency list could open outside the screen.</li>
+<li class="">In Astra's menu, the currency list was several times too tall.</li>
+<li class="">On a phone, the last settings tab was outside the screen.</li>
+</ul>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.5.0" target="_blank" rel="noopener noreferrer" class="">2.5.0 on GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Release" term="Release"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Currency Switcher 2.4.1 — no wrong prices after a base currency change]]></title>
         <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/blog/currency-switcher-v2.4.1-release</id>

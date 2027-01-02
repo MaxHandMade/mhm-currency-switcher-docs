@@ -4,10 +4,41 @@
         <title>MHM Currency Switcher Release Notes</title>
         <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog</link>
         <description>MHM Currency Switcher release notes</description>
-        <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pl</language>
+        <item>
+            <title><![CDATA[Currency Switcher 2.5.0 — dokładniejsze małe kursy i pięć nowych języków]]></title>
+            <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.5.0-release</link>
+            <guid>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.5.0-release</guid>
+            <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+            <description><![CDATA[Wersja 2.5.0 zwiększa dokładność małych kursów wymiany, pokazuje, co naprawdę robi stały narzut, i dodaje pięć języków. Rosną też minimalne wersje, dlatego najpierw przeczytaj następną sekcję.]]></description>
+            <content:encoded><![CDATA[<p>Wersja 2.5.0 zwiększa dokładność małych kursów wymiany, pokazuje, co naprawdę robi stały narzut, i dodaje pięć języków. Rosną też minimalne wersje, dlatego najpierw przeczytaj następną sekcję.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="przed-aktualizacją">Przed aktualizacją<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.5.0-release#przed-aktualizacj%C4%85" class="hash-link" aria-label="Bezpośredni link do Przed aktualizacją" title="Bezpośredni link do Przed aktualizacją" translate="no">​</a></h2>
+<p>Wersja 2.5.0 wymaga <strong>WordPressa 7.0, WooCommerce 11.1 i PHP 8.2</strong> lub nowszych.</p>
+<ul>
+<li class=""><strong>Przy starszej wersji WordPressa lub PHP</strong> WordPress nie zainstaluje aktualizacji. Twoja obecna wersja będzie nadal działać.</li>
+<li class=""><strong>Przy starszej wersji WooCommerce</strong> najpierw zaktualizuj WooCommerce, a potem tę wtyczkę.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="małe-kursy-są-dokładniejsze">Małe kursy są dokładniejsze<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.5.0-release#ma%C5%82e-kursy-s%C4%85-dok%C5%82adniejsze" class="hash-link" aria-label="Bezpośredni link do Małe kursy są dokładniejsze" title="Bezpośredni link do Małe kursy są dokładniejsze" translate="no">​</a></h2>
+<p>Jeśli waluta bazowa sklepu jest słaba, jego kursy są małymi liczbami, a źródło podaje dla nich tylko około trzech cyfr. Przy lirze tureckiej jako walucie bazowej źródło podawało dla jednej liry 0.0193 dolara amerykańskiego zamiast 0.01933. Wtyczka pobiera teraz także tabelę dla dolara i wylicza z niej brakujące cyfry. Nie musisz niczego ustawiać — zrobi to następna synchronizacja. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/docs/managing-currencies">Zarządzanie walutami</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="zobacz-co-robi-stały-narzut">Zobacz, co robi stały narzut<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.5.0-release#zobacz-co-robi-sta%C5%82y-narzut" class="hash-link" aria-label="Bezpośredni link do Zobacz, co robi stały narzut" title="Bezpośredni link do Zobacz, co robi stały narzut" translate="no">​</a></h2>
+<p>Stały narzut jest dodawany do kursu wymiany, nie do ceny. Przy małym kursie różnica jest duża: narzut 1 przy kursie 0.0193 sprawia, że ceny są około 53 razy wyższe. Karta <strong>Zarządzaj walutami</strong> pokazuje teraz sumę pod narzutem i ostrzega, gdy ceny mocno rosną. Samo obliczenie się nie zmieniło.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="pięć-kolejnych-języków">Pięć kolejnych języków<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.5.0-release#pi%C4%99%C4%87-kolejnych-j%C4%99zyk%C3%B3w" class="hash-link" aria-label="Bezpośredni link do Pięć kolejnych języków" title="Bezpośredni link do Pięć kolejnych języków" translate="no">​</a></h2>
+<p>Wtyczka jest teraz dostępna także po francusku, włosku, portugalsku (Brazylia), niderlandzku i polsku. Są to tłumaczenia maszynowe, których nie sprawdził jeszcze żaden rodzimy użytkownik języka. Poprawki możesz zaproponować na <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="poprawki">Poprawki<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.5.0-release#poprawki" class="hash-link" aria-label="Bezpośredni link do Poprawki" title="Bezpośredni link do Poprawki" translate="no">​</a></h2>
+<ul>
+<li class="">Po zmianie waluty bazowej produkt z wariantami mógł nadal pokazywać stary zakres cen. W koszyku zawsze naliczana była właściwa cena.</li>
+<li class="">W menu motywu Storefront lista walut mogła otwierać się poza ekranem.</li>
+<li class="">W menu motywu Astra lista walut była kilkakrotnie za wysoka.</li>
+<li class="">Na telefonie ostatnia karta ustawień znajdowała się poza ekranem.</li>
+</ul>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.5.0" target="_blank" rel="noopener noreferrer" class="">2.5.0 w serwisie GitHub</a></p>]]></content:encoded>
+            <category>Wydanie</category>
+            <category>Currency Switcher</category>
+        </item>
         <item>
             <title><![CDATA[Currency Switcher 2.4.1 — koniec z błędnymi cenami po zmianie waluty bazowej]]></title>
             <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pl/blog/currency-switcher-v2.4.1-release</link>

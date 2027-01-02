@@ -4,10 +4,41 @@
         <title>MHM Currency Switcher Release Notes</title>
         <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog</link>
         <description>MHM Currency Switcher release notes</description>
-        <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>nl</language>
+        <item>
+            <title><![CDATA[Currency Switcher 2.5.0 — nauwkeurigere kleine koersen en vijf nieuwe talen]]></title>
+            <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.5.0-release</link>
+            <guid>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.5.0-release</guid>
+            <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+            <description><![CDATA[2.5.0 maakt kleine wisselkoersen nauwkeuriger, laat zien wat een vaste opslag echt doet en voegt vijf talen toe. Ook de minimale versies gaan omhoog, dus lees eerst het volgende onderdeel.]]></description>
+            <content:encoded><![CDATA[<p>2.5.0 maakt kleine wisselkoersen nauwkeuriger, laat zien wat een vaste opslag echt doet en voegt vijf talen toe. Ook de minimale versies gaan omhoog, dus lees eerst het volgende onderdeel.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="voordat-je-bijwerkt">Voordat je bijwerkt<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.5.0-release#voordat-je-bijwerkt" class="hash-link" aria-label="Direct link naar Voordat je bijwerkt" title="Direct link naar Voordat je bijwerkt" translate="no">​</a></h2>
+<p>2.5.0 heeft <strong>WordPress 7.0, WooCommerce 11.1 en PHP 8.2</strong> of hoger nodig.</p>
+<ul>
+<li class=""><strong>Bij een oudere versie van WordPress of PHP</strong> installeert WordPress de update niet. Je huidige versie blijft werken.</li>
+<li class=""><strong>Bij een oudere versie van WooCommerce</strong> werk je eerst WooCommerce bij en daarna deze plugin.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="kleine-koersen-zijn-nauwkeuriger">Kleine koersen zijn nauwkeuriger<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.5.0-release#kleine-koersen-zijn-nauwkeuriger" class="hash-link" aria-label="Direct link naar Kleine koersen zijn nauwkeuriger" title="Direct link naar Kleine koersen zijn nauwkeuriger" translate="no">​</a></h2>
+<p>Als je winkel een zwakke basisvaluta heeft, zijn de koersen kleine getallen en geeft de koersbron daarvoor maar ongeveer drie cijfers. Met de Turkse lira als basis kwam één lira terug als 0.0193 Amerikaanse dollar in plaats van 0.01933. De plugin vraagt nu ook de dollartabel op en berekent daaruit de ontbrekende cijfers. Je hoeft niets in te stellen; de volgende synchronisatie doet het. Zie <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/docs/managing-currencies">Valuta's beheren</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="zie-wat-een-vaste-opslag-doet">Zie wat een vaste opslag doet<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.5.0-release#zie-wat-een-vaste-opslag-doet" class="hash-link" aria-label="Direct link naar Zie wat een vaste opslag doet" title="Direct link naar Zie wat een vaste opslag doet" translate="no">​</a></h2>
+<p>Een vaste opslag wordt bij de wisselkoers opgeteld, niet bij de prijs. Bij een kleine koers maakt dat veel uit: een opslag van 1 bij een koers van 0.0193 maakt prijzen ongeveer 53 keer zo hoog. <strong>Valuta's beheren</strong> toont nu de som onder de opslag en waarschuwt je als prijzen sterk stijgen. De berekening zelf is niet veranderd.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vijf-extra-talen">Vijf extra talen<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.5.0-release#vijf-extra-talen" class="hash-link" aria-label="Direct link naar Vijf extra talen" title="Direct link naar Vijf extra talen" translate="no">​</a></h2>
+<p>De plugin is er nu ook in het Frans, Italiaans, Braziliaans-Portugees, Nederlands en Pools. Dit zijn machinevertalingen die nog niet door een moedertaalspreker zijn nagekeken. Correcties kun je voorstellen op <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="oplossingen">Oplossingen<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.5.0-release#oplossingen" class="hash-link" aria-label="Direct link naar Oplossingen" title="Direct link naar Oplossingen" translate="no">​</a></h2>
+<ul>
+<li class="">Na een wijziging van de basisvaluta kon een product met variaties zijn oude prijsbereik blijven tonen. De winkelwagen rekende altijd de juiste prijs.</li>
+<li class="">In het menu van Storefront kon de valutalijst buiten het scherm openen.</li>
+<li class="">In het menu van Astra was de valutalijst meerdere keren te hoog.</li>
+<li class="">Op een telefoon viel het laatste instellingentabblad buiten het scherm.</li>
+</ul>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.5.0" target="_blank" rel="noopener noreferrer" class="">2.5.0 op GitHub</a></p>]]></content:encoded>
+            <category>Release</category>
+            <category>Currency Switcher</category>
+        </item>
         <item>
             <title><![CDATA[Currency Switcher 2.4.1 — geen verkeerde prijzen na een wijziging van de basisvaluta]]></title>
             <link>https://MaxHandMade.github.io/mhm-currency-switcher-docs/nl/blog/currency-switcher-v2.4.1-release</link>

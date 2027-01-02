@@ -2,11 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pt-BR/blog</id>
     <title>MHM Currency Switcher Release Notes</title>
-    <updated>2026-12-17T12:00:00.000Z</updated>
+    <updated>2027-01-02T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pt-BR/blog"/>
     <subtitle>MHM Currency Switcher release notes</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pt-BR/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Currency Switcher 2.5.0 — taxas pequenas mais exatas e cinco novos idiomas]]></title>
+        <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.5.0-release</id>
+        <link href="https://MaxHandMade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.5.0-release"/>
+        <updated>2027-01-02T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A versão 2.5.0 torna as taxas de câmbio pequenas mais exatas, mostra o que um acréscimo fixo realmente faz e adiciona cinco idiomas. As versões mínimas também aumentaram, então leia primeiro a próxima seção.]]></summary>
+        <content type="html"><![CDATA[<p>A versão 2.5.0 torna as taxas de câmbio pequenas mais exatas, mostra o que um acréscimo fixo realmente faz e adiciona cinco idiomas. As versões mínimas também aumentaram, então leia primeiro a próxima seção.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="antes-de-atualizar">Antes de atualizar<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.5.0-release#antes-de-atualizar" class="hash-link" aria-label="Link direto para Antes de atualizar" title="Link direto para Antes de atualizar" translate="no">​</a></h2>
+<p>A versão 2.5.0 exige <strong>WordPress 7.0, WooCommerce 11.1 e PHP 8.2</strong> ou posterior.</p>
+<ul>
+<li class=""><strong>Com uma versão mais antiga do WordPress ou do PHP,</strong> o WordPress não instala a atualização. Sua versão atual continua funcionando.</li>
+<li class=""><strong>Com uma versão mais antiga do WooCommerce,</strong> atualize primeiro o WooCommerce e depois este plugin.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="taxas-pequenas-são-mais-exatas">Taxas pequenas são mais exatas<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.5.0-release#taxas-pequenas-s%C3%A3o-mais-exatas" class="hash-link" aria-label="Link direto para Taxas pequenas são mais exatas" title="Link direto para Taxas pequenas são mais exatas" translate="no">​</a></h2>
+<p>Se a moeda base da sua loja é fraca, as taxas são números pequenos, e a fonte fornece apenas cerca de três dígitos para elas. Com a lira turca como base, uma lira vinha como 0.0193 dólar americano em vez de 0.01933. Agora o plugin também pede a tabela em dólar e calcula a partir dela os dígitos que faltam. Você não precisa configurar nada; a próxima sincronização cuida disso. Veja <a class="" href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pt-BR/docs/managing-currencies">Gerenciar moedas</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="veja-o-que-um-acréscimo-fixo-faz">Veja o que um acréscimo fixo faz<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.5.0-release#veja-o-que-um-acr%C3%A9scimo-fixo-faz" class="hash-link" aria-label="Link direto para Veja o que um acréscimo fixo faz" title="Link direto para Veja o que um acréscimo fixo faz" translate="no">​</a></h2>
+<p>Um acréscimo fixo é somado à taxa de câmbio, não ao preço. Com uma taxa pequena, a diferença é grande: um acréscimo de 1 sobre uma taxa de 0.0193 multiplica os preços por cerca de 53. <strong>Gerenciar moedas</strong> agora mostra a soma abaixo do acréscimo e avisa quando os preços sobem muito. O cálculo em si não mudou.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mais-cinco-idiomas">Mais cinco idiomas<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.5.0-release#mais-cinco-idiomas" class="hash-link" aria-label="Link direto para Mais cinco idiomas" title="Link direto para Mais cinco idiomas" translate="no">​</a></h2>
+<p>O plugin agora também vem em francês, italiano, português do Brasil, holandês e polonês. São traduções automáticas que nenhum falante nativo revisou ainda. Você pode sugerir correções em <a href="https://translate.wordpress.org/projects/wp-plugins/mhm-currency-switcher/" target="_blank" rel="noopener noreferrer" class="">translate.wordpress.org</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="correções">Correções<a href="https://maxhandmade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.5.0-release#corre%C3%A7%C3%B5es" class="hash-link" aria-label="Link direto para Correções" title="Link direto para Correções" translate="no">​</a></h2>
+<ul>
+<li class="">Depois de uma mudança da moeda base, um produto com variações podia continuar mostrando a faixa de preço antiga. O carrinho sempre cobrou o preço certo.</li>
+<li class="">No menu do Storefront, a lista de moedas podia abrir fora da tela.</li>
+<li class="">No menu do Astra, a lista de moedas ficava várias vezes mais alta do que deveria.</li>
+<li class="">No celular, a última aba das configurações ficava fora da tela.</li>
+</ul>
+<p><a href="https://github.com/MaxHandMade/mhm-currency-switcher/releases/tag/v2.5.0" target="_blank" rel="noopener noreferrer" class="">2.5.0 no GitHub</a></p>]]></content>
+        <author>
+            <name>MaxHandMade</name>
+            <uri>https://github.com/MaxHandMade</uri>
+        </author>
+        <category label="Versão" term="Versão"/>
+        <category label="Currency Switcher" term="Currency Switcher"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Currency Switcher 2.4.1 — sem preços errados após uma mudança da moeda base]]></title>
         <id>https://MaxHandMade.github.io/mhm-currency-switcher-docs/pt-BR/blog/currency-switcher-v2.4.1-release</id>
